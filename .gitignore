@@ -1,5 +1,5 @@
 __pycache__/
 *.pyc
 # generated per player from their own saves (auto-rebuilt)
-cs2/checkpoints.json
+*/checkpoints.json
 .venv/
