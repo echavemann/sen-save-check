@@ -94,8 +94,24 @@ def list_saves(g: Game, save_dir):
     return sorted(fs, key=os.path.getmtime)
 
 # ---------------------------------------------------------------- game data
+def _tbl_header_end(data: bytes):
+    """CS2+ tables start with u16 entry count, u32 tag count, then (name\\0, u32 count)
+    per tag. Skip that so a tag name in the header isn't read as an entry. CS1 has none."""
+    if len(data) < 6:
+        return 0
+    n = struct.unpack_from("<I", data, 2)[0]
+    if not 1 <= n <= 64:
+        return 0
+    i = 6
+    for _ in range(n):
+        j = data.find(b"\0", i)
+        if j <= i or j - i > 32 or not data[i:j].isascii() or not data[i:j].isalnum() and b"_" not in data[i:j]:
+            return 0
+        i = j + 5
+    return i
+
 def tbl_entries(data: bytes, tag: bytes):
-    t = tag + b"\0"; i = 0
+    t = tag + b"\0"; i = _tbl_header_end(data)
     while (i := data.find(t, i)) != -1:
         n = struct.unpack_from("<H", data, i + len(t))[0]
         yield data[i + len(t) + 2: i + len(t) + 2 + n]
@@ -111,10 +127,15 @@ def load_chests(g: Game, game_dir):
         if len(s) > 1 and s[0]:
             places.setdefault(s[0].decode(), s[1].decode("utf8", "replace"))
     items = {}
-    for e in tbl_entries(_text(game_dir, "t_item.tbl"), b"item"):
+    it = _text(game_dir, "t_item.tbl")
+    for e in tbl_entries(it, b"item"):
         s = e.rstrip(b"\0").split(b"\0")
         if len(s) >= 2:
             items[struct.unpack_from("<H", e)[0]] = s[-2].split(b"\xff\xff")[-1].decode("utf8", "replace")
+    for e in tbl_entries(it, b"item_q"):   # quartz: name is the last "\xff\xff<text>\0"
+        names = re.findall(rb"\xff\xff([^\x00\xff]{2,})\x00", e)
+        if names and len(e) >= 2:
+            items.setdefault(struct.unpack_from("<H", e)[0], names[-1].decode("utf8", "replace"))
     pat = re.compile(re.escape(g.chest_opcode) + rb"([tk]box\d+)\x00([\x20-\x7e]*)\x00(....)", re.S)
     chests = {}
     for f in sorted(glob.glob(os.path.join(game_dir, "data", "scripts", "scena", "dat_us", "*.dat"))):
@@ -299,13 +320,38 @@ def section_chests(g, d, chests, verbose, rows):
         v, name = _best(rows, lambda r: chest_summary(g, r[1], chests)["reg"][0])
         if v > s["reg"][0]:
             print(f"  (your best save for chests is {name}: {v}/{s['reg'][1]})")
-    missing = [c for c in chests if not c["trial"] and not is_set(g, d, c["flag"])
-               and not (g.trophy_exclude and c["map"].startswith(g.trophy_exclude))]
-    lim = None if verbose else 40
-    for c in missing[:lim]:
-        print(f"    unopened: {c['map']:6s} {c['place'][:34]:34s} {c['name']}  {c['contents']}")
-    if lim and len(missing) > lim:
-        print(f"    ... {len(missing) - lim} more (-v for all)")
+    section_chest_maps(g, d, chests, verbose)
+
+def section_chest_maps(g, d, chests, verbose):
+    """Per-map view: partially opened maps (with what's missing), untouched maps, complete maps."""
+    by = {}
+    for c in chests:
+        by.setdefault((c["map"], c["place"]), []).append(c)
+    rows = []
+    for (mp, place), cs in sorted(by.items()):
+        miss = [c for c in cs if not is_set(g, d, c["flag"])]
+        rows.append((mp, place, len(cs) - len(miss), len(cs), miss))
+    partial = [r for r in rows if 0 < r[2] < r[3]]
+    untouched = [r for r in rows if r[2] == 0]
+    done = [r for r in rows if r[2] == r[3]]
+    def line(r, show_missing=True):
+        mp, place, o, t, miss = r
+        tag = " *" if g.trophy_exclude and mp.startswith(g.trophy_exclude) else ""
+        tail = ("   missing: " + "; ".join(f"{c['name']}={c['contents']}" for c in miss)) if show_missing and miss else ""
+        return f"    {mp:6s} {(place + tag)[:40]:40s} {o:2d}/{t:<2d}{tail}".rstrip()
+    print(f"\n  PARTIALLY OPENED maps ({len(partial)})  <- check these")
+    for r in partial: print(line(r))
+    print(f"\n  NOT STARTED maps ({len(untouched)})")
+    for r in untouched: print(line(r, verbose))
+    if verbose:
+        print(f"\n  COMPLETE maps ({len(done)})")
+        for r in done: print(line(r))
+    else:
+        print(f"\n  COMPLETE maps: {len(done)}  (-v to list them and show contents everywhere)")
+    if g.trophy_exclude:
+        print(f"  * not counted toward {g.trophy_name}")
+    if any(c["trial"] for c in chests):
+        print("  kbox = trial chest")
 
 def section_enemies(g, d, book, extra, rows):
     r = enemy_records(g, d)
