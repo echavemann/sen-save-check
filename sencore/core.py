@@ -49,6 +49,12 @@ class Game:
     trophy_name: str = ""
     clears_off: Optional[int] = None  # u16 completed-playthrough counter
     notes: List[str] = field(default_factory=list)
+    lang: str = "dat_us"             # scena/text subfolder (CS3+: dat_en)
+    item_tbl: str = "t_item.tbl"     # CS3+: t_item_en.tbl
+    size_off: int = 0                # where the u32 file size sits in the header
+    loc_off: int = 0x414             # location string
+    notemons_pad: int = 0            # bytes between QSMons id\0 and u16 area (CS3: 1)
+    link_title: str = "Bonding (Rean)"
 
 
 # ---------------------------------------------------------------- locating
@@ -83,7 +89,7 @@ def steam_libraries():
 def find_game_dir(g: Game):
     for lib in steam_libraries():
         d = os.path.join(lib, "steamapps", "common", g.install_dir)
-        if os.path.isdir(os.path.join(d, "data", "scripts", "scena", "dat_us")):
+        if os.path.isdir(os.path.join(d, "data", "scripts", "scena", g.lang)):
             return d
     sys.exit(f"Could not find the {g.title} install; pass --game.")
 
@@ -117,17 +123,19 @@ def tbl_entries(data: bytes, tag: bytes):
         yield data[i + len(t) + 2: i + len(t) + 2 + n]
         i += len(t) + 2 + n
 
-def _text(game_dir, name):
-    return open(os.path.join(game_dir, "data", "text", "dat_us", name), "rb").read()
+def _text(g: Game, game_dir, name):
+    return open(os.path.join(game_dir, "data", "text", g.lang, name), "rb").read()
 
 def load_chests(g: Game, game_dir):
     places = {}
-    for e in tbl_entries(_text(game_dir, "t_place.tbl"), b"PlaceTableData"):
+    for e in tbl_entries(_text(g, game_dir, "t_place.tbl"), b"PlaceTableData"):
         s = e[4:].split(b"\0")
-        if len(s) > 1 and s[0]:
-            places.setdefault(s[0].decode(), s[1].decode("utf8", "replace"))
+        # CS1/2: map\0name ; CS3: map\0 <4 bytes> n\0 name -> first real string after the map id
+        name = next((x for x in s[1:] if len(x) > 1), None)
+        if s[0] and name:
+            places.setdefault(s[0].decode(), name.decode("utf8", "replace"))
     items = {}
-    it = _text(game_dir, "t_item.tbl")
+    it = _text(g, game_dir, g.item_tbl)
     for e in tbl_entries(it, b"item"):
         s = e.rstrip(b"\0").split(b"\0")
         if len(s) >= 2:
@@ -138,7 +146,7 @@ def load_chests(g: Game, game_dir):
             items.setdefault(struct.unpack_from("<H", e)[0], names[-1].decode("utf8", "replace"))
     pat = re.compile(re.escape(g.chest_opcode) + rb"([tk]box\d+)\x00([\x20-\x7e]*)\x00(....)", re.S)
     chests = {}
-    for f in sorted(glob.glob(os.path.join(game_dir, "data", "scripts", "scena", "dat_us", "*.dat"))):
+    for f in sorted(glob.glob(os.path.join(game_dir, "data", "scripts", "scena", g.lang, "*.dat"))):
         mp = os.path.basename(f)[:-4]
         if mp.startswith("a"):          # debug/test maps
             continue
@@ -152,19 +160,20 @@ def load_chests(g: Game, game_dir):
                                          trial=name.startswith("k"), contents=what, flag=flag))
     return list(chests.values())
 
-def load_notebook(game_dir):
+def load_notebook(g: Game, game_dir):
     """t_notemons.tbl entries as dicts with tab = 'main' | 'extra' (others dropped)."""
     disp = {}
-    for e in tbl_entries(_text(game_dir, "t_mons.tbl"), b"status"):
+    for e in tbl_entries(_text(g, game_dir, "t_mons.tbl"), b"status"):
         p = e.split(b"\0")
         if len(p) > 4:
             disp[p[0].decode("ascii", "replace")] = e.rstrip(b"\0").split(b"\0")[-2].decode("utf8", "replace")
-    nm = _text(game_dir, "t_notemons.tbl")
+    nm = _text(g, game_dir, "t_notemons.tbl")
     areas = {struct.unpack_from("<H", e)[0]: e[2:].split(b"\0")[0].decode("utf8", "replace")
              for e in tbl_entries(nm, b"QSChapter") if len(e) > 2}
     book = []
     for e in tbl_entries(nm, b"QSMons"):
         mid, _, rest = e.partition(b"\0")
+        rest = rest[g.notemons_pad:]
         if not mid or len(rest) < 4:
             continue
         a, idx = struct.unpack_from("<HH", rest)
@@ -182,9 +191,9 @@ def load_notebook(game_dir):
 # ---------------------------------------------------------------- save
 def read_save(g: Game, path):
     d = open(path, "rb").read()
-    if len(d) != g.save_size or struct.unpack_from("<I", d)[0] != g.save_size:
+    if len(d) != g.save_size or struct.unpack_from("<I", d, g.size_off)[0] != g.save_size:
         raise ValueError(f"{path}: not a {g.title} PC save (size/header mismatch)")
-    loc = re.search(rb"[\x20-\x7e][^\x00]{2,}", d[0x414:0x460])
+    loc = re.search(rb"[\x20-\x7e][^\x00]{2,}", d[g.loc_off:g.loc_off + 0x4C])
     return d, (loc.group().decode("utf8", "replace") if loc else "?")
 
 def is_set(g: Game, d, flag):
@@ -376,17 +385,25 @@ def section_enemies(g, d, book, extra, rows):
                 print(f"    not scanned:   #{b['idx']:<4d} {b['name']:22s} {b['area']}")
 
 def section_bonding(g, d):
-    print(f"  {'':16s} {'Lv':>2s} {'EXP':>5s} {'to next':>8s}   final event ({g.final_label})")
+    head = f"  {'':16s} {'Lv':>2s} {'EXP':>5s}"
+    if g.levels:
+        head += f" {'to next':>8s}"
+    if g.final:
+        head += f"   final event ({g.final_label})"
+    print(head)
     for i, name in g.slots.items():
         exp = link_exp(g, d, i)
-        nxt = next((t for t in g.levels if t > exp), None)
-        tn = f"{nxt - exp:8d}" if nxt else "     max"
-        fe = ""
+        row = f"  {name + (' *' if i in g.hidden else ''):16s} {link_level(g, d, i):2d} {exp:5d}"
+        if g.levels:
+            nxt = next((t for t in g.levels if t > exp), None)
+            row += f" {nxt - exp:8d}" if nxt else "      max"
         if i in g.final:
             need = g.final[i]
-            fe = f"EXP ok ({need})" if exp >= need else f"short {need - exp} ({need})"
-        print(f"  {name + (' *' if i in g.hidden else ''):16s} {link_level(g, d, i):2d} {exp:5d} {tn}   {fe}")
-    print(f"  * hidden in game. {g.final_note}")
+            row += f"   EXP ok ({need})" if exp >= need else f"   short {need - exp} ({need})"
+        print(row)
+    note = (" * hidden in game." if g.hidden else "") + (f" {g.final_note}" if g.final_note else "")
+    if note.strip():
+        print(" " + note)
 
 def timeline(g, rows, chests, book):
     print(f"{'file':15s} {'modified':16s} {'chapter':16s} {'clr':>3s} {'chests':>8s} {'enemies':>8s}  where")
@@ -428,7 +445,7 @@ def run(g: Game, argv=None, args=None):
         calibrate(g, saves, chest_flags); return
     rows = [(p,) + read_save(g, p) for p in saves]
     if a.all:
-        timeline(g, rows, chests, load_notebook(game)); return
+        timeline(g, rows, chests, load_notebook(g, game)); return
 
     d, loc = read_save(g, path)
     print(f"{g.title}\nSave: {path}\nModified: "
@@ -447,7 +464,7 @@ def run(g: Game, argv=None, args=None):
         section_chests(g, d, chests, a.verbose, rows)
     if a.enemies:
         _section("Enemy notebook")
-        section_enemies(g, d, load_notebook(game), a.extra, rows)
+        section_enemies(g, d, load_notebook(g, game), a.extra, rows)
     if a.bonding:
-        _section("Bonding (Rean)")
+        _section(g.link_title)
         section_bonding(g, d)
