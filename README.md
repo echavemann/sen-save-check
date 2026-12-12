@@ -12,6 +12,9 @@ a vibed save checker for the trails series, designed to save time. per-map chest
 | Trails of Cold Steel IV | todo | |
 | Trails into Reverie | todo | |
 
+earlier games - maybe. At least crossbell most likely.
+later games - tbd. probably, though I expect QOL to improve.
+
 ## usage
 
 sections: `-c` chests, `-e` enemy notebook, `-b` bonding/links. flags combine (`-bec`); none = all sections, `-v` lists every chest.
