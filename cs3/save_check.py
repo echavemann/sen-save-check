@@ -11,11 +11,11 @@ CS3 offsets (1,311,424-byte PC save, Saved Games/Falcom/ed8_psv3):
   0x676B8  scenario flags (0x800 bytes)      0x67EC4  chapter (0 Prologue .. 5 Final Chapter)
   0x6C7C   48x48 u8 combat-link matrix       0x877C   Rean's link EXP, u32 per char ID
   0x6D444  enemy records, 0x30 bytes each: name[0x20], u16 info mask (0x7FFF = analyzed), u16 level
+  0x13FF28 bonding points, u32 x 21 in t_likelv.tbl LikeChara order (200 per star, max 5)
 Same relative layout as CS2 (chapter = flags + 0x80C, link EXP = matrix + 0x1B00).
 Chests: opcode 54 0D in data/scripts/scena/dat_en (224 unique flags, no trial chests).
-
-Unverified: chapter numbers past 1, link EXP thresholds (not in the game tables or exe),
-and the separate CS3 bonding level (t_likelv.tbl, max 5) is not located in the save yet.
+Chapter bytes match the save-menu titles; link EXP thresholds are t_linkab.tbl
+LinkLevelExp and reproduce every stored link level.
 """
 import os
 
@@ -32,7 +32,7 @@ GAME = Game(
               5: "Final Chapter"},
     chest_opcode=b"\x54\x0d",
     link_base=0x6C7C, link_n=48, exp_base=0x877C,
-    levels=[],          # thresholds unknown; level is read from the matrix directly
+    levels=[0, 800, 2000, 3400, 5000],   # t_linkab.tbl LinkLevelExp (Lv5 max)
     # t_name.tbl character IDs (combat links are with party members)
     slots={10: "Juna", 11: "Kurt", 12: "Altina", 13: "Musse", 14: "Ash",
            1: "Alisa", 2: "Elliot", 3: "Laura", 4: "Machias", 5: "Emma", 6: "Jusis", 7: "Fie",
@@ -40,6 +40,10 @@ GAME = Game(
            19: "Olivier", 20: "Tita", 21: "Tio", 22: "Sharon", 23: "Claire", 24: "Lechter"},
     hidden=set(), final={}, final_label="", final_note="",
     link_title="Combat links (Rean)",
+    bond_base=0x13FF28,
+    bond_names=["Juna", "Kurt", "Altina", "Musse", "Ash", "Towa", "Alisa", "Elliot", "Laura",
+                "Machias", "Emma", "Jusis", "Fie", "Gaius", "Millium", "Sara", "Claire", "Sharon",
+                "Celine", "Elise", "Alfin"],
     enemy_base=0x6D444, enemy_stride=0x30,
     ckpt_file=os.path.join(CS3_BASE, "checkpoints.json"),
     data_file=os.path.join(CS3_BASE, "gamedata.json"),

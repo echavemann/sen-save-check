@@ -92,7 +92,8 @@ def test_section_flags(key, argv, want, save_dir):
     g = GAMES[key]
     text = report(g, argv, d)
     shown = re.findall(r"^== (.+?) =+$", text, re.M)
-    assert shown == [g.link_title if w == "links" else w for w in want]
+    links = (["Bonding (Rean)"] if g.bond_base is not None else []) + [g.link_title]
+    assert shown == [x for w in want for x in (links if w == "links" else [w])]
 
 
 @pytest.mark.parametrize("key", GAMES)
