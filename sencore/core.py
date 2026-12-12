@@ -13,7 +13,7 @@ Shared format facts (CS1 and CS2 PC):
   * link levels: an N x N u8 matrix; link EXP: u32 per character on Rean's row
   * sdslot.dat: 0x2D0-byte save-menu summary per manual slot
 """
-import argparse, glob, json, os, re, struct, sys, time
+import argparse, glob, hashlib, json, os, re, struct, sys, time
 from dataclasses import dataclass, field
 from typing import Callable, Dict, List, Optional, Tuple
 
@@ -109,6 +109,76 @@ def load_gamedata(g: Game):
 def extract_gamedata(g: Game, game_dir):
     """Read the chest and notebook tables out of a game install."""
     return dict(chests=extract_chests(g, game_dir), notebook=extract_notebook(g, game_dir))
+
+DATA_KEYS = {"chests": "flag", "notebook": "id"}
+
+def diff_gamedata(bundled, fresh):
+    """Lines describing how freshly extracted tables differ from the bundled ones."""
+    out = []
+    for table, key in DATA_KEYS.items():
+        old = {r[key]: r for r in bundled[table]}
+        new = {r[key]: r for r in fresh[table]}
+        for k in sorted(new.keys() - old.keys(), key=str):
+            out.append(f"{table} {k}: only in the game  {new[k]}")
+        for k in sorted(old.keys() - new.keys(), key=str):
+            out.append(f"{table} {k}: only in gamedata.json  {old[k]}")
+        for k in sorted(old.keys() & new.keys(), key=str):
+            for f in sorted(old[k].keys() | new[k].keys()):
+                if old[k].get(f) != new[k].get(f):
+                    out.append(f"{table} {k}: {f} {old[k].get(f)!r} -> {new[k].get(f)!r}")
+    return out
+
+def _check_cache(g: Game):
+    return os.path.join(os.path.dirname(g.data_file), ".gamedata_checked")
+
+def _fingerprint(g: Game, game_dir):
+    """Cheap identity of the install's tables + the bundled JSON: a few stats, no reads
+    of the ~350 map scripts (slow on /mnt/c). A game update rewrites these."""
+    data = os.path.join(game_dir, "data")
+    paths = [os.path.join(data, "scripts", "scena", g.lang), os.path.join(data, "text", g.lang)]
+    paths += [os.path.join(data, "text", g.lang, n)
+              for n in ("t_place.tbl", g.item_tbl, "t_mons.tbl", "t_notemons.tbl")]
+    st = [(os.stat(p).st_mtime_ns, os.stat(p).st_size) if os.path.exists(p) else None for p in paths]
+    with open(g.data_file, "rb") as f:
+        bundled = hashlib.sha256(f.read()).hexdigest()
+    return json.dumps([os.path.abspath(game_dir), st, bundled])
+
+def game_tables(g: Game):
+    """The bundled tables, checked against the game install when one is found.
+    The check re-extracts only when the install or gamedata.json changed since the
+    last good check; on a mismatch it warns and uses the install's tables."""
+    bundled = load_gamedata(g)
+    game_dir = find_game_dir(g)
+    if not game_dir:
+        return bundled
+    try:
+        fp = _fingerprint(g, game_dir)
+        with open(_check_cache(g)) as f:
+            if f.read() == fp:
+                return bundled
+    except OSError:
+        pass
+    try:
+        fresh = extract_gamedata(g, game_dir)
+    except Exception as e:   # odd install: the bundled tables are still fine
+        print(f"warning: could not read tables from {game_dir} ({e}); using gamedata.json", file=sys.stderr)
+        return bundled
+    diff = diff_gamedata(bundled, fresh)
+    if not diff:
+        try:
+            with open(_check_cache(g), "w") as f:
+                f.write(fp)
+        except OSError:
+            pass
+        return bundled
+    print(f"warning: {g.key}/gamedata.json differs from your install ({len(diff)} difference{'s' * (len(diff) != 1)}); "
+          f"using the install's tables.\n  update it with: uv run python tools/extract_gamedata.py {g.key}",
+          file=sys.stderr)
+    for line in diff[:5]:
+        print("    " + line, file=sys.stderr)
+    if len(diff) > 5:
+        print(f"    ... {len(diff) - 5} more", file=sys.stderr)
+    return fresh
 
 def _tbl_header_end(data: bytes):
     """CS2+ tables start with u16 entry count, u32 tag count, then (name\\0, u32 count)
@@ -458,7 +528,7 @@ def run(g: Game, argv=None, args=None):
     path = a.save or (saves[-1] if saves else None)
     if not path:
         sys.exit(f"No {g.title} saves found; pass --saves.")
-    data = load_gamedata(g)
+    data = game_tables(g)
     chests = data["chests"]
     chest_flags = {c["flag"] for c in chests}
     if a.calibrate:

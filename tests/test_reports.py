@@ -18,6 +18,12 @@ UPDATE = bool(os.environ.get("UPDATE_GOLDEN"))
 CASES = {"all": [], "c": ["-c"], "e": ["-e"], "b": ["-b"], "bec-v-extra": ["-bec", "-v", "--extra"]}
 
 
+@pytest.fixture(autouse=True)
+def no_install(monkeypatch):
+    """Report tests use the bundled tables even on a machine with the games installed."""
+    monkeypatch.setattr(core, "find_game_dir", lambda g: None)
+
+
 def saves_of(key):
     return sorted(f[:-3] for f in os.listdir(os.path.join(FIX, key, "saves")))
 
@@ -107,3 +113,61 @@ def test_saves_parse(key, save_dir):
         data, loc = core.read_save(g, str(d / name))
         assert loc != "?"
         assert core.chapter(g, data)[0] in g.chapters
+
+
+def test_diff_gamedata():
+    base = {"chests": [{"flag": 1, "contents": "A"}, {"flag": 2, "contents": "B"}],
+            "notebook": [{"id": "mon1", "name": "X"}]}
+    assert core.diff_gamedata(base, base) == []
+    fresh = {"chests": [{"flag": 1, "contents": "Z"}, {"flag": 3, "contents": "C"}],
+             "notebook": [{"id": "mon1", "name": "X"}, {"id": "mon2", "name": "Y"}]}
+    diff = core.diff_gamedata(base, fresh)
+    assert "chests 1: contents 'A' -> 'Z'" in diff
+    assert any(l.startswith("chests 3: only in the game") for l in diff)
+    assert any(l.startswith("chests 2: only in gamedata.json") for l in diff)
+    assert any(l.startswith("notebook mon2: only in the game") for l in diff)
+    assert len(diff) == 4
+
+
+@pytest.fixture
+def fake_install(monkeypatch, tmp_path):
+    """A stand-in install dir for game g whose extracted tables are `tables`."""
+    calls = []
+    def make(g, tables):
+        d = tmp_path / "install"
+        (d / "data" / "scripts" / "scena" / g.lang).mkdir(parents=True, exist_ok=True)
+        (d / "data" / "text" / g.lang).mkdir(parents=True, exist_ok=True)
+        monkeypatch.setattr(core, "find_game_dir", lambda g_: str(d))
+        monkeypatch.setattr(core, "_check_cache", lambda g_: str(tmp_path / "checked"))
+        monkeypatch.setattr(core, "extract_gamedata", lambda g_, _d: calls.append(1) or tables)
+        return calls
+    return make
+
+
+@pytest.mark.parametrize("key", GAMES)
+def test_tables_without_install(key):
+    assert core.game_tables(GAMES[key]) == core.load_gamedata(GAMES[key])
+
+
+@pytest.mark.parametrize("key", GAMES)
+def test_tables_match_install_is_cached(key, fake_install, capsys):
+    g = GAMES[key]
+    bundled = core.load_gamedata(g)
+    calls = fake_install(g, bundled)
+    assert core.game_tables(g) == bundled
+    assert core.game_tables(g) == bundled
+    assert len(calls) == 1                      # second run skipped the re-extract
+    assert capsys.readouterr().err == ""
+
+
+@pytest.mark.parametrize("key", GAMES)
+def test_tables_mismatch_warns_and_uses_install(key, fake_install, capsys):
+    g = GAMES[key]
+    bundled = core.load_gamedata(g)
+    fresh = {**bundled, "chests": bundled["chests"][1:]}
+    calls = fake_install(g, fresh)
+    assert core.game_tables(g) == fresh
+    assert core.game_tables(g) == fresh
+    assert len(calls) == 2                      # mismatch is not cached
+    err = capsys.readouterr().err
+    assert "differs from your install" in err and "only in gamedata.json" in err
