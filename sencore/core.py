@@ -13,7 +13,7 @@ Shared format facts (CS1 and CS2 PC):
   * link levels: an N x N u8 matrix; link EXP: u32 per character on Rean's row
   * sdslot.dat: 0x2D0-byte save-menu summary per manual slot
 """
-import argparse, glob, json, os, re, struct, sys, time
+import argparse, glob, hashlib, json, os, re, struct, sys, time
 from dataclasses import dataclass, field
 from typing import Callable, Dict, List, Optional, Tuple
 
@@ -128,28 +128,57 @@ def diff_gamedata(bundled, fresh):
                     out.append(f"{table} {k}: {f} {old[k].get(f)!r} -> {new[k].get(f)!r}")
     return out
 
-def check_gamedata(g: Game, game_dir=None):
-    """Compare the bundled tables with a game install (found automatically if not given).
-    Returns an exit code: 0 = match or no install, 1 = differences, 2 = bad DIR."""
-    game_dir = game_dir or find_game_dir(g)
+def _check_cache(g: Game):
+    return os.path.join(os.path.dirname(g.data_file), ".gamedata_checked")
+
+def _fingerprint(g: Game, game_dir):
+    """Cheap identity of the install's tables + the bundled JSON: a few stats, no reads
+    of the ~350 map scripts (slow on /mnt/c). A game update rewrites these."""
+    data = os.path.join(game_dir, "data")
+    paths = [os.path.join(data, "scripts", "scena", g.lang), os.path.join(data, "text", g.lang)]
+    paths += [os.path.join(data, "text", g.lang, n)
+              for n in ("t_place.tbl", g.item_tbl, "t_mons.tbl", "t_notemons.tbl")]
+    st = [(os.stat(p).st_mtime_ns, os.stat(p).st_size) if os.path.exists(p) else None for p in paths]
+    with open(g.data_file, "rb") as f:
+        bundled = hashlib.sha256(f.read()).hexdigest()
+    return json.dumps([os.path.abspath(game_dir), st, bundled])
+
+def game_tables(g: Game):
+    """The bundled tables, checked against the game install when one is found.
+    The check re-extracts only when the install or gamedata.json changed since the
+    last good check; on a mismatch it warns and uses the install's tables."""
+    bundled = load_gamedata(g)
+    game_dir = find_game_dir(g)
     if not game_dir:
-        print(f"{g.title}: no install found, nothing to check (pass --check-data DIR).")
-        return 0
-    if not os.path.isdir(os.path.join(game_dir, "data", "scripts", "scena", g.lang)):
-        print(f"{game_dir}: not a {g.title} install (no data/scripts/scena/{g.lang}).")
-        return 2
-    bundled, fresh = load_gamedata(g), extract_gamedata(g, game_dir)
+        return bundled
+    try:
+        fp = _fingerprint(g, game_dir)
+        with open(_check_cache(g)) as f:
+            if f.read() == fp:
+                return bundled
+    except OSError:
+        pass
+    try:
+        fresh = extract_gamedata(g, game_dir)
+    except Exception as e:   # odd install: the bundled tables are still fine
+        print(f"warning: could not read tables from {game_dir} ({e}); using gamedata.json", file=sys.stderr)
+        return bundled
     diff = diff_gamedata(bundled, fresh)
-    print(f"{g.title}: {game_dir}")
     if not diff:
-        print(f"  gamedata.json matches the install ({len(fresh['chests'])} chests, "
-              f"{len(fresh['notebook'])} enemies).")
-        return 0
-    print(f"  gamedata.json differs from the install ({len(diff)} differences):")
-    for line in diff:
-        print("    " + line)
-    print("  Regenerate with: uv run python tools/extract_gamedata.py " + g.key)
-    return 1
+        try:
+            with open(_check_cache(g), "w") as f:
+                f.write(fp)
+        except OSError:
+            pass
+        return bundled
+    print(f"warning: {g.key}/gamedata.json differs from your install ({len(diff)} difference{'s' * (len(diff) != 1)}); "
+          f"using the install's tables.\n  update it with: uv run python tools/extract_gamedata.py {g.key}",
+          file=sys.stderr)
+    for line in diff[:5]:
+        print("    " + line, file=sys.stderr)
+    if len(diff) > 5:
+        print(f"    ... {len(diff) - 5} more", file=sys.stderr)
+    return fresh
 
 def _tbl_header_end(data: bytes):
     """CS2+ tables start with u16 entry count, u32 tag count, then (name\\0, u32 count)
@@ -481,9 +510,6 @@ def build_parser(desc):
     ap.add_argument("--calibrate", action="store_true", help="rebuild story checkpoints")
     ap.add_argument("-v", "--verbose", action="store_true", help="list every unopened chest")
     ap.add_argument("--saves", help="save dir")
-    ap.add_argument("--check-data", nargs="?", const=True, metavar="DIR",
-                    help="compare the bundled chest/notebook tables with the game install "
-                         "(found automatically, or DIR) and exit")
     return ap
 
 SECTIONS = ("chests", "enemies", "bonding")
@@ -497,14 +523,12 @@ def pick_sections(a):
 
 def run(g: Game, argv=None, args=None):
     a = pick_sections(args or build_parser(f"{g.title} (PC) save checker").parse_args(argv))
-    if a.check_data:
-        sys.exit(check_gamedata(g, None if a.check_data is True else a.check_data))
     save_dir = a.saves or find_save_dir(g)
     saves = list_saves(g, save_dir) if save_dir else []
     path = a.save or (saves[-1] if saves else None)
     if not path:
         sys.exit(f"No {g.title} saves found; pass --saves.")
-    data = load_gamedata(g)
+    data = game_tables(g)
     chests = data["chests"]
     chest_flags = {c["flag"] for c in chests}
     if a.calibrate:

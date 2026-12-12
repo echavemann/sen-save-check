@@ -3,3 +3,5 @@ __pycache__/
 # generated per player from their own saves (auto-rebuilt)
 */checkpoints.json
 .venv/
+# install check cache (auto-written)
+*/.gamedata_checked
