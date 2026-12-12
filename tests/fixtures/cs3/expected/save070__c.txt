@@ -1,7 +1,6 @@
 Trails of Cold Steel III
 Save: <saves>/save070.dat
 Modified: <time>   Location: Gral of Erebos - Lower Level   Chapter: Final Chapter
-  note: CS3 support is new: chapter names past Chapter 1 and the bonding-level offset are unverified.
 
 == Chests ======================================================
   chests: 221/224
