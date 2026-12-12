@@ -92,6 +92,11 @@ class Game:
     loc_off: int = 0x414             # location string
     notemons_pad: int = 0            # bytes between QSMons id\0 and u16 area (CS3: 1)
     link_title: str = "Bonding (Rean)"
+    # CS3+: bonding points (notebook stars), u32 per t_likelv.tbl LikeChara row
+    bond_base: Optional[int] = None
+    bond_names: List[str] = field(default_factory=list)   # LikeChara order
+    bond_step: int = 200                                   # points per star
+    bond_max: int = 5
 
 
 # ---------------------------------------------------------------- locating
@@ -524,6 +529,18 @@ def section_enemies(g, d, book, extra, rows):
             elif r[b["id"]] != FULL_SCAN:
                 print(f"    not scanned:   #{b['idx']:<4d} {b['name']:22s} {b['area']}")
 
+def bond_points(g: Game, d):
+    return list(struct.unpack_from(f"<{len(g.bond_names)}I", d, g.bond_base))
+
+def section_bond_points(g, d):
+    print(f"  {'':16s} {'Lv':>2s} {'pts':>5s} {'to next':>8s}")
+    for name, pts in zip(g.bond_names, bond_points(g, d)):
+        lv = min(g.bond_max, pts // g.bond_step)
+        nxt = "     max" if lv == g.bond_max else f"{(lv + 1) * g.bond_step - pts:8d}"
+        print(f"  {name:16s} {lv:2d} {pts:5d} {nxt}")
+    print(f"  Lv = notebook stars ({g.bond_step} pts each, max {g.bond_max}); "
+          "points past the max still count up.")
+
 def section_bonding(g, d):
     head = f"  {'':16s} {'Lv':>2s} {'EXP':>5s}"
     if g.levels:
@@ -621,5 +638,8 @@ def run(g: Game, argv=None, args=None):
         _section("Enemy notebook")
         section_enemies(g, d, data["notebook"], a.extra, rows)
     if a.bonding:
+        if g.bond_base is not None:
+            _section("Bonding (Rean)")
+            section_bond_points(g, d)
         _section(g.link_title)
         section_bonding(g, d)

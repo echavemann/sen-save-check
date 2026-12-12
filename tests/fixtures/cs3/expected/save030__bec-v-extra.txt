@@ -238,29 +238,54 @@ Modified: <time>   Location: Einhel LV3 - Depths   Chapter: Chapter 3
     (your best save for this tab is save070.dat: 11/17 scanned)
     not scanned:   #287  Blade Fang             EXTRA
 
+== Bonding (Rean) ==============================================
+                   Lv   pts  to next
+  Juna              3   600      200
+  Kurt              2   450      150
+  Altina            3   600      200
+  Musse             3   600      200
+  Ash               1   250      150
+  Towa              3   650      150
+  Alisa             4   800      200
+  Elliot            4   900      100
+  Laura             4   900      100
+  Machias           3   600      200
+  Emma              3   600      200
+  Jusis             2   500      100
+  Fie               3   700      100
+  Gaius             2   500      100
+  Millium           4   850      150
+  Sara              2   500      100
+  Claire            2   550       50
+  Sharon            2   550       50
+  Celine            2   500      100
+  Elise             3   600      200
+  Alfin             3   600      200
+  Lv = notebook stars (200 pts each, max 5); points past the max still count up.
+
 == Combat links (Rean) =========================================
-                   Lv   EXP
-  Juna              3  2260
-  Kurt              2  1790
-  Altina            3  2725
-  Musse             2  1680
-  Ash               2  1680
-  Alisa             4  3960
-  Elliot            3  2920
-  Laura             3  3190
-  Machias           4  3475
-  Emma              4  3465
-  Jusis             1     0
-  Fie               3  3170
-  Gaius             1     0
-  Millium           2  1460
-  Sara              1     0
-  Aurelia           1     0
-  Agate             3  2710
-  Angelica          1     0
-  Olivier           3  3325
-  Tita              1     0
-  Tio               4  3455
-  Sharon            3  3275
-  Claire            3  2630
-  Lechter           1     0
+                   Lv   EXP  to next
+  Juna              3  2260     1140
+  Kurt              2  1790      210
+  Altina            3  2725      675
+  Musse             2  1680      320
+  Ash               2  1680      320
+  Alisa             4  3960     1040
+  Elliot            3  2920      480
+  Laura             3  3190      210
+  Machias           4  3475     1525
+  Emma              4  3465     1535
+  Jusis             1     0      800
+  Fie               3  3170      230
+  Gaius             1     0      800
+  Millium           2  1460      540
+  Sara              1     0      800
+  Aurelia           1     0      800
+  Agate             3  2710      690
+  Angelica          1     0      800
+  Olivier           3  3325       75
+  Tita              1     0      800
+  Tio               4  3455     1545
+  Sharon            3  3275      125
+  Claire            3  2630      770
+  Lechter           1     0      800

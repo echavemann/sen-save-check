@@ -2,29 +2,54 @@ Trails of Cold Steel III
 Save: <saves>/save070.dat
 Modified: <time>   Location: Gral of Erebos - Lower Level   Chapter: Final Chapter
 
+== Bonding (Rean) ==============================================
+                   Lv   pts  to next
+  Juna              5  1200      max
+  Kurt              3   700      100
+  Altina            5  1400      max
+  Musse             5  1350      max
+  Ash               4   800      200
+  Towa              5  1100      max
+  Alisa             5  1000      max
+  Elliot            4   900      100
+  Laura             4   900      100
+  Machias           3   700      100
+  Emma              4   900      100
+  Jusis             3   700      100
+  Fie               5  1000      max
+  Gaius             3   700      100
+  Millium           4   950       50
+  Sara              3   700      100
+  Claire            3   650      150
+  Sharon            3   650      150
+  Celine            3   650      150
+  Elise             4   900      100
+  Alfin             4   900      100
+  Lv = notebook stars (200 pts each, max 5); points past the max still count up.
+
 == Combat links (Rean) =========================================
-                   Lv   EXP
-  Juna              4  3645
-  Kurt              3  2820
-  Altina            4  3905
-  Musse             3  3090
-  Ash               3  2630
-  Alisa             4  4715
-  Elliot            4  4515
-  Laura             4  4645
-  Machias           4  4380
-  Emma              4  4560
-  Jusis             4  4300
-  Fie               4  4565
-  Gaius             4  4350
-  Millium           4  4250
-  Sara              4  4780
-  Aurelia           4  4260
-  Agate             4  4450
-  Angelica          4  3860
-  Olivier           4  4250
-  Tita              4  4450
-  Tio               4  4450
-  Sharon            4  4475
-  Claire            4  4250
-  Lechter           4  4325
+                   Lv   EXP  to next
+  Juna              4  3645     1355
+  Kurt              3  2820      580
+  Altina            4  3905     1095
+  Musse             3  3090      310
+  Ash               3  2630      770
+  Alisa             4  4715      285
+  Elliot            4  4515      485
+  Laura             4  4645      355
+  Machias           4  4380      620
+  Emma              4  4560      440
+  Jusis             4  4300      700
+  Fie               4  4565      435
+  Gaius             4  4350      650
+  Millium           4  4250      750
+  Sara              4  4780      220
+  Aurelia           4  4260      740
+  Agate             4  4450      550
+  Angelica          4  3860     1140
+  Olivier           4  4250      750
+  Tita              4  4450      550
+  Tio               4  4450      550
+  Sharon            4  4475      525
+  Claire            4  4250      750
+  Lechter           4  4325      675
