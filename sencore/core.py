@@ -110,6 +110,47 @@ def extract_gamedata(g: Game, game_dir):
     """Read the chest and notebook tables out of a game install."""
     return dict(chests=extract_chests(g, game_dir), notebook=extract_notebook(g, game_dir))
 
+DATA_KEYS = {"chests": "flag", "notebook": "id"}
+
+def diff_gamedata(bundled, fresh):
+    """Lines describing how freshly extracted tables differ from the bundled ones."""
+    out = []
+    for table, key in DATA_KEYS.items():
+        old = {r[key]: r for r in bundled[table]}
+        new = {r[key]: r for r in fresh[table]}
+        for k in sorted(new.keys() - old.keys(), key=str):
+            out.append(f"{table} {k}: only in the game  {new[k]}")
+        for k in sorted(old.keys() - new.keys(), key=str):
+            out.append(f"{table} {k}: only in gamedata.json  {old[k]}")
+        for k in sorted(old.keys() & new.keys(), key=str):
+            for f in sorted(old[k].keys() | new[k].keys()):
+                if old[k].get(f) != new[k].get(f):
+                    out.append(f"{table} {k}: {f} {old[k].get(f)!r} -> {new[k].get(f)!r}")
+    return out
+
+def check_gamedata(g: Game, game_dir=None):
+    """Compare the bundled tables with a game install (found automatically if not given).
+    Returns an exit code: 0 = match or no install, 1 = differences, 2 = bad DIR."""
+    game_dir = game_dir or find_game_dir(g)
+    if not game_dir:
+        print(f"{g.title}: no install found, nothing to check (pass --check-data DIR).")
+        return 0
+    if not os.path.isdir(os.path.join(game_dir, "data", "scripts", "scena", g.lang)):
+        print(f"{game_dir}: not a {g.title} install (no data/scripts/scena/{g.lang}).")
+        return 2
+    bundled, fresh = load_gamedata(g), extract_gamedata(g, game_dir)
+    diff = diff_gamedata(bundled, fresh)
+    print(f"{g.title}: {game_dir}")
+    if not diff:
+        print(f"  gamedata.json matches the install ({len(fresh['chests'])} chests, "
+              f"{len(fresh['notebook'])} enemies).")
+        return 0
+    print(f"  gamedata.json differs from the install ({len(diff)} differences):")
+    for line in diff:
+        print("    " + line)
+    print("  Regenerate with: uv run python tools/extract_gamedata.py " + g.key)
+    return 1
+
 def _tbl_header_end(data: bytes):
     """CS2+ tables start with u16 entry count, u32 tag count, then (name\\0, u32 count)
     per tag. Skip that so a tag name in the header isn't read as an entry. CS1 has none."""
@@ -440,6 +481,9 @@ def build_parser(desc):
     ap.add_argument("--calibrate", action="store_true", help="rebuild story checkpoints")
     ap.add_argument("-v", "--verbose", action="store_true", help="list every unopened chest")
     ap.add_argument("--saves", help="save dir")
+    ap.add_argument("--check-data", nargs="?", const=True, metavar="DIR",
+                    help="compare the bundled chest/notebook tables with the game install "
+                         "(found automatically, or DIR) and exit")
     return ap
 
 SECTIONS = ("chests", "enemies", "bonding")
@@ -453,6 +497,8 @@ def pick_sections(a):
 
 def run(g: Game, argv=None, args=None):
     a = pick_sections(args or build_parser(f"{g.title} (PC) save checker").parse_args(argv))
+    if a.check_data:
+        sys.exit(check_gamedata(g, None if a.check_data is True else a.check_data))
     save_dir = a.saves or find_save_dir(g)
     saves = list_saves(g, save_dir) if save_dir else []
     path = a.save or (saves[-1] if saves else None)

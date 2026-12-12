@@ -107,3 +107,33 @@ def test_saves_parse(key, save_dir):
         data, loc = core.read_save(g, str(d / name))
         assert loc != "?"
         assert core.chapter(g, data)[0] in g.chapters
+
+
+def test_diff_gamedata():
+    base = {"chests": [{"flag": 1, "contents": "A"}, {"flag": 2, "contents": "B"}],
+            "notebook": [{"id": "mon1", "name": "X"}]}
+    assert core.diff_gamedata(base, base) == []
+    fresh = {"chests": [{"flag": 1, "contents": "Z"}, {"flag": 3, "contents": "C"}],
+             "notebook": [{"id": "mon1", "name": "X"}, {"id": "mon2", "name": "Y"}]}
+    diff = core.diff_gamedata(base, fresh)
+    assert "chests 1: contents 'A' -> 'Z'" in diff
+    assert any(l.startswith("chests 3: only in the game") for l in diff)
+    assert any(l.startswith("chests 2: only in gamedata.json") for l in diff)
+    assert any(l.startswith("notebook mon2: only in the game") for l in diff)
+    assert len(diff) == 4
+
+
+@pytest.mark.parametrize("key", GAMES)
+def test_check_data(key, monkeypatch, tmp_path, capsys):
+    g = GAMES[key]
+    monkeypatch.setattr(core, "find_game_dir", lambda g_: None)
+    assert core.check_gamedata(g) == 0                      # no install: nothing to check
+    assert core.check_gamedata(g, str(tmp_path)) == 2       # not an install
+    (tmp_path / "data" / "scripts" / "scena" / g.lang).mkdir(parents=True)
+    bundled = core.load_gamedata(g)
+    monkeypatch.setattr(core, "extract_gamedata", lambda g_, d: bundled)
+    assert core.check_gamedata(g, str(tmp_path)) == 0
+    changed = {**bundled, "chests": bundled["chests"][1:]}
+    monkeypatch.setattr(core, "extract_gamedata", lambda g_, d: changed)
+    assert core.check_gamedata(g, str(tmp_path)) == 1
+    assert "only in gamedata.json" in capsys.readouterr().out
