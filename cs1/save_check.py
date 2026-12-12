@@ -1,8 +1,7 @@
-#!/usr/bin/env python3
-"""Trails of Cold Steel (PC) save checker: story, chests, enemy notebook, bonding.
+"""Trails of Cold Steel (PC) save checker: chests, enemy notebook, bonding.
 
     uv run cs1-check                 # newest save, every section
-    uv run cs1-check --no-chests     # turn a section off
+    uv run cs1-check -c              # only chests (-c chests, -e enemies, -b bonding; combine: -bec)
     uv run cs1-check --all           # one line per save (chests / enemies / clears)
     uv run cs1-check path/to/save.dat
 
@@ -13,13 +12,9 @@ CS1 offsets (460,992-byte PC save, Saved Games/Falcom/ed8):
   0x6B750  enemy records, 0x42 bytes each: name[0x20], u16 info mask (0x7FFF = analyzed)
 Chests: opcode 49 0D in data/scripts/scena/dat_us (199 total, matches the Kiseki wiki).
 """
-import os, sys
+import os
 
-try:
-    from sencore.core import Game, run
-except ImportError:   # run as a plain script from the repo
-    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-    from sencore.core import Game, run
+from sencore.core import Game, run
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -46,6 +41,3 @@ GAME = Game(
 
 def main(argv=None):
     run(GAME, argv)
-
-if __name__ == "__main__":
-    main()

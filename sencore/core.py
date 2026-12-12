@@ -417,12 +417,14 @@ def timeline(g, rows, chests, book):
 # ---------------------------------------------------------------- CLI
 def build_parser(desc):
     B = argparse.BooleanOptionalAction
-    ap = argparse.ArgumentParser(description=desc)
+    ap = argparse.ArgumentParser(
+        description=desc,
+        epilog="Section flags combine (e.g. -bec). With none given, every section is shown; "
+               "with some given, only those are. --no-<section> hides one.")
     ap.add_argument("save", nargs="?", help="save file (default: newest)")
-    ap.add_argument("--progress", action=B, default=True, help="story chapter/checkpoint")
-    ap.add_argument("--chests", action=B, default=True, help="chest completion")
-    ap.add_argument("--enemies", action=B, default=True, help="enemy notebook / scans")
-    ap.add_argument("--bonding", action=B, default=True, help="link levels + EXP")
+    ap.add_argument("-c", "--chests", action=B, help="chest completion")
+    ap.add_argument("-e", "--enemies", action=B, help="enemy notebook / scans")
+    ap.add_argument("-b", "--bonding", action=B, help="link levels + EXP")
     ap.add_argument("--extra", action="store_true", help="list EXTRA-tab enemies too")
     ap.add_argument("--all", action="store_true", help="one summary line per save")
     ap.add_argument("--calibrate", action="store_true", help="rebuild story checkpoints")
@@ -431,8 +433,17 @@ def build_parser(desc):
     ap.add_argument("--saves", help="save dir")
     return ap
 
+SECTIONS = ("chests", "enemies", "bonding")
+
+def pick_sections(a):
+    """Sections asked for explicitly (-c/-e/-b) win; otherwise all except --no-* ones."""
+    on = [s for s in SECTIONS if getattr(a, s) is True]
+    for s in SECTIONS:
+        setattr(a, s, s in on if on else getattr(a, s) is not False)
+    return a
+
 def run(g: Game, argv=None, args=None):
-    a = args or build_parser(f"{g.title} (PC) save checker").parse_args(argv)
+    a = pick_sections(args or build_parser(f"{g.title} (PC) save checker").parse_args(argv))
     game = a.game or find_game_dir(g)
     save_dir = a.saves or find_save_dir(g)
     saves = list_saves(g, save_dir) if save_dir else []
@@ -453,12 +464,6 @@ def run(g: Game, argv=None, args=None):
           f"   Location: {loc}   Chapter: {chapter(g, d)[1]}")
     for n in g.notes:
         print(f"  note: {n}")
-    if a.progress:
-        _section("Story")
-        ckpts = load_ckpts(g)
-        if ckpts is None and saves:
-            calibrate(g, saves, chest_flags, quiet=True); ckpts = load_ckpts(g)
-        section_story(g, path, d, ckpts)
     if a.chests:
         _section("Chests")
         section_chests(g, d, chests, a.verbose, rows)
