@@ -45,7 +45,7 @@ def save_dir(tmp_path):
 def report(g, argv, save_dir):
     buf = io.StringIO()
     with contextlib.redirect_stdout(buf):
-        core.run(g, argv + ["--saves", str(save_dir)])
+        core.run(g, argv + ["-q", "--saves", str(save_dir)])
     out = buf.getvalue().replace(str(save_dir), "<saves>")
     return re.sub(r"\d{4}-\d\d-\d\d \d\d:\d\d", "<time>", out)
 

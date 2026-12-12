@@ -1,6 +1,3 @@
-> found 2 saves in <saves>
-> game install not found; skipping game data validation
-> reporting on save061.dat
 Trails of Cold Steel II
 Save: <saves>/save061.dat
 Modified: <time>   Location: Main Building 2F   Chapter: Epilogue
