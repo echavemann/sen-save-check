@@ -1,7 +1,7 @@
 """`save-check`: run the right game's checker.
 
     uv run save-check            # game whose newest save is most recent
-    uv run save-check --cs1      # force a game
+    uv run save-check --cs3      # force a game (--cs1/--cs2/--cs3)
     uv run save-check path.dat   # game picked from the save's size
 All other options are passed through (see `save-check --cs2 --help`).
 """
@@ -12,7 +12,8 @@ from . import core
 def _games():
     from cs1.save_check import GAME as CS1
     from cs2.save_check import GAME as CS2
-    return {"cs1": CS1, "cs2": CS2}
+    from cs3.save_check import GAME as CS3
+    return {"cs1": CS1, "cs2": CS2, "cs3": CS3}
 
 def main(argv=None):
     argv = list(sys.argv[1:] if argv is None else argv)
