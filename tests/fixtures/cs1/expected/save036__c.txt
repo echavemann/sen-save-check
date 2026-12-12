@@ -1,0 +1,39 @@
+Trails of Cold Steel
+Save: <saves>/save036.dat
+Modified: <time>   Location: Legram, the Lakeside Town   Chapter: Chapter 5
+
+== Chests ======================================================
+  chests: 124/199
+  (your best save for chests is save056.dat: 199/199)
+
+  PARTIALLY OPENED maps (0)  <- check these
+
+  NOT STARTED maps (26)
+    m1010  Lohengrin Castle - Entrance Hall          0/2
+    m1020  Lohengrin Castle - Left Wing              0/2
+    m1030  Lohengrin Castle - Right Wing             0/2
+    m1040  Lohengrin Castle - External Corridor 1    0/1
+    m1060  Lohengrin Castle - Staircase              0/1
+    m1210  Sachsen Iron Mine - Delivery Area         0/1
+    m1220  Sachsen Iron Mine - Delivery Area         0/3
+    m1230  Sachsen Iron Mine - Shaft 3               0/4
+    m1240  Sachsen Iron Mine - Relay Area            0/6
+    m2561  Floor 6 - Area 1                          0/3
+    m2562  Floor 6 - Area 2                          0/3
+    m3001  Realm of the Great Shadow 1               0/5
+    m3002  Realm of the Great Shadow 2               0/4
+    m3003  Realm of the Great Shadow 3               0/6
+    m3004  Realm of the Great Shadow 1               0/1
+    r0400  Spina Byroad                              0/3
+    r0410  Nortia Highway                            0/3
+    r0420  Sachsen Mountain Path 1                   0/3
+    r0430  Sachsen Mountain Path 2                   0/4
+    t3780  Underground Passage 1                     0/1
+    t3790  Underground Passage 2                     0/3
+    t5530  Fortress - Central Freight Platform       0/1
+    t5610  Fortress - Storage Floor 1                0/3
+    t5620  Fortress - Barracks                       0/2
+    t5630  Fortress - Storage Floor 2                0/3
+    t5640  Fortress - Relay Area                     0/5
+
+  COMPLETE maps: 38  (-v to list them and show contents everywhere)

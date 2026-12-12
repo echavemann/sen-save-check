@@ -1,0 +1,20 @@
+Trails of Cold Steel
+Save: <saves>/save036.dat
+Modified: <time>   Location: Legram, the Lakeside Town   Chapter: Chapter 5
+
+== Bonding (Rean) ==============================================
+                   Lv   EXP  to next   final event (10/24)
+  Alisa             4  3985     1265   short 1265 (5250)
+  Elliot            4  4044     1206   short 1206 (5250)
+  Laura             4  3914     1336   short 1336 (5250)
+  Machias           3  2100     1400   short 3150 (5250)
+  Emma              4  3788     1462   short 1462 (5250)
+  Jusis             3  2723      777   short 2527 (5250)
+  Fie               4  4353      897   short 897 (5250)
+  Gaius             3  2267     1233   short 2983 (5250)
+  Millium           2  1266      734   short 2234 (3500)
+  Crow              2  1620      380   short 1880 (3500)
+  Sara              3  2500     1000   short 1900 (4400)
+  Angelica          3  2000     1500
+  Towa *            1   600      400   short 1400 (2000)
+  * hidden in game. Final event also needs the Chapter 6 bonding event (9/19; Towa: Ch.5, 8/22), or for Class VII: partner on 10/21 / two tickets on 10/23. Towa = link slot 15 (inferred).

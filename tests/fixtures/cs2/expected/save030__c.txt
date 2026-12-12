@@ -1,0 +1,51 @@
+Trails of Cold Steel II
+Save: <saves>/save030.dat
+Modified: <time>   Location: Dvance's Diner   Chapter: Act 2
+
+== Chests ======================================================
+  Spoils of War: 123/221   chests: 123/237   trial: 12/25
+  (your best save for chests is save061.dat: 231/237)
+
+  PARTIALLY OPENED maps (2)  <- check these
+    r0630  East Trista Highway 1                     3/6    missing: tbox03=Action 3; tbox04=random/event; tbox05=monster chest
+    r0920  Eisengard Range 3                         1/2    missing: kbox00=random/event
+
+  NOT STARTED maps (34)
+    c1000  Karel Imperial Villa                      0/3
+    c1010  Karel Imperial Villa - 1F                 0/2
+    m1010  Lohengrin Castle - Entrance Hall          0/2
+    m1020  Lohengrin Castle - Left Wing              0/1
+    m4002  Terra Shrine - Proving Grounds            0/7
+    m4012  Aria Shrine - Proving Grounds             0/7
+    m4022  Aqua Shrine - Proving Grounds             0/8
+    m4032  Ignis Shrine - Proving Grounds            0/6
+    m4510  Infernal Castle - 1st Stratum 1           0/2
+    m4511  Infernal Castle - 1st Stratum 2           0/3
+    m4520  Infernal Castle - 2nd Stratum 1           0/4
+    m4521  Infernal Castle - 2nd Stratum 2           0/1
+    m4522  Infernal Castle - External Corridor       0/1
+    m4540  Infernal Castle - 3rd Stratum 1           0/3
+    m4541  Infernal Castle - 3rd Stratum 2           0/2
+    m4550  Infernal Castle - Highest Stratum         0/2
+    m5000  Geofront E - Block 1 *                    0/5
+    m5020  Geofront E - Block 2 *                    0/5
+    m5030  Geofront E - Block 3 *                    0/6
+    r0110  North Kreuzen Highway 2                   0/4
+    r0200  Aurochs Canyon Path 1                     0/1
+    r0210  Aurochs Canyon Path 2                     0/4
+    r0220  Aurochs Canyon Path 3                     0/2
+    r0410  Nortia Highway 1                          0/3
+    r0420  Sachsen Mountain Path 1                   0/3
+    r0430  Sachsen Mountain Path 2                   0/5
+    r0440  Nortia Highway 2                          0/4
+    r0450  Nortia Highway 3                          0/3
+    r0620  East Trista Highway 2                     0/2
+    t3810  Reinford Corporate HQ - 5F                0/3
+    t3820  Reinford Corporate HQ - 12F               0/4
+    t3830  Reinford Corporate HQ - 20F               0/4
+    t5020  Aurochs Fort - 1F                         0/6
+    t5030  Aurochs Fort - 2F                         0/5
+
+  COMPLETE maps: 40  (-v to list them and show contents everywhere)
+  * not counted toward Spoils of War
+  kbox = trial chest

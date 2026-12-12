@@ -1,0 +1,172 @@
+Trails of Cold Steel III
+Save: <saves>/save030.dat
+Modified: <time>   Location: Einhel LV3 - Depths   Chapter: Chapter 3
+  note: CS3 support is new: chapter names past Chapter 1 and the bonding-level offset are unverified.
+
+== Enemy notebook ==============================================
+  Main notebook: 122/281 met, 120/281 fully scanned
+    (your best save for this tab is save070.dat: 269/281 scanned)
+    not scanned:   #2    Instructor Rean        Thors Branch Campus
+    never met:     #3    Principal Le Guin      Thors Branch Campus
+    never met:     #4    Viscount Arseid        Thors Branch Campus
+    never met:     #25   Oliphemus              Einhel Keep LV3
+    never met:     #26   Silver Drome           Einhel Keep LV4
+    never met:     #27   Celestial Scarab       Einhel Keep LV4
+    never met:     #28   Tri-Attacker R2        Einhel Keep LV4
+    never met:     #29   Tri-Attacker HG        Einhel Keep LV4
+    never met:     #30   Brain Matter           Einhel Keep LV4
+    never met:     #31   Rainbow Drome          Einhel Keep LV4
+    never met:     #32   Pale Apache S          Einhel Keep LV4
+    not scanned:   #108  McBurn, Almighty Conflagration Orchis Tower
+    never met:     #124  Creepy Sheep           West Lamare Highway
+    never met:     #125  Rime Butterfly         West Lamare Highway
+    never met:     #126  Fell Broodmother       West Lamare Highway
+    never met:     #127  Kijimun                West Lamare Highway
+    never met:     #128  Hornbore               West Lamare Highway
+    never met:     #129  Wingal                 Auros Coastal Road
+    never met:     #130  Killer Shmark          Auros Coastal Road
+    never met:     #131  Rotten Lancelet        Auros Coastal Road
+    never met:     #132  Supreme Giant Isopod   Auros Coastal Road
+    never met:     #133  Purple Jaeger - Rifle  Auros Coastal Road
+    never met:     #134  Purple Jaeger - Greatsword Auros Coastal Road
+    never met:     #135  Bundidge               W. Languedoc Canyon Rd.
+    never met:     #136  Harpoon Hornet         W. Languedoc Canyon Rd.
+    never met:     #137  Nightmare Frog         W. Languedoc Canyon Rd.
+    never met:     #138  Grand Kumanba          W. Languedoc Canyon Rd.
+    never met:     #145  Great Abyss            W. Languedoc Canyon Rd.
+    never met:     #139  Dong                   Rock Patio
+    never met:     #140  Meteor Sparrow         Rock Patio
+    never met:     #141  Abyss Worm             Rock Patio
+    never met:     #142  Jagd Cougar            Rock Patio
+    never met:     #143  Nidhoggr - Rifle       Rock Patio
+    never met:     #144  Nidhoggr - Greatsword  Rock Patio
+    never met:     #146  Ice Drome              N. Languedoc Canyon Rd.
+    never met:     #147  Billgasso              N. Languedoc Canyon Rd.
+    never met:     #148  Stone Fly              N. Languedoc Canyon Rd.
+    never met:     #149  Mother Billgasso       N. Languedoc Canyon Rd.
+    never met:     #150  Urkganon               N. Languedoc Canyon Rd.
+    never met:     #151  Saber Cougar           N. Languedoc Canyon Rd.
+    never met:     #152  Northern Jaeger - Rifle N. Languedoc Canyon Rd.
+    never met:     #153  Northern Jaeger - Greatsword N. Languedoc Canyon Rd.
+    never met:     #154  Crimson Cougar         N. Languedoc Canyon Rd.
+    never met:     #155  Red Constellation - Rifle N. Languedoc Canyon Rd.
+    never met:     #156  Red Constellation - Greatsword N. Languedoc Canyon Rd.
+    never met:     #157  Zippoda                Bryonia Island
+    never met:     #158  Devil Flower           Bryonia Island
+    never met:     #159  Sasa Panda             Bryonia Island
+    never met:     #160  Spike Gellar           Bryonia Island
+    never met:     #161  Sidelle                Bryonia Island
+    never met:     #162  Volg Tiger             Bryonia Island
+    never met:     #163  Armored Dino           Bryonia Island
+    never met:     #164  Ancient Ossa           Bryonia Island
+    never met:     #165  Scalyptera             Bryonia Island
+    never met:     #166  Duvalie the Swift      Bryonia Island
+    never met:     #167  Ines the Stout         Bryonia Island
+    never met:     #168  Ennea the Sharp        Bryonia Island
+    never met:     #169  Arianrhod the Steel Maiden Bryonia Island
+    never met:     #170  Brigadier General Bardias Juno Naval Fortress
+    never met:     #171  Brigadier General Bardias Juno Naval Fortress
+    never met:     #172  Sneak Gunner G         Juno Naval Fortress
+    never met:     #173  Sneak Gunner R         Juno Naval Fortress
+    never met:     #174  Sneak Gunner M         Juno Naval Fortress
+    never met:     #175  Phalanx J9             Juno Naval Fortress
+    never met:     #176  Saber Cougar           Juno Naval Fortress
+    never met:     #177  Northern Jaeger - Rifle Juno Naval Fortress
+    never met:     #178  Northern Jaeger - Greatsword Juno Naval Fortress
+    never met:     #179  Zephyranthes           Juno Naval Fortress
+    never met:     #180  Balancing Clown        Juno Naval Fortress
+    never met:     #181  Sleipnir F2            Juno Naval Fortress
+    never met:     #182  Gespard Gerrod         Juno Naval Fortress
+    never met:     #183  Duvalie the Swift      Juno Naval Fortress
+    never met:     #184  Ines the Stout         Juno Naval Fortress
+    never met:     #185  Ennea the Sharp        Juno Naval Fortress
+    never met:     #186  Arianrhod the Steel Maiden Juno Naval Fortress
+    never met:     #187  Tail Jumper            South Ostia Highway
+    never met:     #188  Sinister Hornet        South Ostia Highway
+    never met:     #189  Hz Maus                South Ostia Highway
+    never met:     #190  Goldcider              South Ostia Highway
+    never met:     #191  Lustful Arachne        South Ostia Highway
+    never met:     #192  Principal Le Guin      South Ostia Highway
+    never met:     #193  Elder Burdon           West Ostia Highway
+    never met:     #194  Metal Monsilo          West Ostia Highway
+    never met:     #195  Grass Hydra            West Ostia Highway
+    never met:     #196  Scorpion King          West Ostia Highway
+    never met:     #197  Dicephalosaurus        West Ostia Highway
+    never met:     #198  Meghidoradon           West Ostia Highway
+    never met:     #199  Death Squirm           Heimdallr Underground
+    never met:     #200  Bloody Fang            Heimdallr Underground
+    never met:     #201  Murder Organ           Heimdallr Underground
+    never met:     #202  Blurred Shadow         Heimdallr Underground
+    never met:     #203  Galactic Shark         Heimdallr Underground
+    never met:     #204  Magic Knight Heavy Golem Heimdallr Underground
+    never met:     #205  Hercules - Rifle       Heimdallr Underground
+    never met:     #206  Hercules - Greatsword  Heimdallr Underground
+    never met:     #207  Mega Kraken            Heimdallr Underground
+    never met:     #208  Octogeist              Heimdallr Underground
+    never met:     #209  Tomb Beetle            Heimdallr Underground
+    never met:     #210  Ultimate Being         Heimdallr Underground
+    never met:     #211  Deathstench            Heimdallr Underground
+    never met:     #212  Regenenkopf Type-II    Heimdallr Underground
+    never met:     #213  Supreme Giant Isopod   Heimdallr Underground
+    never met:     #214  Dicephalosaurus        Heimdallr Underground
+    never met:     #215  Great Abyss            Heimdallr Underground
+    never met:     #216  Magic Knight Azura-Luciel Heimdallr Underground
+    never met:     #217  False Abaddon          Heimdallr Underground
+    never met:     #218  Octofiend              Dark Dragon’s Nest
+    never met:     #219  Evil Eye               Dark Dragon’s Nest
+    never met:     #220  Speculo I              Dark Dragon’s Nest
+    never met:     #221  Speculo II             Dark Dragon’s Nest
+    never met:     #222  Vampire Bat            Dark Dragon’s Nest
+    never met:     #223  Weed Beetle            Dark Dragon’s Nest
+    never met:     #224  Vargem                 Dark Dragon’s Nest
+    never met:     #225  Werewolf               Dark Dragon’s Nest
+    never met:     #226  Star Lambda            Dark Dragon’s Nest
+    never met:     #227  Hercules - Rifle       Dark Dragon’s Nest
+    never met:     #228  Hercules - Greatsword  Dark Dragon’s Nest
+    never met:     #229  Iglute Garmr           Dark Dragon’s Nest
+    never met:     #230  Ol-Gadia               Dark Dragon’s Nest
+    never met:     #231  Lucifuge               Dark Dragon’s Nest
+    never met:     #232  Ginosha-Zanak          Dark Dragon’s Nest
+    never met:     #233  True Zoro-Agruga       Dark Dragon’s Nest
+    never met:     #234  True Zoro-Agruga       Dark Dragon’s Nest
+    never met:     #235  True Zoro-Agruga       Dark Dragon’s Nest
+    never met:     #236  Azure Siegfried        Dark Dragon’s Nest
+    never met:     #237  Calvary Lancer         Gral of Erebos - Top Level
+    never met:     #238  Teropes                Gral of Erebos - Top Level
+    never met:     #239  Tiamat                 Gral of Erebos - Top Level
+    never met:     #240  Arianrhod the Steel Maiden Gral of Erebos - Top Level
+    never met:     #241  McBurn the Blazing Demon Gral of Erebos - Top Level
+    never met:     #242  Zaphkiel               Gral of Erebos - Middle Level
+    never met:     #243  Archangel              Gral of Erebos - Middle Level
+    never met:     #244  True Abaddon           Gral of Erebos - Middle Level
+    never met:     #245  Shirley the Sanguine Ogre Gral of Erebos - Middle Level
+    never met:     #246  Kreuger the Severing Eclipse Gral of Erebos - Middle Level
+    never met:     #247  Azure Siegfried        Gral of Erebos - Middle Level
+    never met:     #248  Jaeger King Rutger     Gral of Erebos - Middle Level
+    never met:     #249  Dark Knight            Gral of Erebos - Lower Level
+    never met:     #250  Greater Devil          Gral of Erebos - Lower Level
+    never met:     #251  Arachne Zigma          Gral of Erebos - Lower Level
+    never met:     #252  Millium the White Rabbit Gral of Erebos - Lower Level
+    never met:     #253  Major Claire           Gral of Erebos - Lower Level
+    never met:     #254  Major Lechter          Gral of Erebos - Lower Level
+    never met:     #255  Governor General Rufus Gral of Erebos - Lower Level
+    never met:     #256  Afterglow Vessel       Gral of Erebos - Bottom Level
+    never met:     #257  Shadow Vessel          Gral of Erebos - Bottom Level
+    never met:     #258  Nameless One           Gral of Erebos - Bottom Level
+    never met:     #269  Spiegel S - Aurelia    D. Knight/P. Soldat Fights
+    never met:     #270  Spiegel S - Aurelia    D. Knight/P. Soldat Fights
+    never met:     #271  Aion Type-α II         D. Knight/P. Soldat Fights
+    never met:     #272  Aion Type-α II         D. Knight/P. Soldat Fights
+    never met:     #273  Aion Type-α II         D. Knight/P. Soldat Fights
+    never met:     #274  Valimar - Rean         D. Knight/P. Soldat Fights
+    never met:     #275  Hector Mk. II - Randy  D. Knight/P. Soldat Fights
+    never met:     #276  Goliath Noa - Altina   D. Knight/P. Soldat Fights
+    never met:     #277  Goliath Noa - Altina   D. Knight/P. Soldat Fights
+    never met:     #278  True Zoro-Agruga       D. Knight/P. Soldat Fights
+    never met:     #279  Spiegel S - Fritz      D. Knight/P. Soldat Fights
+    never met:     #280  Spiegel S - Ada        D. Knight/P. Soldat Fights
+    never met:     #281  Nameless One           D. Knight/P. Soldat Fights
+    never met:     #282  Nameless One           D. Knight/P. Soldat Fights
+  EXTRA tab: 7/17 met, 6/17 fully scanned
+    (your best save for this tab is save070.dat: 11/17 scanned)
+    (use --extra to list)

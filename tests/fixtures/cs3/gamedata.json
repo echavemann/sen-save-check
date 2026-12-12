@@ -1,0 +1,3884 @@
+{
+"chests": [
+{
+"map": "e0900",
+"place": "Languedoc Canyon - Southwest (Outside)",
+"name": "tbox00",
+"trial": false,
+"contents": "random/event",
+"flag": 5616
+},
+{
+"map": "e0900",
+"place": "Languedoc Canyon - Southwest (Outside)",
+"name": "tbox01",
+"trial": false,
+"contents": "Soft Stole",
+"flag": 5618
+},
+{
+"map": "e0900",
+"place": "Languedoc Canyon - Southwest (Outside)",
+"name": "tbox02",
+"trial": false,
+"contents": "random/event",
+"flag": 5620
+},
+{
+"map": "e0900",
+"place": "Languedoc Canyon - Southwest (Outside)",
+"name": "tbox03",
+"trial": false,
+"contents": "Selene Shoes",
+"flag": 5622
+},
+{
+"map": "m0000",
+"place": "Einhel LV0",
+"name": "tbox00",
+"trial": false,
+"contents": "random/event",
+"flag": 5392
+},
+{
+"map": "m0000",
+"place": "Einhel LV0",
+"name": "tbox01",
+"trial": false,
+"contents": "Fire Bolt R",
+"flag": 5394
+},
+{
+"map": "m0000",
+"place": "Einhel LV0",
+"name": "tbox02",
+"trial": false,
+"contents": "random/event",
+"flag": 5396
+},
+{
+"map": "m0000",
+"place": "Einhel LV0",
+"name": "tbox03",
+"trial": false,
+"contents": "Proxy Puppet",
+"flag": 5398
+},
+{
+"map": "m0100",
+"place": "Einhel LV1",
+"name": "tbox00",
+"trial": false,
+"contents": "random/event",
+"flag": 5400
+},
+{
+"map": "m0100",
+"place": "Einhel LV1",
+"name": "tbox01",
+"trial": false,
+"contents": "Silver Earring",
+"flag": 5402
+},
+{
+"map": "m0100",
+"place": "Einhel LV1",
+"name": "tbox02",
+"trial": false,
+"contents": "random/event",
+"flag": 5404
+},
+{
+"map": "m0100",
+"place": "Einhel LV1",
+"name": "tbox03",
+"trial": false,
+"contents": "random/event",
+"flag": 5406
+},
+{
+"map": "m0100",
+"place": "Einhel LV1",
+"name": "tbox04",
+"trial": false,
+"contents": "Crest R",
+"flag": 5408
+},
+{
+"map": "m0200",
+"place": "Einhel LV2",
+"name": "tbox00",
+"trial": false,
+"contents": "Holy Breath",
+"flag": 5480
+},
+{
+"map": "m0200",
+"place": "Einhel LV2",
+"name": "tbox01",
+"trial": false,
+"contents": "random/event",
+"flag": 5482
+},
+{
+"map": "m0200",
+"place": "Einhel LV2",
+"name": "tbox02",
+"trial": false,
+"contents": "random/event",
+"flag": 5484
+},
+{
+"map": "m0200",
+"place": "Einhel LV2",
+"name": "tbox03",
+"trial": false,
+"contents": "Mute III",
+"flag": 5486
+},
+{
+"map": "m0300",
+"place": "Einhel LV3",
+"name": "tbox00",
+"trial": false,
+"contents": "random/event",
+"flag": 5568
+},
+{
+"map": "m0300",
+"place": "Einhel LV3",
+"name": "tbox01",
+"trial": false,
+"contents": "random/event",
+"flag": 5570
+},
+{
+"map": "m0300",
+"place": "Einhel LV3",
+"name": "tbox02",
+"trial": false,
+"contents": "Wind Bell",
+"flag": 5572
+},
+{
+"map": "m0310",
+"place": "Einhel LV3 - Midpoint",
+"name": "tbox00",
+"trial": false,
+"contents": "random/event",
+"flag": 5574
+},
+{
+"map": "m0310",
+"place": "Einhel LV3 - Midpoint",
+"name": "tbox01",
+"trial": false,
+"contents": "Spirit Incense",
+"flag": 5576
+},
+{
+"map": "m0310",
+"place": "Einhel LV3 - Midpoint",
+"name": "tbox02",
+"trial": false,
+"contents": "Curia SR",
+"flag": 5578
+},
+{
+"map": "m0400",
+"place": "Einhel LV4",
+"name": "tbox00",
+"trial": false,
+"contents": "Diamond Nova R",
+"flag": 5698
+},
+{
+"map": "m0400",
+"place": "Einhel LV4",
+"name": "tbox01",
+"trial": false,
+"contents": "random/event",
+"flag": 5700
+},
+{
+"map": "m0400",
+"place": "Einhel LV4",
+"name": "tbox02",
+"trial": false,
+"contents": "EP Charge IV",
+"flag": 5702
+},
+{
+"map": "m0410",
+"place": "Einhel LV4 - Midpoint",
+"name": "tbox00",
+"trial": false,
+"contents": "random/event",
+"flag": 5704
+},
+{
+"map": "m0410",
+"place": "Einhel LV4 - Midpoint",
+"name": "tbox01",
+"trial": false,
+"contents": "Orange Corsage",
+"flag": 5706
+},
+{
+"map": "m0410",
+"place": "Einhel LV4 - Midpoint",
+"name": "tbox02",
+"trial": false,
+"contents": "random/event",
+"flag": 5708
+},
+{
+"map": "m0410",
+"place": "Einhel LV4 - Midpoint",
+"name": "tbox03",
+"trial": false,
+"contents": "Pyre Bell",
+"flag": 5710
+},
+{
+"map": "m1000",
+"place": "Geofront F Sector 1",
+"name": "tbox00",
+"trial": false,
+"contents": "Effort",
+"flag": 5502
+},
+{
+"map": "m1000",
+"place": "Geofront F Sector 1",
+"name": "tbox01",
+"trial": false,
+"contents": "random/event",
+"flag": 5504
+},
+{
+"map": "m1000",
+"place": "Geofront F Sector 1",
+"name": "tbox02",
+"trial": false,
+"contents": "random/event",
+"flag": 5506
+},
+{
+"map": "m1000",
+"place": "Geofront F Sector 1",
+"name": "tbox03",
+"trial": false,
+"contents": "Marble Bracelet",
+"flag": 5550
+},
+{
+"map": "m1010",
+"place": "Geofront F Sector 2",
+"name": "tbox00",
+"trial": false,
+"contents": "random/event",
+"flag": 5508
+},
+{
+"map": "m1010",
+"place": "Geofront F Sector 2",
+"name": "tbox01",
+"trial": false,
+"contents": "Brave Seed",
+"flag": 5510
+},
+{
+"map": "m1010",
+"place": "Geofront F Sector 2",
+"name": "tbox02",
+"trial": false,
+"contents": "Bagua Shoes",
+"flag": 5512
+},
+{
+"map": "m1010",
+"place": "Geofront F Sector 2",
+"name": "tbox03",
+"trial": false,
+"contents": "random/event",
+"flag": 5514
+},
+{
+"map": "m1010",
+"place": "Geofront F Sector 2",
+"name": "tbox04",
+"trial": false,
+"contents": "Water Bell",
+"flag": 5516
+},
+{
+"map": "m1010",
+"place": "Geofront F Sector 2",
+"name": "tbox05",
+"trial": false,
+"contents": "random/event",
+"flag": 5518
+},
+{
+"map": "m1200",
+"place": "Geofront B Sector, S-II 1",
+"name": "tbox00",
+"trial": false,
+"contents": "random/event",
+"flag": 5536
+},
+{
+"map": "m1200",
+"place": "Geofront B Sector, S-II 1",
+"name": "tbox01",
+"trial": false,
+"contents": "random/event",
+"flag": 5538
+},
+{
+"map": "m1200",
+"place": "Geofront B Sector, S-II 1",
+"name": "tbox02",
+"trial": false,
+"contents": "Martial Arts Gi",
+"flag": 5540
+},
+{
+"map": "m1210",
+"place": "Geofront B Sector, S-II 2",
+"name": "tbox00",
+"trial": false,
+"contents": "Yellow Emblem",
+"flag": 5542
+},
+{
+"map": "m1210",
+"place": "Geofront B Sector, S-II 2",
+"name": "tbox01",
+"trial": false,
+"contents": "Brave Seed",
+"flag": 5544
+},
+{
+"map": "m1210",
+"place": "Geofront B Sector, S-II 2",
+"name": "tbox02",
+"trial": false,
+"contents": "Golden Bell",
+"flag": 5546
+},
+{
+"map": "m1210",
+"place": "Geofront B Sector, S-II 2",
+"name": "tbox03",
+"trial": false,
+"contents": "random/event",
+"flag": 5548
+},
+{
+"map": "m1410",
+"place": "Stargazer's Tower 1",
+"name": "tbox00",
+"trial": false,
+"contents": "Holy Sphere",
+"flag": 5552
+},
+{
+"map": "m1410",
+"place": "Stargazer's Tower 1",
+"name": "tbox01",
+"trial": false,
+"contents": "Black Bell",
+"flag": 5554
+},
+{
+"map": "m1410",
+"place": "Stargazer's Tower 1",
+"name": "tbox02",
+"trial": false,
+"contents": "random/event",
+"flag": 5556
+},
+{
+"map": "m1410",
+"place": "Stargazer's Tower 1",
+"name": "tbox03",
+"trial": false,
+"contents": "random/event",
+"flag": 5558
+},
+{
+"map": "m1430",
+"place": "Stargazer's Tower 2",
+"name": "tbox00",
+"trial": false,
+"contents": "random/event",
+"flag": 5560
+},
+{
+"map": "m1430",
+"place": "Stargazer's Tower 2",
+"name": "tbox01",
+"trial": false,
+"contents": "Luck",
+"flag": 5562
+},
+{
+"map": "m1430",
+"place": "Stargazer's Tower 2",
+"name": "tbox02",
+"trial": false,
+"contents": "random/event",
+"flag": 5564
+},
+{
+"map": "m3000",
+"place": "Juno N.F. - Main Route 1",
+"name": "tbox00",
+"trial": false,
+"contents": "EP Charge IV",
+"flag": 5656
+},
+{
+"map": "m3000",
+"place": "Juno N.F. - Main Route 1",
+"name": "tbox01",
+"trial": false,
+"contents": "Galion Fort R",
+"flag": 5658
+},
+{
+"map": "m3000",
+"place": "Juno N.F. - Main Route 1",
+"name": "tbox02",
+"trial": false,
+"contents": "Solemn Buckle",
+"flag": 5660
+},
+{
+"map": "m3000",
+"place": "Juno N.F. - Main Route 1",
+"name": "tbox03",
+"trial": false,
+"contents": "random/event",
+"flag": 5662
+},
+{
+"map": "m3000",
+"place": "Juno N.F. - Main Route 1",
+"name": "tbox04",
+"trial": false,
+"contents": "random/event",
+"flag": 5664
+},
+{
+"map": "m3000",
+"place": "Juno N.F. - Main Route 1",
+"name": "tbox05",
+"trial": false,
+"contents": "Tear All Balm",
+"flag": 5666
+},
+{
+"map": "m3010",
+"place": "Juno N.F. - Main Route 2",
+"name": "tbox00",
+"trial": false,
+"contents": "Recuria SR",
+"flag": 5668
+},
+{
+"map": "m3010",
+"place": "Juno N.F. - Main Route 2",
+"name": "tbox01",
+"trial": false,
+"contents": "random/event",
+"flag": 5670
+},
+{
+"map": "m3010",
+"place": "Juno N.F. - Main Route 2",
+"name": "tbox02",
+"trial": false,
+"contents": "random/event",
+"flag": 5672
+},
+{
+"map": "m3010",
+"place": "Juno N.F. - Main Route 2",
+"name": "tbox03",
+"trial": false,
+"contents": "Brave Seed",
+"flag": 5674
+},
+{
+"map": "m3010",
+"place": "Juno N.F. - Main Route 2",
+"name": "tbox04",
+"trial": false,
+"contents": "random/event",
+"flag": 5676
+},
+{
+"map": "m3020",
+"place": "Juno N.F. - Main Route 3",
+"name": "tbox00",
+"trial": false,
+"contents": "Seraphic Ring R",
+"flag": 5678
+},
+{
+"map": "m3020",
+"place": "Juno N.F. - Main Route 3",
+"name": "tbox01",
+"trial": false,
+"contents": "random/event",
+"flag": 5680
+},
+{
+"map": "m3020",
+"place": "Juno N.F. - Main Route 3",
+"name": "tbox02",
+"trial": false,
+"contents": "Zeram Powder",
+"flag": 5682
+},
+{
+"map": "m3020",
+"place": "Juno N.F. - Main Route 3",
+"name": "tbox03",
+"trial": false,
+"contents": "random/event",
+"flag": 5684
+},
+{
+"map": "m3020",
+"place": "Juno N.F. - Main Route 3",
+"name": "tbox04",
+"trial": false,
+"contents": "Spirit Incense",
+"flag": 5686
+},
+{
+"map": "m3030",
+"place": "Juno N.F. - Sub 3",
+"name": "tbox00",
+"trial": false,
+"contents": "Zeram Powder",
+"flag": 5696
+},
+{
+"map": "m3040",
+"place": "Juno N.F. - Junction",
+"name": "tbox00",
+"trial": false,
+"contents": "Zeruel Cannon R",
+"flag": 5688
+},
+{
+"map": "m3040",
+"place": "Juno N.F. - Junction",
+"name": "tbox01",
+"trial": false,
+"contents": "Celestial Balm EX",
+"flag": 5690
+},
+{
+"map": "m3040",
+"place": "Juno N.F. - Junction",
+"name": "tbox02",
+"trial": false,
+"contents": "Gravion Hammer R",
+"flag": 5692
+},
+{
+"map": "m3040",
+"place": "Juno N.F. - Junction",
+"name": "tbox03",
+"trial": false,
+"contents": "Seiryuu",
+"flag": 5694
+},
+{
+"map": "m3200",
+"place": "Heimdallr Underground 1",
+"name": "tbox00",
+"trial": false,
+"contents": "random/event",
+"flag": 5728
+},
+{
+"map": "m3200",
+"place": "Heimdallr Underground 1",
+"name": "tbox01",
+"trial": false,
+"contents": "Brave Seed",
+"flag": 5730
+},
+{
+"map": "m3200",
+"place": "Heimdallr Underground 1",
+"name": "tbox02",
+"trial": false,
+"contents": "Albion Wolf R",
+"flag": 5732
+},
+{
+"map": "m3200",
+"place": "Heimdallr Underground 1",
+"name": "tbox03",
+"trial": false,
+"contents": "Zeram Powder",
+"flag": 5734
+},
+{
+"map": "m3200",
+"place": "Heimdallr Underground 1",
+"name": "tbox04",
+"trial": false,
+"contents": "Hyoushou Gem",
+"flag": 5736
+},
+{
+"map": "m3210",
+"place": "Heimdallr Underground 2",
+"name": "tbox00",
+"trial": false,
+"contents": "random/event",
+"flag": 5738
+},
+{
+"map": "m3210",
+"place": "Heimdallr Underground 2",
+"name": "tbox01",
+"trial": false,
+"contents": "random/event",
+"flag": 5740
+},
+{
+"map": "m3210",
+"place": "Heimdallr Underground 2",
+"name": "tbox02",
+"trial": false,
+"contents": "Passionate Rouge",
+"flag": 5742
+},
+{
+"map": "m3210",
+"place": "Heimdallr Underground 2",
+"name": "tbox03",
+"trial": false,
+"contents": "Astral Bell",
+"flag": 5744
+},
+{
+"map": "m3220",
+"place": "Heimdallr Underground 3",
+"name": "tbox00",
+"trial": false,
+"contents": "Spirit Incense",
+"flag": 5746
+},
+{
+"map": "m3220",
+"place": "Heimdallr Underground 3",
+"name": "tbox01",
+"trial": false,
+"contents": "random/event",
+"flag": 5748
+},
+{
+"map": "m3400",
+"place": "Heimdallr Catacombs",
+"name": "tbox00",
+"trial": false,
+"contents": "random/event",
+"flag": 5814
+},
+{
+"map": "m3430",
+"place": "Dark Dragon's Nest 1",
+"name": "tbox00",
+"trial": false,
+"contents": "EP Charge IV",
+"flag": 5752
+},
+{
+"map": "m3430",
+"place": "Dark Dragon's Nest 1",
+"name": "tbox01",
+"trial": false,
+"contents": "random/event",
+"flag": 5754
+},
+{
+"map": "m3430",
+"place": "Dark Dragon's Nest 1",
+"name": "tbox02",
+"trial": false,
+"contents": "Sagittarius Shoes",
+"flag": 5756
+},
+{
+"map": "m3430",
+"place": "Dark Dragon's Nest 1",
+"name": "tbox03",
+"trial": false,
+"contents": "random/event",
+"flag": 5758
+},
+{
+"map": "m3430",
+"place": "Dark Dragon's Nest 1",
+"name": "tbox04",
+"trial": false,
+"contents": "Aeolus Gem",
+"flag": 5760
+},
+{
+"map": "m3430",
+"place": "Dark Dragon's Nest 1",
+"name": "tbox05",
+"trial": false,
+"contents": "Celestial Balm EX",
+"flag": 5762
+},
+{
+"map": "m3430",
+"place": "Dark Dragon's Nest 1",
+"name": "tbox06",
+"trial": false,
+"contents": "random/event",
+"flag": 5764
+},
+{
+"map": "m3430",
+"place": "Dark Dragon's Nest 1",
+"name": "tbox07",
+"trial": false,
+"contents": "Freya Regalia",
+"flag": 5766
+},
+{
+"map": "m3430",
+"place": "Dark Dragon's Nest 1",
+"name": "tbox08",
+"trial": false,
+"contents": "Tear All Balm",
+"flag": 5768
+},
+{
+"map": "m3440",
+"place": "Dark Dragon's Nest 2",
+"name": "tbox00",
+"trial": false,
+"contents": "random/event",
+"flag": 5770
+},
+{
+"map": "m3440",
+"place": "Dark Dragon's Nest 2",
+"name": "tbox01",
+"trial": false,
+"contents": "Tear All Balm",
+"flag": 5772
+},
+{
+"map": "m3440",
+"place": "Dark Dragon's Nest 2",
+"name": "tbox02",
+"trial": false,
+"contents": "Skanda Gem",
+"flag": 5774
+},
+{
+"map": "m3440",
+"place": "Dark Dragon's Nest 2",
+"name": "tbox03",
+"trial": false,
+"contents": "Deep Ocher",
+"flag": 5776
+},
+{
+"map": "m3440",
+"place": "Dark Dragon's Nest 2",
+"name": "tbox04",
+"trial": false,
+"contents": "Black Zemurian Ore Shard",
+"flag": 5778
+},
+{
+"map": "m3440",
+"place": "Dark Dragon's Nest 2",
+"name": "tbox05",
+"trial": false,
+"contents": "EP Charge IV",
+"flag": 5780
+},
+{
+"map": "m3440",
+"place": "Dark Dragon's Nest 2",
+"name": "tbox06",
+"trial": false,
+"contents": "Aquarius Shoes",
+"flag": 5782
+},
+{
+"map": "m3440",
+"place": "Dark Dragon's Nest 2",
+"name": "tbox07",
+"trial": false,
+"contents": "Ulysses Regalia",
+"flag": 5784
+},
+{
+"map": "m3440",
+"place": "Dark Dragon's Nest 2",
+"name": "tbox08",
+"trial": false,
+"contents": "random/event",
+"flag": 5786
+},
+{
+"map": "m3440",
+"place": "Dark Dragon's Nest 2",
+"name": "tbox09",
+"trial": false,
+"contents": "Black Zemurian Ore Shard",
+"flag": 5788
+},
+{
+"map": "m3440",
+"place": "Dark Dragon's Nest 2",
+"name": "tbox10",
+"trial": false,
+"contents": "Deus Gem",
+"flag": 5790
+},
+{
+"map": "m3440",
+"place": "Dark Dragon's Nest 2",
+"name": "tbox11",
+"trial": false,
+"contents": "Celestial Balm EX",
+"flag": 5792
+},
+{
+"map": "m3440",
+"place": "Dark Dragon's Nest 2",
+"name": "tbox12",
+"trial": false,
+"contents": "random/event",
+"flag": 5794
+},
+{
+"map": "m3440",
+"place": "Dark Dragon's Nest 2",
+"name": "tbox13",
+"trial": false,
+"contents": "Black Zemurian Ore Shard",
+"flag": 5796
+},
+{
+"map": "m3440",
+"place": "Dark Dragon's Nest 2",
+"name": "tbox14",
+"trial": false,
+"contents": "Abyss Shadow",
+"flag": 5798
+},
+{
+"map": "m3450",
+"place": "Dark Dragon's Nest 3",
+"name": "tbox00",
+"trial": false,
+"contents": "Celestial Balm EX",
+"flag": 5800
+},
+{
+"map": "m3450",
+"place": "Dark Dragon's Nest 3",
+"name": "tbox01",
+"trial": false,
+"contents": "Brave Seed",
+"flag": 5802
+},
+{
+"map": "m3450",
+"place": "Dark Dragon's Nest 3",
+"name": "tbox02",
+"trial": false,
+"contents": "Tear All Balm",
+"flag": 5804
+},
+{
+"map": "m3450",
+"place": "Dark Dragon's Nest 3",
+"name": "tbox03",
+"trial": false,
+"contents": "Zeram Powder",
+"flag": 5808
+},
+{
+"map": "m3450",
+"place": "Dark Dragon's Nest 3",
+"name": "tbox04",
+"trial": false,
+"contents": "Spirit Incense",
+"flag": 5810
+},
+{
+"map": "m3450",
+"place": "Dark Dragon's Nest 3",
+"name": "tbox05",
+"trial": false,
+"contents": "EP Charge IV",
+"flag": 5812
+},
+{
+"map": "m4000",
+"place": "Gral of Erebos - Top Level",
+"name": "tbox00",
+"trial": false,
+"contents": "Tear All Balm",
+"flag": 5824
+},
+{
+"map": "m4000",
+"place": "Gral of Erebos - Top Level",
+"name": "tbox01",
+"trial": false,
+"contents": "Zeus Gem",
+"flag": 5826
+},
+{
+"map": "m4000",
+"place": "Gral of Erebos - Top Level",
+"name": "tbox02",
+"trial": false,
+"contents": "EP Charge IV",
+"flag": 5828
+},
+{
+"map": "m4001",
+"place": "Gral of Erebos - Middle Level",
+"name": "tbox00",
+"trial": false,
+"contents": "random/event",
+"flag": 5830
+},
+{
+"map": "m4001",
+"place": "Gral of Erebos - Middle Level",
+"name": "tbox01",
+"trial": false,
+"contents": "Grail Locket",
+"flag": 5832
+},
+{
+"map": "m4001",
+"place": "Gral of Erebos - Middle Level",
+"name": "tbox02",
+"trial": false,
+"contents": "Brave Seed",
+"flag": 5834
+},
+{
+"map": "m4003",
+"place": "Gral of Erebos - Bottom Level",
+"name": "tbox00",
+"trial": false,
+"contents": "Zeram Capsule",
+"flag": 5836
+},
+{
+"map": "m4010",
+"place": "Gral of Erebos - Top Corridor",
+"name": "tbox00",
+"trial": false,
+"contents": "Seraph",
+"flag": 5840
+},
+{
+"map": "m4010",
+"place": "Gral of Erebos - Top Corridor",
+"name": "tbox01",
+"trial": false,
+"contents": "Celestial Balm EX",
+"flag": 5842
+},
+{
+"map": "m4020",
+"place": "Gral of Erebos - Mid Corridor 1",
+"name": "tbox00",
+"trial": false,
+"contents": "Zeram Powder",
+"flag": 5844
+},
+{
+"map": "m4020",
+"place": "Gral of Erebos - Mid Corridor 1",
+"name": "tbox01",
+"trial": false,
+"contents": "Fenrir Gem",
+"flag": 5846
+},
+{
+"map": "m4021",
+"place": "Gral of Erebos - Mid Corridor 2",
+"name": "tbox00",
+"trial": false,
+"contents": "Spirit Incense",
+"flag": 5848
+},
+{
+"map": "m4030",
+"place": "Gral of Erebos - Low Corridor 1",
+"name": "tbox00",
+"trial": false,
+"contents": "Tear All Balm",
+"flag": 5850
+},
+{
+"map": "m4030",
+"place": "Gral of Erebos - Low Corridor 1",
+"name": "tbox01",
+"trial": false,
+"contents": "Sevenfold Gem",
+"flag": 5852
+},
+{
+"map": "m4031",
+"place": "Gral of Erebos - Low Corridor 2",
+"name": "tbox00",
+"trial": false,
+"contents": "EP Charge IV",
+"flag": 5854
+},
+{
+"map": "m4031",
+"place": "Gral of Erebos - Low Corridor 2",
+"name": "tbox01",
+"trial": false,
+"contents": "Proxy Puppet",
+"flag": 5856
+},
+{
+"map": "m4031",
+"place": "Gral of Erebos - Low Corridor 2",
+"name": "tbox02",
+"trial": false,
+"contents": "Celestial Balm EX",
+"flag": 5858
+},
+{
+"map": "m4040",
+"place": "Gral of Erebos - Final Corridor",
+"name": "tbox00",
+"trial": false,
+"contents": "Dragon Incense",
+"flag": 5860
+},
+{
+"map": "m4040",
+"place": "Gral of Erebos - Final Corridor",
+"name": "tbox01",
+"trial": false,
+"contents": "Brave Soul",
+"flag": 5862
+},
+{
+"map": "r0000",
+"place": "South Sutherland Highway 1",
+"name": "tbox00",
+"trial": false,
+"contents": "White Glasses",
+"flag": 5378
+},
+{
+"map": "r0000",
+"place": "South Sutherland Highway 1",
+"name": "tbox01",
+"trial": false,
+"contents": "Golden Sphere R",
+"flag": 5380
+},
+{
+"map": "r0000",
+"place": "South Sutherland Highway 1",
+"name": "tbox02",
+"trial": false,
+"contents": "random/event",
+"flag": 5382
+},
+{
+"map": "r0000",
+"place": "South Sutherland Highway 1",
+"name": "tbox03",
+"trial": false,
+"contents": "random/event",
+"flag": 5384
+},
+{
+"map": "r0010",
+"place": "South Sutherland Highway 2",
+"name": "tbox00",
+"trial": false,
+"contents": "random/event",
+"flag": 5386
+},
+{
+"map": "r0010",
+"place": "South Sutherland Highway 2",
+"name": "tbox01",
+"trial": false,
+"contents": "random/event",
+"flag": 5388
+},
+{
+"map": "r0010",
+"place": "South Sutherland Highway 2",
+"name": "tbox02",
+"trial": false,
+"contents": "Aqua Bleed SR",
+"flag": 5390
+},
+{
+"map": "r0200",
+"place": "North Sutherland Highway 1",
+"name": "tbox00",
+"trial": false,
+"contents": "Cool Necklace",
+"flag": 5412
+},
+{
+"map": "r0200",
+"place": "North Sutherland Highway 1",
+"name": "tbox01",
+"trial": false,
+"contents": "random/event",
+"flag": 5414
+},
+{
+"map": "r0210",
+"place": "North Sutherland Highway 2",
+"name": "tbox00",
+"trial": false,
+"contents": "random/event",
+"flag": 5416
+},
+{
+"map": "r0210",
+"place": "North Sutherland Highway 2",
+"name": "tbox01",
+"trial": false,
+"contents": "random/event",
+"flag": 5418
+},
+{
+"map": "r0210",
+"place": "North Sutherland Highway 2",
+"name": "tbox02",
+"trial": false,
+"contents": "Orange Cape",
+"flag": 5420
+},
+{
+"map": "r0210",
+"place": "North Sutherland Highway 2",
+"name": "tbox03",
+"trial": false,
+"contents": "random/event",
+"flag": 5422
+},
+{
+"map": "r0400",
+"place": "West Sutherland Highway",
+"name": "tbox00",
+"trial": false,
+"contents": "Green Pendulum",
+"flag": 5424
+},
+{
+"map": "r0400",
+"place": "West Sutherland Highway",
+"name": "tbox01",
+"trial": false,
+"contents": "Recuria",
+"flag": 5426
+},
+{
+"map": "r0400",
+"place": "West Sutherland Highway",
+"name": "tbox02",
+"trial": false,
+"contents": "random/event",
+"flag": 5428
+},
+{
+"map": "r1000",
+"place": "Old Agria Road",
+"name": "tbox00",
+"trial": false,
+"contents": "Tearal Balm",
+"flag": 5440
+},
+{
+"map": "r1000",
+"place": "Old Agria Road",
+"name": "tbox01",
+"trial": false,
+"contents": "random/event",
+"flag": 5442
+},
+{
+"map": "r1000",
+"place": "Old Agria Road",
+"name": "tbox02",
+"trial": false,
+"contents": "Blue Pendulum",
+"flag": 5444
+},
+{
+"map": "r1000",
+"place": "Old Agria Road",
+"name": "tbox03",
+"trial": false,
+"contents": "Soul Blur R",
+"flag": 5446
+},
+{
+"map": "r1000",
+"place": "Old Agria Road",
+"name": "tbox04",
+"trial": false,
+"contents": "Shield Breaker",
+"flag": 5448
+},
+{
+"map": "r1200",
+"place": "Parm Byroad",
+"name": "tbox00",
+"trial": false,
+"contents": "Force Seal",
+"flag": 5450
+},
+{
+"map": "r1200",
+"place": "Parm Byroad",
+"name": "tbox01",
+"trial": false,
+"contents": "Nemesis Arrow R",
+"flag": 5452
+},
+{
+"map": "r1200",
+"place": "Parm Byroad",
+"name": "tbox02",
+"trial": false,
+"contents": "Burn",
+"flag": 5454
+},
+{
+"map": "r1200",
+"place": "Parm Byroad",
+"name": "tbox03",
+"trial": false,
+"contents": "random/event",
+"flag": 5456
+},
+{
+"map": "r1200",
+"place": "Parm Byroad",
+"name": "tbox04",
+"trial": false,
+"contents": "random/event",
+"flag": 5458
+},
+{
+"map": "r1400",
+"place": "Hamel Road 1",
+"name": "tbox00",
+"trial": false,
+"contents": "Silver Thorn R",
+"flag": 5460
+},
+{
+"map": "r1400",
+"place": "Hamel Road 1",
+"name": "tbox01",
+"trial": false,
+"contents": "random/event",
+"flag": 5462
+},
+{
+"map": "r1400",
+"place": "Hamel Road 1",
+"name": "tbox02",
+"trial": false,
+"contents": "Mute II",
+"flag": 5464
+},
+{
+"map": "r1400",
+"place": "Hamel Road 1",
+"name": "tbox03",
+"trial": false,
+"contents": "Gladiator Belt",
+"flag": 5466
+},
+{
+"map": "r1400",
+"place": "Hamel Road 1",
+"name": "tbox04",
+"trial": false,
+"contents": "EP Charge III",
+"flag": 5468
+},
+{
+"map": "r1400",
+"place": "Hamel Road 1",
+"name": "tbox05",
+"trial": false,
+"contents": "Crystal Edge R",
+"flag": 5470
+},
+{
+"map": "r1410",
+"place": "Hamel Road 2",
+"name": "tbox00",
+"trial": false,
+"contents": "Ivy Nail R",
+"flag": 5472
+},
+{
+"map": "r1410",
+"place": "Hamel Road 2",
+"name": "tbox01",
+"trial": false,
+"contents": "random/event",
+"flag": 5474
+},
+{
+"map": "r1410",
+"place": "Hamel Road 2",
+"name": "tbox02",
+"trial": false,
+"contents": "Venom Flame R",
+"flag": 5476
+},
+{
+"map": "r1410",
+"place": "Hamel Road 2",
+"name": "tbox03",
+"trial": false,
+"contents": "Spirit Incense",
+"flag": 5478
+},
+{
+"map": "r2200",
+"place": "Ursula Road 1",
+"name": "tbox00",
+"trial": false,
+"contents": "Teara R",
+"flag": 5488
+},
+{
+"map": "r2200",
+"place": "Ursula Road 1",
+"name": "tbox01",
+"trial": false,
+"contents": "random/event",
+"flag": 5490
+},
+{
+"map": "r2200",
+"place": "Ursula Road 1",
+"name": "tbox02",
+"trial": false,
+"contents": "random/event",
+"flag": 5492
+},
+{
+"map": "r2210",
+"place": "Ursula Road 2",
+"name": "tbox00",
+"trial": false,
+"contents": "random/event",
+"flag": 5494
+},
+{
+"map": "r2210",
+"place": "Ursula Road 2",
+"name": "tbox01",
+"trial": false,
+"contents": "Megalith Fall",
+"flag": 5496
+},
+{
+"map": "r2210",
+"place": "Ursula Road 2",
+"name": "tbox02",
+"trial": false,
+"contents": "Cozy Socks",
+"flag": 5498
+},
+{
+"map": "r2210",
+"place": "Ursula Road 2",
+"name": "tbox03",
+"trial": false,
+"contents": "random/event",
+"flag": 5500
+},
+{
+"map": "r2400",
+"place": "East Crossbell Highway 1",
+"name": "tbox00",
+"trial": false,
+"contents": "Chrono Drive R",
+"flag": 5520
+},
+{
+"map": "r2400",
+"place": "East Crossbell Highway 1",
+"name": "tbox01",
+"trial": false,
+"contents": "random/event",
+"flag": 5522
+},
+{
+"map": "r2410",
+"place": "East Crossbell Highway 2",
+"name": "tbox00",
+"trial": false,
+"contents": "random/event",
+"flag": 5524
+},
+{
+"map": "r2410",
+"place": "East Crossbell Highway 2",
+"name": "tbox01",
+"trial": false,
+"contents": "Dark Pendulum",
+"flag": 5526
+},
+{
+"map": "r2410",
+"place": "East Crossbell Highway 2",
+"name": "tbox02",
+"trial": false,
+"contents": "random/event",
+"flag": 5528
+},
+{
+"map": "r2410",
+"place": "East Crossbell Highway 2",
+"name": "tbox03",
+"trial": false,
+"contents": "Fire Bell",
+"flag": 5530
+},
+{
+"map": "r2420",
+"place": "East Crossbell Highway 3",
+"name": "tbox00",
+"trial": false,
+"contents": "Silver Chain",
+"flag": 5532
+},
+{
+"map": "r2420",
+"place": "East Crossbell Highway 3",
+"name": "tbox01",
+"trial": false,
+"contents": "Spirit Incense",
+"flag": 5534
+},
+{
+"map": "r3000",
+"place": "West Lamare Highway 1",
+"name": "tbox00",
+"trial": false,
+"contents": "Calvary Edge R",
+"flag": 5584
+},
+{
+"map": "r3000",
+"place": "West Lamare Highway 1",
+"name": "tbox01",
+"trial": false,
+"contents": "random/event",
+"flag": 5586
+},
+{
+"map": "r3000",
+"place": "West Lamare Highway 1",
+"name": "tbox02",
+"trial": false,
+"contents": "Silver Bell",
+"flag": 5588
+},
+{
+"map": "r3000",
+"place": "West Lamare Highway 1",
+"name": "tbox03",
+"trial": false,
+"contents": "random/event",
+"flag": 5590
+},
+{
+"map": "r3010",
+"place": "West Lamare Highway 2",
+"name": "tbox00",
+"trial": false,
+"contents": "Aerial Dust R",
+"flag": 5592
+},
+{
+"map": "r3010",
+"place": "West Lamare Highway 2",
+"name": "tbox01",
+"trial": false,
+"contents": "EP Charge IV",
+"flag": 5594
+},
+{
+"map": "r3010",
+"place": "West Lamare Highway 2",
+"name": "tbox02",
+"trial": false,
+"contents": "Energy Bandanna",
+"flag": 5596
+},
+{
+"map": "r3010",
+"place": "West Lamare Highway 2",
+"name": "tbox03",
+"trial": false,
+"contents": "random/event",
+"flag": 5598
+},
+{
+"map": "r3200",
+"place": "Auros Coastal Road",
+"name": "tbox00",
+"trial": false,
+"contents": "Freeze II",
+"flag": 5600
+},
+{
+"map": "r3200",
+"place": "Auros Coastal Road",
+"name": "tbox01",
+"trial": false,
+"contents": "random/event",
+"flag": 5602
+},
+{
+"map": "r3200",
+"place": "Auros Coastal Road",
+"name": "tbox02",
+"trial": false,
+"contents": "Passion Leggings",
+"flag": 5604
+},
+{
+"map": "r3200",
+"place": "Auros Coastal Road",
+"name": "tbox03",
+"trial": false,
+"contents": "random/event",
+"flag": 5606
+},
+{
+"map": "r3400",
+"place": "West Languedoc Canyon Road",
+"name": "tbox00",
+"trial": false,
+"contents": "Tearal R",
+"flag": 5608
+},
+{
+"map": "r3400",
+"place": "West Languedoc Canyon Road",
+"name": "tbox01",
+"trial": false,
+"contents": "Dark Emblem",
+"flag": 5610
+},
+{
+"map": "r3400",
+"place": "West Languedoc Canyon Road",
+"name": "tbox02",
+"trial": false,
+"contents": "Brave Seed",
+"flag": 5612
+},
+{
+"map": "r3400",
+"place": "West Languedoc Canyon Road",
+"name": "tbox03",
+"trial": false,
+"contents": "random/event",
+"flag": 5614
+},
+{
+"map": "r3420",
+"place": "North Languedoc Canyon Road",
+"name": "tbox00",
+"trial": false,
+"contents": "Cross Crusade R",
+"flag": 5624
+},
+{
+"map": "r3420",
+"place": "North Languedoc Canyon Road",
+"name": "tbox01",
+"trial": false,
+"contents": "random/event",
+"flag": 5626
+},
+{
+"map": "r3430",
+"place": "Languedoc Canyon - North",
+"name": "tbox00",
+"trial": false,
+"contents": "Celestial Balm EX",
+"flag": 5648
+},
+{
+"map": "r3430",
+"place": "Languedoc Canyon - North",
+"name": "tbox01",
+"trial": false,
+"contents": "random/event",
+"flag": 5650
+},
+{
+"map": "r3430",
+"place": "Languedoc Canyon - North",
+"name": "tbox02",
+"trial": false,
+"contents": "Chrono Break SR",
+"flag": 5652
+},
+{
+"map": "r3600",
+"place": "Bryonia Island",
+"name": "tbox00",
+"trial": false,
+"contents": "random/event",
+"flag": 5632
+},
+{
+"map": "r3600",
+"place": "Bryonia Island",
+"name": "tbox01",
+"trial": false,
+"contents": "random/event",
+"flag": 5634
+},
+{
+"map": "r3600",
+"place": "Bryonia Island",
+"name": "tbox02",
+"trial": false,
+"contents": "random/event",
+"flag": 5636
+},
+{
+"map": "r3600",
+"place": "Bryonia Island",
+"name": "tbox03",
+"trial": false,
+"contents": "Epoch Bell",
+"flag": 5638
+},
+{
+"map": "r3600",
+"place": "Bryonia Island",
+"name": "tbox04",
+"trial": false,
+"contents": "Panzer Goggles",
+"flag": 5640
+},
+{
+"map": "r3600",
+"place": "Bryonia Island",
+"name": "tbox05",
+"trial": false,
+"contents": "Star Garment",
+"flag": 5642
+},
+{
+"map": "r3600",
+"place": "Bryonia Island",
+"name": "tbox06",
+"trial": false,
+"contents": "Tear All Balm",
+"flag": 5644
+},
+{
+"map": "r3600",
+"place": "Bryonia Island",
+"name": "tbox07",
+"trial": false,
+"contents": "random/event",
+"flag": 5646
+},
+{
+"map": "r4200",
+"place": "South Ostia Highway",
+"name": "tbox00",
+"trial": false,
+"contents": "Lost Genesis R",
+"flag": 5712
+},
+{
+"map": "r4200",
+"place": "South Ostia Highway",
+"name": "tbox01",
+"trial": false,
+"contents": "Faint III",
+"flag": 5714
+},
+{
+"map": "r4200",
+"place": "South Ostia Highway",
+"name": "tbox02",
+"trial": false,
+"contents": "random/event",
+"flag": 5716
+},
+{
+"map": "r4200",
+"place": "South Ostia Highway",
+"name": "tbox03",
+"trial": false,
+"contents": "Tear All Balm",
+"flag": 5718
+},
+{
+"map": "r4400",
+"place": "West Ostia Highway",
+"name": "tbox00",
+"trial": false,
+"contents": "Seventh Caliber R",
+"flag": 5720
+},
+{
+"map": "r4400",
+"place": "West Ostia Highway",
+"name": "tbox01",
+"trial": false,
+"contents": "Celestial Balm EX",
+"flag": 5722
+},
+{
+"map": "r4400",
+"place": "West Ostia Highway",
+"name": "tbox02",
+"trial": false,
+"contents": "Holy Symbol",
+"flag": 5724
+},
+{
+"map": "r4400",
+"place": "West Ostia Highway",
+"name": "tbox03",
+"trial": false,
+"contents": "random/event",
+"flag": 5726
+}
+],
+"notebook": [
+{
+"id": "chr021_0",
+"idx": 1,
+"tab": "main",
+"area": "Thors Branch Campus",
+"name": "Principal Le Guin"
+},
+{
+"id": "chr000",
+"idx": 2,
+"tab": "main",
+"area": "Thors Branch Campus",
+"name": "Instructor Rean"
+},
+{
+"id": "chr021",
+"idx": 3,
+"tab": "main",
+"area": "Thors Branch Campus",
+"name": "Principal Le Guin"
+},
+{
+"id": "chr026",
+"idx": 4,
+"tab": "main",
+"area": "Thors Branch Campus",
+"name": "Viscount Arseid"
+},
+{
+"id": "mon002",
+"idx": 5,
+"tab": "main",
+"area": "Einhel Keep LV0",
+"name": "Jeweled Ripper"
+},
+{
+"id": "mon001",
+"idx": 6,
+"tab": "main",
+"area": "Einhel Keep LV0",
+"name": "Carabase"
+},
+{
+"id": "mon003",
+"idx": 7,
+"tab": "main",
+"area": "Einhel Keep LV0",
+"name": "Juicy Organ"
+},
+{
+"id": "mon004",
+"idx": 8,
+"tab": "main",
+"area": "Einhel Keep LV0",
+"name": "Fate Spinner"
+},
+{
+"id": "mon003_c03",
+"idx": 9,
+"tab": "main",
+"area": "Einhel Keep LV0",
+"name": "Gigant Organ"
+},
+{
+"id": "mon403",
+"idx": 10,
+"tab": "main",
+"area": "Einhel Keep LV0",
+"name": "Magic Knight Direwolf"
+},
+{
+"id": "mon006",
+"idx": 11,
+"tab": "main",
+"area": "Einhel Keep LV1",
+"name": "Grass Drome"
+},
+{
+"id": "mon005",
+"idx": 12,
+"tab": "main",
+"area": "Einhel Keep LV1",
+"name": "Koboldfly"
+},
+{
+"id": "mon007",
+"idx": 13,
+"tab": "main",
+"area": "Einhel Keep LV1",
+"name": "Softshellion"
+},
+{
+"id": "mon008",
+"idx": 14,
+"tab": "main",
+"area": "Einhel Keep LV1",
+"name": "Rontes"
+},
+{
+"id": "mon019_c00",
+"idx": 15,
+"tab": "main",
+"area": "Einhel Keep LV2",
+"name": "Eunoira"
+},
+{
+"id": "mon089",
+"idx": 17,
+"tab": "main",
+"area": "Einhel Keep LV2",
+"name": "Diver Bit"
+},
+{
+"id": "mon037_c00",
+"idx": 18,
+"tab": "main",
+"area": "Einhel Keep LV2",
+"name": "Abyss Maggot"
+},
+{
+"id": "mon090",
+"idx": 19,
+"tab": "main",
+"area": "Einhel Keep LV2",
+"name": "Stratos Diver"
+},
+{
+"id": "mon002_c01",
+"idx": 20,
+"tab": "main",
+"area": "Einhel Keep LV3",
+"name": "Luminous Rat"
+},
+{
+"id": "mon040_c00",
+"idx": 21,
+"tab": "main",
+"area": "Einhel Keep LV3",
+"name": "Tri-Copter"
+},
+{
+"id": "mon032_c00",
+"idx": 22,
+"tab": "main",
+"area": "Einhel Keep LV3",
+"name": "Dimensional Bug"
+},
+{
+"id": "mon010_c00",
+"idx": 23,
+"tab": "main",
+"area": "Einhel Keep LV3",
+"name": "Wild Dang"
+},
+{
+"id": "mon303_c00",
+"idx": 24,
+"tab": "main",
+"area": "Einhel Keep LV3",
+"name": "Omegacean"
+},
+{
+"id": "mon008_c00",
+"idx": 25,
+"tab": "main",
+"area": "Einhel Keep LV3",
+"name": "Oliphemus"
+},
+{
+"id": "mon006_c02",
+"idx": 26,
+"tab": "main",
+"area": "Einhel Keep LV4",
+"name": "Silver Drome"
+},
+{
+"id": "mon001_c01",
+"idx": 27,
+"tab": "main",
+"area": "Einhel Keep LV4",
+"name": "Celestial Scarab"
+},
+{
+"id": "mon091",
+"idx": 28,
+"tab": "main",
+"area": "Einhel Keep LV4",
+"name": "Tri-Attacker R2"
+},
+{
+"id": "mon092",
+"idx": 29,
+"tab": "main",
+"area": "Einhel Keep LV4",
+"name": "Tri-Attacker HG"
+},
+{
+"id": "mon051_c00",
+"idx": 30,
+"tab": "main",
+"area": "Einhel Keep LV4",
+"name": "Brain Matter"
+},
+{
+"id": "mon300_c00",
+"idx": 31,
+"tab": "main",
+"area": "Einhel Keep LV4",
+"name": "Rainbow Drome"
+},
+{
+"id": "mon088",
+"idx": 32,
+"tab": "main",
+"area": "Einhel Keep LV4",
+"name": "Pale Apache S"
+},
+{
+"id": "mon019",
+"idx": 33,
+"tab": "main",
+"area": "South Sutherland Highway",
+"name": "Vampskipper"
+},
+{
+"id": "mon020",
+"idx": 34,
+"tab": "main",
+"area": "South Sutherland Highway",
+"name": "Pom"
+},
+{
+"id": "mon021",
+"idx": 35,
+"tab": "main",
+"area": "South Sutherland Highway",
+"name": "Hyenadon"
+},
+{
+"id": "mon022",
+"idx": 36,
+"tab": "main",
+"area": "South Sutherland Highway",
+"name": "Rhinocider"
+},
+{
+"id": "mon024",
+"idx": 37,
+"tab": "main",
+"area": "South Sutherland Highway",
+"name": "Egg-Guard Snake"
+},
+{
+"id": "mon023",
+"idx": 38,
+"tab": "main",
+"area": "South Sutherland Highway",
+"name": "Feathered Guest"
+},
+{
+"id": "mon000",
+"idx": 39,
+"tab": "main",
+"area": "South Sutherland Highway",
+"name": "Neo Mantis"
+},
+{
+"id": "mon083_1",
+"idx": 40,
+"tab": "main",
+"area": "South Sutherland Highway",
+"name": "Phalanx J9"
+},
+{
+"id": "mon084_0",
+"idx": 41,
+"tab": "main",
+"area": "South Sutherland Highway",
+"name": "Zephyranthes"
+},
+{
+"id": "mon085_0",
+"idx": 42,
+"tab": "main",
+"area": "South Sutherland Highway",
+"name": "Balancing Clown"
+},
+{
+"id": "mon009",
+"idx": 43,
+"tab": "main",
+"area": "North Sutherland Highway",
+"name": "Crop Muncher"
+},
+{
+"id": "mon001_c00",
+"idx": 44,
+"tab": "main",
+"area": "North Sutherland Highway",
+"name": "Iron Vise"
+},
+{
+"id": "mon010",
+"idx": 45,
+"tab": "main",
+"area": "North Sutherland Highway",
+"name": "Danghorn"
+},
+{
+"id": "mon083",
+"idx": 46,
+"tab": "main",
+"area": "North Sutherland Highway",
+"name": "Phalanx J9"
+},
+{
+"id": "mon011",
+"idx": 47,
+"tab": "main",
+"area": "North Sutherland Highway",
+"name": "Attack Dog"
+},
+{
+"id": "mon012",
+"idx": 48,
+"tab": "main",
+"area": "North Sutherland Highway",
+"name": "Mothro"
+},
+{
+"id": "mon013",
+"idx": 49,
+"tab": "main",
+"area": "North Sutherland Highway",
+"name": "Rock Bison"
+},
+{
+"id": "mon301",
+"idx": 50,
+"tab": "main",
+"area": "North Sutherland Highway",
+"name": "Queen Kumanba"
+},
+{
+"id": "mon014",
+"idx": 51,
+"tab": "main",
+"area": "West Sutherland Highway",
+"name": "Simiamanita"
+},
+{
+"id": "mon015",
+"idx": 52,
+"tab": "main",
+"area": "West Sutherland Highway",
+"name": "Bomb Grass"
+},
+{
+"id": "mon016",
+"idx": 53,
+"tab": "main",
+"area": "West Sutherland Highway",
+"name": "Hypnotoad"
+},
+{
+"id": "mon017",
+"idx": 54,
+"tab": "main",
+"area": "Isthmia Great Forest",
+"name": "Witch Cat"
+},
+{
+"id": "mon042_c02",
+"idx": 55,
+"tab": "main",
+"area": "Isthmia Great Forest",
+"name": "Brockary"
+},
+{
+"id": "mon034",
+"idx": 56,
+"tab": "main",
+"area": "Isthmia Great Forest",
+"name": "Dedigaga"
+},
+{
+"id": "mon018",
+"idx": 57,
+"tab": "main",
+"area": "Isthmia Great Forest",
+"name": "Agilataran"
+},
+{
+"id": "mon300",
+"idx": 58,
+"tab": "main",
+"area": "Isthmia Great Forest",
+"name": "Grime Drome"
+},
+{
+"id": "mon026",
+"idx": 59,
+"tab": "main",
+"area": "Old Agria Road",
+"name": "Emperor Sparrow"
+},
+{
+"id": "mon025",
+"idx": 60,
+"tab": "main",
+"area": "Old Agria Road",
+"name": "Tagamemnon"
+},
+{
+"id": "mon027",
+"idx": 61,
+"tab": "main",
+"area": "Old Agria Road",
+"name": "Fell Hydra"
+},
+{
+"id": "mon084",
+"idx": 62,
+"tab": "main",
+"area": "Old Agria Road",
+"name": "Zephyranthes"
+},
+{
+"id": "mon028",
+"idx": 63,
+"tab": "main",
+"area": "Parm Byroad",
+"name": "Kumanba"
+},
+{
+"id": "mon029",
+"idx": 64,
+"tab": "main",
+"area": "Parm Byroad",
+"name": "Fanged Wolf"
+},
+{
+"id": "mon004_c00",
+"idx": 65,
+"tab": "main",
+"area": "Parm Byroad",
+"name": "Doom Spinner"
+},
+{
+"id": "mon085",
+"idx": 66,
+"tab": "main",
+"area": "Parm Byroad",
+"name": "Balancing Clown"
+},
+{
+"id": "mon030",
+"idx": 67,
+"tab": "main",
+"area": "Hamel Road",
+"name": "Rainbow Mosquito"
+},
+{
+"id": "mon031",
+"idx": 68,
+"tab": "main",
+"area": "Hamel Road",
+"name": "Crimowl"
+},
+{
+"id": "mon015_c00",
+"idx": 69,
+"tab": "main",
+"area": "Hamel Road",
+"name": "Spark Herb"
+},
+{
+"id": "mon003_c00",
+"idx": 70,
+"tab": "main",
+"area": "Hamel Road",
+"name": "Feeler Blob"
+},
+{
+"id": "mon032",
+"idx": 71,
+"tab": "main",
+"area": "Hamel Road",
+"name": "King Snail"
+},
+{
+"id": "mon080_0",
+"idx": 72,
+"tab": "main",
+"area": "Hamel Road",
+"name": "Sneak Gunner G"
+},
+{
+"id": "mon081_0",
+"idx": 73,
+"tab": "main",
+"area": "Hamel Road",
+"name": "Sneak Gunner R"
+},
+{
+"id": "mon082_0",
+"idx": 74,
+"tab": "main",
+"area": "Hamel Road",
+"name": "Sneak Gunner M"
+},
+{
+"id": "mon033",
+"idx": 75,
+"tab": "main",
+"area": "Hamel Road",
+"name": "Hamel Kong"
+},
+{
+"id": "mon096",
+"idx": 76,
+"tab": "main",
+"area": "Hamel Road",
+"name": "Crimson Cougar"
+},
+{
+"id": "mon086",
+"idx": 77,
+"tab": "main",
+"area": "Hamel Road",
+"name": "Sleipnir F2"
+},
+{
+"id": "chr035",
+"idx": 78,
+"tab": "main",
+"area": "Hamel Road",
+"name": "Duvalie the Swift"
+},
+{
+"id": "chr031",
+"idx": 79,
+"tab": "main",
+"area": "Hamel Road",
+"name": "Shirley the Sanguine Ogre"
+},
+{
+"id": "mon002_c00",
+"idx": 80,
+"tab": "main",
+"area": "Ursula Road",
+"name": "Ripper Noa"
+},
+{
+"id": "mon030_c00",
+"idx": 81,
+"tab": "main",
+"area": "Ursula Road",
+"name": "Forest Mosquito"
+},
+{
+"id": "mon042_c00",
+"idx": 82,
+"tab": "main",
+"area": "Ursula Road",
+"name": "Green Raccoon"
+},
+{
+"id": "mon013_c00",
+"idx": 83,
+"tab": "main",
+"area": "Ursula Road",
+"name": "Sepith Bison"
+},
+{
+"id": "mon014_c00",
+"idx": 84,
+"tab": "main",
+"area": "Ursula Road",
+"name": "Bracken Monkey"
+},
+{
+"id": "mon044",
+"idx": 85,
+"tab": "main",
+"area": "Ursula Road",
+"name": "Death Scorp"
+},
+{
+"id": "mon100",
+"idx": 86,
+"tab": "main",
+"area": "Ursula Road",
+"name": "Terribrous"
+},
+{
+"id": "mon053_c00",
+"idx": 87,
+"tab": "main",
+"area": "Ursula Road",
+"name": "Stray Sheep"
+},
+{
+"id": "mon033_c00",
+"idx": 88,
+"tab": "main",
+"area": "Ursula Road",
+"name": "Gordi Ossa"
+},
+{
+"id": "mon350",
+"idx": 89,
+"tab": "main",
+"area": "Ursula Road",
+"name": "Seah Unsurtr"
+},
+{
+"id": "mon039",
+"idx": 90,
+"tab": "main",
+"area": "Geofront F Sector",
+"name": "Rozu"
+},
+{
+"id": "mon040",
+"idx": 91,
+"tab": "main",
+"area": "Geofront F Sector",
+"name": "Dovon"
+},
+{
+"id": "mon025_c00",
+"idx": 92,
+"tab": "main",
+"area": "Geofront F Sector",
+"name": "Neo Roach"
+},
+{
+"id": "mon041",
+"idx": 93,
+"tab": "main",
+"area": "Geofront F Sector",
+"name": "Great Geenew"
+},
+{
+"id": "mon404",
+"idx": 94,
+"tab": "main",
+"area": "Geofront F Sector",
+"name": "Magic Knight Heavy Ruby"
+},
+{
+"id": "mon302",
+"idx": 95,
+"tab": "main",
+"area": "Geofront F Sector",
+"name": "Regenenkopf Type-II"
+},
+{
+"id": "mon006_c00",
+"idx": 96,
+"tab": "main",
+"area": "East Crossbell Road",
+"name": "Magma Drome"
+},
+{
+"id": "mon005_c00",
+"idx": 97,
+"tab": "main",
+"area": "East Crossbell Road",
+"name": "Ogrefly"
+},
+{
+"id": "mon042_c01",
+"idx": 98,
+"tab": "main",
+"area": "East Crossbell Road",
+"name": "Coco Panda"
+},
+{
+"id": "mon045",
+"idx": 99,
+"tab": "main",
+"area": "East Crossbell Road",
+"name": "Harimander"
+},
+{
+"id": "mon046",
+"idx": 100,
+"tab": "main",
+"area": "East Crossbell Road",
+"name": "Neo Fall Eagle"
+},
+{
+"id": "mon047",
+"idx": 101,
+"tab": "main",
+"area": "East Crossbell Road",
+"name": "Blade Fang"
+},
+{
+"id": "mon353",
+"idx": 102,
+"tab": "main",
+"area": "East Crossbell Road",
+"name": "Mordreian"
+},
+{
+"id": "mon303",
+"idx": 103,
+"tab": "main",
+"area": "East Crossbell Road",
+"name": "Giga Murder Crab"
+},
+{
+"id": "mon080_1",
+"idx": 104,
+"tab": "main",
+"area": "Orchis Tower",
+"name": "Sneak Gunner G"
+},
+{
+"id": "mon081_1",
+"idx": 105,
+"tab": "main",
+"area": "Orchis Tower",
+"name": "Sneak Gunner R"
+},
+{
+"id": "mon082_1",
+"idx": 106,
+"tab": "main",
+"area": "Orchis Tower",
+"name": "Sneak Gunner M"
+},
+{
+"id": "chr032",
+"idx": 107,
+"tab": "main",
+"area": "Orchis Tower",
+"name": "Campanella the Fool"
+},
+{
+"id": "chr034",
+"idx": 108,
+"tab": "main",
+"area": "Orchis Tower",
+"name": "McBurn, Almighty Conflagration"
+},
+{
+"id": "mon039_c00",
+"idx": 109,
+"tab": "main",
+"area": "Geofront B Sector/S-II",
+"name": "Blood Monad"
+},
+{
+"id": "mon011_c00",
+"idx": 110,
+"tab": "main",
+"area": "Geofront B Sector/S-II",
+"name": "Stray Dog"
+},
+{
+"id": "mon046_c00",
+"idx": 111,
+"tab": "main",
+"area": "Geofront B Sector/S-II",
+"name": "Ice Condor"
+},
+{
+"id": "mon048",
+"idx": 112,
+"tab": "main",
+"area": "Geofront B Sector/S-II",
+"name": "Torso Mk. III"
+},
+{
+"id": "mon000_c00",
+"idx": 113,
+"tab": "main",
+"area": "Geofront B Sector/S-II",
+"name": "Guelmar"
+},
+{
+"id": "mon400",
+"idx": 114,
+"tab": "main",
+"area": "Geofront B Sector/S-II",
+"name": "Magic Knight Zelsheim"
+},
+{
+"id": "mon049",
+"idx": 115,
+"tab": "main",
+"area": "Stargazer's Tower",
+"name": "Fyeye"
+},
+{
+"id": "mon050",
+"idx": 116,
+"tab": "main",
+"area": "Stargazer's Tower",
+"name": "Death Slugger"
+},
+{
+"id": "mon051",
+"idx": 117,
+"tab": "main",
+"area": "Stargazer's Tower",
+"name": "Armored Veil"
+},
+{
+"id": "mon018_c00",
+"idx": 118,
+"tab": "main",
+"area": "Stargazer's Tower",
+"name": "Dark Widow"
+},
+{
+"id": "mon052",
+"idx": 119,
+"tab": "main",
+"area": "Stargazer's Tower",
+"name": "Living Armor"
+},
+{
+"id": "mon052_c00",
+"idx": 120,
+"tab": "main",
+"area": "Stargazer's Tower",
+"name": "Raging Armor"
+},
+{
+"id": "chr032_0",
+"idx": 121,
+"tab": "main",
+"area": "Stargazer's Tower",
+"name": "Campanella the Fool"
+},
+{
+"id": "chr034_0",
+"idx": 122,
+"tab": "main",
+"area": "Stargazer's Tower",
+"name": "McBurn, Almighty Conflagration"
+},
+{
+"id": "chr034_c00",
+"idx": 123,
+"tab": "main",
+"area": "Stargazer's Tower",
+"name": "McBurn the Blazing Demon"
+},
+{
+"id": "mon053",
+"idx": 124,
+"tab": "main",
+"area": "West Lamare Highway",
+"name": "Creepy Sheep"
+},
+{
+"id": "mon012_c00",
+"idx": 125,
+"tab": "main",
+"area": "West Lamare Highway",
+"name": "Rime Butterfly"
+},
+{
+"id": "mon027_c00",
+"idx": 126,
+"tab": "main",
+"area": "West Lamare Highway",
+"name": "Fell Broodmother"
+},
+{
+"id": "mon101",
+"idx": 127,
+"tab": "main",
+"area": "West Lamare Highway",
+"name": "Kijimun"
+},
+{
+"id": "mon054",
+"idx": 128,
+"tab": "main",
+"area": "West Lamare Highway",
+"name": "Hornbore"
+},
+{
+"id": "mon023_c00",
+"idx": 129,
+"tab": "main",
+"area": "Auros Coastal Road",
+"name": "Wingal"
+},
+{
+"id": "mon055",
+"idx": 130,
+"tab": "main",
+"area": "Auros Coastal Road",
+"name": "Killer Shmark"
+},
+{
+"id": "mon056",
+"idx": 131,
+"tab": "main",
+"area": "Auros Coastal Road",
+"name": "Rotten Lancelet"
+},
+{
+"id": "mon305",
+"idx": 132,
+"tab": "main",
+"area": "Auros Coastal Road",
+"name": "Supreme Giant Isopod"
+},
+{
+"id": "chr386_1",
+"idx": 133,
+"tab": "main",
+"area": "Auros Coastal Road",
+"name": "Purple Jaeger - Rifle"
+},
+{
+"id": "chr386_c00_1",
+"idx": 134,
+"tab": "main",
+"area": "Auros Coastal Road",
+"name": "Purple Jaeger - Greatsword"
+},
+{
+"id": "mon021_c00",
+"idx": 135,
+"tab": "main",
+"area": "W. Languedoc Canyon Rd.",
+"name": "Bundidge"
+},
+{
+"id": "mon028_c00",
+"idx": 136,
+"tab": "main",
+"area": "W. Languedoc Canyon Rd.",
+"name": "Harpoon Hornet"
+},
+{
+"id": "mon016_c00",
+"idx": 137,
+"tab": "main",
+"area": "W. Languedoc Canyon Rd.",
+"name": "Nightmare Frog"
+},
+{
+"id": "mon301_c00",
+"idx": 138,
+"tab": "main",
+"area": "W. Languedoc Canyon Rd.",
+"name": "Grand Kumanba"
+},
+{
+"id": "mon304",
+"idx": 145,
+"tab": "main",
+"area": "W. Languedoc Canyon Rd.",
+"name": "Great Abyss"
+},
+{
+"id": "mon057",
+"idx": 139,
+"tab": "main",
+"area": "Rock Patio",
+"name": "Dong"
+},
+{
+"id": "mon026_c00",
+"idx": 140,
+"tab": "main",
+"area": "Rock Patio",
+"name": "Meteor Sparrow"
+},
+{
+"id": "mon037",
+"idx": 141,
+"tab": "main",
+"area": "Rock Patio",
+"name": "Abyss Worm"
+},
+{
+"id": "mon094",
+"idx": 142,
+"tab": "main",
+"area": "Rock Patio",
+"name": "Jagd Cougar"
+},
+{
+"id": "chr384_0",
+"idx": 143,
+"tab": "main",
+"area": "Rock Patio",
+"name": "Nidhoggr - Rifle"
+},
+{
+"id": "chr384_c00_0",
+"idx": 144,
+"tab": "main",
+"area": "Rock Patio",
+"name": "Nidhoggr - Greatsword"
+},
+{
+"id": "mon006_c01",
+"idx": 146,
+"tab": "main",
+"area": "N. Languedoc Canyon Rd.",
+"name": "Ice Drome"
+},
+{
+"id": "mon058",
+"idx": 147,
+"tab": "main",
+"area": "N. Languedoc Canyon Rd.",
+"name": "Billgasso"
+},
+{
+"id": "mon005_c01",
+"idx": 148,
+"tab": "main",
+"area": "N. Languedoc Canyon Rd.",
+"name": "Stone Fly"
+},
+{
+"id": "mon059",
+"idx": 149,
+"tab": "main",
+"area": "N. Languedoc Canyon Rd.",
+"name": "Mother Billgasso"
+},
+{
+"id": "mon352",
+"idx": 150,
+"tab": "main",
+"area": "N. Languedoc Canyon Rd.",
+"name": "Urkganon"
+},
+{
+"id": "mon095",
+"idx": 151,
+"tab": "main",
+"area": "N. Languedoc Canyon Rd.",
+"name": "Saber Cougar"
+},
+{
+"id": "chr386",
+"idx": 152,
+"tab": "main",
+"area": "N. Languedoc Canyon Rd.",
+"name": "Northern Jaeger - Rifle"
+},
+{
+"id": "chr386_c00",
+"idx": 153,
+"tab": "main",
+"area": "N. Languedoc Canyon Rd.",
+"name": "Northern Jaeger - Greatsword"
+},
+{
+"id": "mon096_0",
+"idx": 154,
+"tab": "main",
+"area": "N. Languedoc Canyon Rd.",
+"name": "Crimson Cougar"
+},
+{
+"id": "chr382",
+"idx": 155,
+"tab": "main",
+"area": "N. Languedoc Canyon Rd.",
+"name": "Red Constellation - Rifle"
+},
+{
+"id": "chr382_c00",
+"idx": 156,
+"tab": "main",
+"area": "N. Languedoc Canyon Rd.",
+"name": "Red Constellation - Greatsword"
+},
+{
+"id": "mon024_c00",
+"idx": 157,
+"tab": "main",
+"area": "Bryonia Island",
+"name": "Zippoda"
+},
+{
+"id": "mon015_c01",
+"idx": 158,
+"tab": "main",
+"area": "Bryonia Island",
+"name": "Devil Flower"
+},
+{
+"id": "mon042",
+"idx": 159,
+"tab": "main",
+"area": "Bryonia Island",
+"name": "Sasa Panda"
+},
+{
+"id": "mon044_c00",
+"idx": 160,
+"tab": "main",
+"area": "Bryonia Island",
+"name": "Spike Gellar"
+},
+{
+"id": "mon000_c01",
+"idx": 161,
+"tab": "main",
+"area": "Bryonia Island",
+"name": "Sidelle"
+},
+{
+"id": "mon061",
+"idx": 162,
+"tab": "main",
+"area": "Bryonia Island",
+"name": "Volg Tiger"
+},
+{
+"id": "mon047_c00",
+"idx": 163,
+"tab": "main",
+"area": "Bryonia Island",
+"name": "Armored Dino"
+},
+{
+"id": "mon033_c01",
+"idx": 164,
+"tab": "main",
+"area": "Bryonia Island",
+"name": "Ancient Ossa"
+},
+{
+"id": "mon060",
+"idx": 165,
+"tab": "main",
+"area": "Bryonia Island",
+"name": "Scalyptera"
+},
+{
+"id": "chr035_0",
+"idx": 166,
+"tab": "main",
+"area": "Bryonia Island",
+"name": "Duvalie the Swift"
+},
+{
+"id": "chr037",
+"idx": 167,
+"tab": "main",
+"area": "Bryonia Island",
+"name": "Ines the Stout"
+},
+{
+"id": "chr039",
+"idx": 168,
+"tab": "main",
+"area": "Bryonia Island",
+"name": "Ennea the Sharp"
+},
+{
+"id": "chr033_c00",
+"idx": 169,
+"tab": "main",
+"area": "Bryonia Island",
+"name": "Arianrhod the Steel Maiden"
+},
+{
+"id": "chr020",
+"idx": 170,
+"tab": "main",
+"area": "Juno Naval Fortress",
+"name": "Brigadier General Bardias"
+},
+{
+"id": "chr020_0",
+"idx": 171,
+"tab": "main",
+"area": "Juno Naval Fortress",
+"name": "Brigadier General Bardias"
+},
+{
+"id": "mon080_2",
+"idx": 172,
+"tab": "main",
+"area": "Juno Naval Fortress",
+"name": "Sneak Gunner G"
+},
+{
+"id": "mon081_2",
+"idx": 173,
+"tab": "main",
+"area": "Juno Naval Fortress",
+"name": "Sneak Gunner R"
+},
+{
+"id": "mon082_2",
+"idx": 174,
+"tab": "main",
+"area": "Juno Naval Fortress",
+"name": "Sneak Gunner M"
+},
+{
+"id": "mon083_0",
+"idx": 175,
+"tab": "main",
+"area": "Juno Naval Fortress",
+"name": "Phalanx J9"
+},
+{
+"id": "mon095_0",
+"idx": 176,
+"tab": "main",
+"area": "Juno Naval Fortress",
+"name": "Saber Cougar"
+},
+{
+"id": "chr386_0",
+"idx": 177,
+"tab": "main",
+"area": "Juno Naval Fortress",
+"name": "Northern Jaeger - Rifle"
+},
+{
+"id": "chr386_c00_0",
+"idx": 178,
+"tab": "main",
+"area": "Juno Naval Fortress",
+"name": "Northern Jaeger - Greatsword"
+},
+{
+"id": "mon084_1",
+"idx": 179,
+"tab": "main",
+"area": "Juno Naval Fortress",
+"name": "Zephyranthes"
+},
+{
+"id": "mon085_1",
+"idx": 180,
+"tab": "main",
+"area": "Juno Naval Fortress",
+"name": "Balancing Clown"
+},
+{
+"id": "mon086_0",
+"idx": 181,
+"tab": "main",
+"area": "Juno Naval Fortress",
+"name": "Sleipnir F2"
+},
+{
+"id": "mon087",
+"idx": 182,
+"tab": "main",
+"area": "Juno Naval Fortress",
+"name": "Gespard Gerrod"
+},
+{
+"id": "chr035_1",
+"idx": 183,
+"tab": "main",
+"area": "Juno Naval Fortress",
+"name": "Duvalie the Swift"
+},
+{
+"id": "chr037_0",
+"idx": 184,
+"tab": "main",
+"area": "Juno Naval Fortress",
+"name": "Ines the Stout"
+},
+{
+"id": "chr039_0",
+"idx": 185,
+"tab": "main",
+"area": "Juno Naval Fortress",
+"name": "Ennea the Sharp"
+},
+{
+"id": "chr033_0",
+"idx": 186,
+"tab": "main",
+"area": "Juno Naval Fortress",
+"name": "Arianrhod the Steel Maiden"
+},
+{
+"id": "mon065",
+"idx": 187,
+"tab": "main",
+"area": "South Ostia Highway",
+"name": "Tail Jumper"
+},
+{
+"id": "mon028_c01",
+"idx": 188,
+"tab": "main",
+"area": "South Ostia Highway",
+"name": "Sinister Hornet"
+},
+{
+"id": "mon102",
+"idx": 189,
+"tab": "main",
+"area": "South Ostia Highway",
+"name": "Hz Maus"
+},
+{
+"id": "mon022_c00",
+"idx": 190,
+"tab": "main",
+"area": "South Ostia Highway",
+"name": "Goldcider"
+},
+{
+"id": "mon309",
+"idx": 191,
+"tab": "main",
+"area": "South Ostia Highway",
+"name": "Lustful Arachne"
+},
+{
+"id": "chr021_1",
+"idx": 192,
+"tab": "main",
+"area": "South Ostia Highway",
+"name": "Principal Le Guin"
+},
+{
+"id": "mon031_c00",
+"idx": 193,
+"tab": "main",
+"area": "West Ostia Highway",
+"name": "Elder Burdon"
+},
+{
+"id": "mon012_c01",
+"idx": 194,
+"tab": "main",
+"area": "West Ostia Highway",
+"name": "Metal Monsilo"
+},
+{
+"id": "mon027_c01",
+"idx": 195,
+"tab": "main",
+"area": "West Ostia Highway",
+"name": "Grass Hydra"
+},
+{
+"id": "mon066",
+"idx": 196,
+"tab": "main",
+"area": "West Ostia Highway",
+"name": "Scorpion King"
+},
+{
+"id": "mon306",
+"idx": 197,
+"tab": "main",
+"area": "West Ostia Highway",
+"name": "Dicephalosaurus"
+},
+{
+"id": "mon354",
+"idx": 198,
+"tab": "main",
+"area": "West Ostia Highway",
+"name": "Meghidoradon"
+},
+{
+"id": "mon019_c01",
+"idx": 199,
+"tab": "main",
+"area": "Heimdallr Underground",
+"name": "Death Squirm"
+},
+{
+"id": "mon029_c00",
+"idx": 200,
+"tab": "main",
+"area": "Heimdallr Underground",
+"name": "Bloody Fang"
+},
+{
+"id": "mon003_c01",
+"idx": 201,
+"tab": "main",
+"area": "Heimdallr Underground",
+"name": "Murder Organ"
+},
+{
+"id": "mon067",
+"idx": 202,
+"tab": "main",
+"area": "Heimdallr Underground",
+"name": "Blurred Shadow"
+},
+{
+"id": "mon068",
+"idx": 203,
+"tab": "main",
+"area": "Heimdallr Underground",
+"name": "Galactic Shark"
+},
+{
+"id": "mon401",
+"idx": 204,
+"tab": "main",
+"area": "Heimdallr Underground",
+"name": "Magic Knight Heavy Golem"
+},
+{
+"id": "chr388",
+"idx": 205,
+"tab": "main",
+"area": "Heimdallr Underground",
+"name": "Hercules - Rifle"
+},
+{
+"id": "chr388_c00",
+"idx": 206,
+"tab": "main",
+"area": "Heimdallr Underground",
+"name": "Hercules - Greatsword"
+},
+{
+"id": "mon307",
+"idx": 207,
+"tab": "main",
+"area": "Heimdallr Underground",
+"name": "Mega Kraken"
+},
+{
+"id": "mon062",
+"idx": 208,
+"tab": "main",
+"area": "Heimdallr Underground",
+"name": "Octogeist"
+},
+{
+"id": "mon063",
+"idx": 209,
+"tab": "main",
+"area": "Heimdallr Underground",
+"name": "Tomb Beetle"
+},
+{
+"id": "mon003_c02",
+"idx": 210,
+"tab": "main",
+"area": "Heimdallr Underground",
+"name": "Ultimate Being"
+},
+{
+"id": "mon060_c00",
+"idx": 211,
+"tab": "main",
+"area": "Heimdallr Underground",
+"name": "Deathstench"
+},
+{
+"id": "mon302_0",
+"idx": 212,
+"tab": "main",
+"area": "Heimdallr Underground",
+"name": "Regenenkopf Type-II"
+},
+{
+"id": "mon305_0",
+"idx": 213,
+"tab": "main",
+"area": "Heimdallr Underground",
+"name": "Supreme Giant Isopod"
+},
+{
+"id": "mon306_0",
+"idx": 214,
+"tab": "main",
+"area": "Heimdallr Underground",
+"name": "Dicephalosaurus"
+},
+{
+"id": "mon304_0",
+"idx": 215,
+"tab": "main",
+"area": "Heimdallr Underground",
+"name": "Great Abyss"
+},
+{
+"id": "mon402",
+"idx": 216,
+"tab": "main",
+"area": "Heimdallr Underground",
+"name": "Magic Knight Azura-Luciel"
+},
+{
+"id": "mon308",
+"idx": 217,
+"tab": "main",
+"area": "Heimdallr Underground",
+"name": "False Abaddon"
+},
+{
+"id": "mon062_c00",
+"idx": 218,
+"tab": "main",
+"area": "Dark Dragon’s Nest",
+"name": "Octofiend"
+},
+{
+"id": "mon049_c00",
+"idx": 219,
+"tab": "main",
+"area": "Dark Dragon’s Nest",
+"name": "Evil Eye"
+},
+{
+"id": "mon069",
+"idx": 220,
+"tab": "main",
+"area": "Dark Dragon’s Nest",
+"name": "Speculo I"
+},
+{
+"id": "mon069_c00",
+"idx": 221,
+"tab": "main",
+"area": "Dark Dragon’s Nest",
+"name": "Speculo II"
+},
+{
+"id": "mon035_c00",
+"idx": 222,
+"tab": "main",
+"area": "Dark Dragon’s Nest",
+"name": "Vampire Bat"
+},
+{
+"id": "mon063_c00",
+"idx": 223,
+"tab": "main",
+"area": "Dark Dragon’s Nest",
+"name": "Weed Beetle"
+},
+{
+"id": "mon070",
+"idx": 224,
+"tab": "main",
+"area": "Dark Dragon’s Nest",
+"name": "Vargem"
+},
+{
+"id": "mon061_c00",
+"idx": 225,
+"tab": "main",
+"area": "Dark Dragon’s Nest",
+"name": "Werewolf"
+},
+{
+"id": "mon064",
+"idx": 226,
+"tab": "main",
+"area": "Dark Dragon’s Nest",
+"name": "Star Lambda"
+},
+{
+"id": "chr388_0",
+"idx": 227,
+"tab": "main",
+"area": "Dark Dragon’s Nest",
+"name": "Hercules - Rifle"
+},
+{
+"id": "chr388_c00_0",
+"idx": 228,
+"tab": "main",
+"area": "Dark Dragon’s Nest",
+"name": "Hercules - Greatsword"
+},
+{
+"id": "mon071",
+"idx": 229,
+"tab": "main",
+"area": "Dark Dragon’s Nest",
+"name": "Iglute Garmr"
+},
+{
+"id": "mon072",
+"idx": 230,
+"tab": "main",
+"area": "Dark Dragon’s Nest",
+"name": "Ol-Gadia"
+},
+{
+"id": "mon073",
+"idx": 231,
+"tab": "main",
+"area": "Dark Dragon’s Nest",
+"name": "Lucifuge"
+},
+{
+"id": "mon074",
+"idx": 232,
+"tab": "main",
+"area": "Dark Dragon’s Nest",
+"name": "Ginosha-Zanak"
+},
+{
+"id": "mon450_0",
+"idx": 233,
+"tab": "main",
+"area": "Dark Dragon’s Nest",
+"name": "True Zoro-Agruga"
+},
+{
+"id": "mon450_2",
+"idx": 234,
+"tab": "main",
+"area": "Dark Dragon’s Nest",
+"name": "True Zoro-Agruga"
+},
+{
+"id": "mon450_3",
+"idx": 235,
+"tab": "main",
+"area": "Dark Dragon’s Nest",
+"name": "True Zoro-Agruga"
+},
+{
+"id": "chr028",
+"idx": 236,
+"tab": "main",
+"area": "Dark Dragon’s Nest",
+"name": "Azure Siegfried"
+},
+{
+"id": "mon066_c00",
+"idx": 237,
+"tab": "main",
+"area": "Gral of Erebos - Top Level",
+"name": "Calvary Lancer"
+},
+{
+"id": "mon008_c01",
+"idx": 238,
+"tab": "main",
+"area": "Gral of Erebos - Top Level",
+"name": "Teropes"
+},
+{
+"id": "mon307_c00",
+"idx": 239,
+"tab": "main",
+"area": "Gral of Erebos - Top Level",
+"name": "Tiamat"
+},
+{
+"id": "chr033_1",
+"idx": 240,
+"tab": "main",
+"area": "Gral of Erebos - Top Level",
+"name": "Arianrhod the Steel Maiden"
+},
+{
+"id": "chr034_c00_0",
+"idx": 241,
+"tab": "main",
+"area": "Gral of Erebos - Top Level",
+"name": "McBurn the Blazing Demon"
+},
+{
+"id": "mon075",
+"idx": 242,
+"tab": "main",
+"area": "Gral of Erebos - Middle Level",
+"name": "Zaphkiel"
+},
+{
+"id": "mon076",
+"idx": 243,
+"tab": "main",
+"area": "Gral of Erebos - Middle Level",
+"name": "Archangel"
+},
+{
+"id": "mon308_c00",
+"idx": 244,
+"tab": "main",
+"area": "Gral of Erebos - Middle Level",
+"name": "True Abaddon"
+},
+{
+"id": "chr031_0",
+"idx": 245,
+"tab": "main",
+"area": "Gral of Erebos - Middle Level",
+"name": "Shirley the Sanguine Ogre"
+},
+{
+"id": "chr025",
+"idx": 246,
+"tab": "main",
+"area": "Gral of Erebos - Middle Level",
+"name": "Kreuger the Severing Eclipse"
+},
+{
+"id": "chr028_0",
+"idx": 247,
+"tab": "main",
+"area": "Gral of Erebos - Middle Level",
+"name": "Azure Siegfried"
+},
+{
+"id": "chr030",
+"idx": 248,
+"tab": "main",
+"area": "Gral of Erebos - Middle Level",
+"name": "Jaeger King Rutger"
+},
+{
+"id": "mon077",
+"idx": 249,
+"tab": "main",
+"area": "Gral of Erebos - Lower Level",
+"name": "Dark Knight"
+},
+{
+"id": "mon078",
+"idx": 250,
+"tab": "main",
+"area": "Gral of Erebos - Lower Level",
+"name": "Greater Devil"
+},
+{
+"id": "mon309_c00",
+"idx": 251,
+"tab": "main",
+"area": "Gral of Erebos - Lower Level",
+"name": "Arachne Zigma"
+},
+{
+"id": "chr009",
+"idx": 252,
+"tab": "main",
+"area": "Gral of Erebos - Lower Level",
+"name": "Millium the White Rabbit"
+},
+{
+"id": "chr023",
+"idx": 253,
+"tab": "main",
+"area": "Gral of Erebos - Lower Level",
+"name": "Major Claire"
+},
+{
+"id": "chr024",
+"idx": 254,
+"tab": "main",
+"area": "Gral of Erebos - Lower Level",
+"name": "Major Lechter"
+},
+{
+"id": "chr022",
+"idx": 255,
+"tab": "main",
+"area": "Gral of Erebos - Lower Level",
+"name": "Governor General Rufus"
+},
+{
+"id": "mon079",
+"idx": 256,
+"tab": "main",
+"area": "Gral of Erebos - Bottom Level",
+"name": "Afterglow Vessel"
+},
+{
+"id": "mon079_c00",
+"idx": 257,
+"tab": "main",
+"area": "Gral of Erebos - Bottom Level",
+"name": "Shadow Vessel"
+},
+{
+"id": "mon451",
+"idx": 258,
+"tab": "main",
+"area": "Gral of Erebos - Bottom Level",
+"name": "Nameless One"
+},
+{
+"id": "rob010",
+"idx": 259,
+"tab": "main",
+"area": "D. Knight/P. Soldat Fights",
+"name": "Drakkhen II - Rean"
+},
+{
+"id": "rob012_c00",
+"idx": 260,
+"tab": "main",
+"area": "D. Knight/P. Soldat Fights",
+"name": "Hector Mk. II - Ash"
+},
+{
+"id": "rob020_0",
+"idx": 261,
+"tab": "main",
+"area": "D. Knight/P. Soldat Fights",
+"name": "Aion Type-γ II"
+},
+{
+"id": "rob020_1",
+"idx": 262,
+"tab": "main",
+"area": "D. Knight/P. Soldat Fights",
+"name": "Aion Type-γ II"
+},
+{
+"id": "rob000_0",
+"idx": 263,
+"tab": "main",
+"area": "D. Knight/P. Soldat Fights",
+"name": "Valimar - Rean"
+},
+{
+"id": "rob010_c12",
+"idx": 264,
+"tab": "main",
+"area": "D. Knight/P. Soldat Fights",
+"name": "Spiegel S - Cedric"
+},
+{
+"id": "rob010_c10a_0",
+"idx": 265,
+"tab": "main",
+"area": "D. Knight/P. Soldat Fights",
+"name": "Spiegel S - Fritz"
+},
+{
+"id": "rob010_c10b_0",
+"idx": 266,
+"tab": "main",
+"area": "D. Knight/P. Soldat Fights",
+"name": "Spiegel S - Ada"
+},
+{
+"id": "rob021",
+"idx": 267,
+"tab": "main",
+"area": "D. Knight/P. Soldat Fights",
+"name": "Aion Type-β II"
+},
+{
+"id": "rob012_0",
+"idx": 268,
+"tab": "main",
+"area": "D. Knight/P. Soldat Fights",
+"name": "Hector Mk. II - Randy"
+},
+{
+"id": "rob010_c13_0",
+"idx": 269,
+"tab": "main",
+"area": "D. Knight/P. Soldat Fights",
+"name": "Spiegel S - Aurelia"
+},
+{
+"id": "rob010_c13_1",
+"idx": 270,
+"tab": "main",
+"area": "D. Knight/P. Soldat Fights",
+"name": "Spiegel S - Aurelia"
+},
+{
+"id": "rob022_1",
+"idx": 271,
+"tab": "main",
+"area": "D. Knight/P. Soldat Fights",
+"name": "Aion Type-α II"
+},
+{
+"id": "rob022_2",
+"idx": 272,
+"tab": "main",
+"area": "D. Knight/P. Soldat Fights",
+"name": "Aion Type-α II"
+},
+{
+"id": "rob022_3",
+"idx": 273,
+"tab": "main",
+"area": "D. Knight/P. Soldat Fights",
+"name": "Aion Type-α II"
+},
+{
+"id": "rob000_1",
+"idx": 274,
+"tab": "main",
+"area": "D. Knight/P. Soldat Fights",
+"name": "Valimar - Rean"
+},
+{
+"id": "rob012_1",
+"idx": 275,
+"tab": "main",
+"area": "D. Knight/P. Soldat Fights",
+"name": "Hector Mk. II - Randy"
+},
+{
+"id": "rob014_0",
+"idx": 276,
+"tab": "main",
+"area": "D. Knight/P. Soldat Fights",
+"name": "Goliath Noa - Altina"
+},
+{
+"id": "rob014_1",
+"idx": 277,
+"tab": "main",
+"area": "D. Knight/P. Soldat Fights",
+"name": "Goliath Noa - Altina"
+},
+{
+"id": "mon450_1",
+"idx": 278,
+"tab": "main",
+"area": "D. Knight/P. Soldat Fights",
+"name": "True Zoro-Agruga"
+},
+{
+"id": "rob010_c10a_1",
+"idx": 279,
+"tab": "main",
+"area": "D. Knight/P. Soldat Fights",
+"name": "Spiegel S - Fritz"
+},
+{
+"id": "rob010_c10b_1",
+"idx": 280,
+"tab": "main",
+"area": "D. Knight/P. Soldat Fights",
+"name": "Spiegel S - Ada"
+},
+{
+"id": "mon451_c00_0",
+"idx": 281,
+"tab": "main",
+"area": "D. Knight/P. Soldat Fights",
+"name": "Nameless One"
+},
+{
+"id": "mon451_c02_0",
+"idx": 282,
+"tab": "main",
+"area": "D. Knight/P. Soldat Fights",
+"name": "Nameless One"
+},
+{
+"id": "mon011_0",
+"idx": 283,
+"tab": "extra",
+"area": "EXTRA",
+"name": "Attack Dog"
+},
+{
+"id": "mon018_0",
+"idx": 284,
+"tab": "extra",
+"area": "EXTRA",
+"name": "Agilataran"
+},
+{
+"id": "mon009_0",
+"idx": 285,
+"tab": "extra",
+"area": "EXTRA",
+"name": "Crop Muncher"
+},
+{
+"id": "mon025_0",
+"idx": 286,
+"tab": "extra",
+"area": "EXTRA",
+"name": "Tagamemnon"
+},
+{
+"id": "mon047_0",
+"idx": 287,
+"tab": "extra",
+"area": "EXTRA",
+"name": "Blade Fang"
+},
+{
+"id": "mon046_c00_0",
+"idx": 288,
+"tab": "extra",
+"area": "EXTRA",
+"name": "Ice Condor"
+},
+{
+"id": "mon041_0",
+"idx": 289,
+"tab": "extra",
+"area": "EXTRA",
+"name": "Great Geenew"
+},
+{
+"id": "mon055_0",
+"idx": 290,
+"tab": "extra",
+"area": "EXTRA",
+"name": "Killer Shmark"
+},
+{
+"id": "mon060_0",
+"idx": 291,
+"tab": "extra",
+"area": "EXTRA",
+"name": "Scalyptera"
+},
+{
+"id": "mon058_0",
+"idx": 292,
+"tab": "extra",
+"area": "EXTRA",
+"name": "Billgasso"
+},
+{
+"id": "mon059_0",
+"idx": 293,
+"tab": "extra",
+"area": "EXTRA",
+"name": "Mother Billgasso"
+},
+{
+"id": "mon065_0",
+"idx": 294,
+"tab": "extra",
+"area": "EXTRA",
+"name": "Tail Jumper"
+},
+{
+"id": "mon028_c01_0",
+"idx": 295,
+"tab": "extra",
+"area": "EXTRA",
+"name": "Sinister Hornet"
+},
+{
+"id": "mon022_c00_0",
+"idx": 296,
+"tab": "extra",
+"area": "EXTRA",
+"name": "Goldcider"
+},
+{
+"id": "mon400_0",
+"idx": 297,
+"tab": "extra",
+"area": "EXTRA",
+"name": "Magic Knight Zelsheim"
+},
+{
+"id": "mon350_0",
+"idx": 298,
+"tab": "extra",
+"area": "EXTRA",
+"name": "Seah Unsurtr"
+},
+{
+"id": "mon352_0",
+"idx": 299,
+"tab": "extra",
+"area": "EXTRA",
+"name": "Urkganon"
+}
+]
+}

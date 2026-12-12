@@ -1,0 +1,12 @@
+Trails of Cold Steel
+Save: <saves>/save056.dat
+Modified: <time>   Location: Thors Military Academy   Chapter: Final Chapter
+
+== Chests ======================================================
+  chests: 199/199
+
+  PARTIALLY OPENED maps (0)  <- check these
+
+  NOT STARTED maps (0)
+
+  COMPLETE maps: 64  (-v to list them and show contents everywhere)

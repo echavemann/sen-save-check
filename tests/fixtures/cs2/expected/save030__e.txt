@@ -1,0 +1,168 @@
+Trails of Cold Steel II
+Save: <saves>/save030.dat
+Modified: <time>   Location: Dvance's Diner   Chapter: Act 2
+
+== Enemy notebook ==============================================
+  Main notebook: 173/331 met, 173/331 fully scanned
+    (your best save for this tab is save061.dat: 326/331 scanned)
+    never met:     #5    Jaeger Dropout         Eisengard Range
+    never met:     #6    Shadow Dancer          Eisengard Range
+    never met:     #7    Venom Demon            Eisengard Range
+    never met:     #8    Steel Golem            Eisengard Range
+    never met:     #10   Lindbaum               Eisengard Range
+    never met:     #22   Sasquatch              Ymir Valley
+    never met:     #29   Heidrun                Lunaria Park
+    never met:     #45   Jormungand             Celdic Highway
+    never met:     #50   Lullaby Frog           E. Trista Highway
+    never met:     #51   Vamp Raptor            E. Trista Highway
+    never met:     #52   Ball Bat               E. Trista Highway
+    never met:     #53   Attack Dog G           E. Trista Highway
+    never met:     #54   Thunder Hydra          E. Trista Highway
+    never met:     #55   Goliath B              E. Trista Highway
+    never met:     #56   Kestrel B              E. Trista Highway
+    never met:     #72   Dark Papillon          Terra Shrine
+    never met:     #73   Orderbelisk            Terra Shrine
+    never met:     #74   Dissolution Slug       Terra Shrine
+    never met:     #75   Minos Demon            Terra Shrine
+    never met:     #76   Tildawn Gaia           Terra Shrine
+    never met:     #90   Nereid                 Highlands - South
+    never met:     #107  Guilder Quaker         Highlands - NE
+    never met:     #113  Stone Stalker          Aria Shrine
+    never met:     #114  Claydoll               Aria Shrine
+    never met:     #115  Star Lambda            Aria Shrine
+    never met:     #116  Cherubic Gate          Aria Shrine
+    never met:     #117  Tildawn Pazu           Aria Shrine
+    never met:     #141  Shadow Spirit          Lohengrin Castle
+    never met:     #142  Wandering Armor        Lohengrin Castle
+    never met:     #143  Wandering Sword        Lohengrin Castle
+    never met:     #144  Dark Canine            Lohengrin Castle
+    never met:     #145  Death Slugger          Lohengrin Castle
+    never met:     #146  Lucifuge               Lohengrin Castle
+    never met:     #156  Gillagance             Aqua Shrine
+    never met:     #157  Ghastly Frog           Aqua Shrine
+    never met:     #158  Glaceron               Aqua Shrine
+    never met:     #159  Great Sharkodile       Aqua Shrine
+    never met:     #160  Tildawn Glacia         Aqua Shrine
+    never met:     #175  Mad Weed               North Kreuzen Hwy
+    never met:     #176  Egg Viper              North Kreuzen Hwy
+    never met:     #177  Were Falena            North Kreuzen Hwy
+    never met:     #178  Cursed Roses           North Kreuzen Hwy
+    never met:     #179  Abearddon              North Kreuzen Hwy
+    never met:     #185  Anteater               Aurochs Canyon
+    never met:     #186  War Mantis             Aurochs Canyon
+    never met:     #187  Stealth Turtle         Aurochs Canyon
+    never met:     #188  Attack Dog             Aurochs Canyon
+    never met:     #189  Green Raccoon          Aurochs Canyon
+    never met:     #190  Hornteater             Aurochs Canyon
+    never met:     #191  Zwordar                Aurochs Canyon
+    never met:     #192  Volceron               Aurochs Canyon
+    never met:     #205  Combat Shell Type-F    Courageous
+    never met:     #206  Combat Shell Type-F2   Courageous
+    never met:     #208  Combat Shell Type-A2   Courageous
+    never met:     #209  Combat Shell Type-S    Courageous
+    never met:     #210  Combat Shell Type-S2   Courageous
+    never met:     #230  Crimson Dragonfly      Nortia Highway
+    never met:     #231  Rock Serpent           Nortia Highway
+    never met:     #232  Blue Horn              Nortia Highway
+    never met:     #233  Mad Penguin            Nortia Highway
+    never met:     #234  Jeweled Ripper         Nortia Highway
+    never met:     #235  Sharkodile             Nortia Highway
+    never met:     #236  Fate Spinner           Nortia Highway
+    never met:     #237  Hydra                  Nortia Highway
+    never met:     #238  Goliath                Nortia Highway
+    never met:     #239  Agnagarn               Nortia Highway
+    never met:     #240  Bomb Spider            Sachsen Mtn Path
+    never met:     #241  Cryon Bit              Sachsen Mtn Path
+    never met:     #242  Dancing Owl            Sachsen Mtn Path
+    never met:     #243  Death Sickle           Sachsen Mtn Path
+    never met:     #244  Roc                    Sachsen Mtn Path
+    never met:     #245  Gespard                Sachsen Mtn Path
+    never met:     #246  Blade Cougar           Sachsen Iron Mine
+    never met:     #247  Jaeger - Gun           Sachsen Iron Mine
+    never met:     #248  Jaeger - Sword         Sachsen Iron Mine
+    never met:     #249  Vogel XX               Reinford HQ
+    never met:     #250  Beep Seeker III        Reinford HQ
+    never met:     #251  Phalanx J9             Reinford HQ
+    never met:     #252  Zephyranthes           Reinford HQ
+    never met:     #253  Shigure                Reinford HQ
+    never met:     #254  Regenenkopf Type-0     Reinford HQ
+    never met:     #255  Magma Drome            Ignis Shrine
+    never met:     #256  Soul Geist             Ignis Shrine
+    never met:     #257  Hinomikoto             Ignis Shrine
+    never met:     #258  Surtr                  Ignis Shrine
+    never met:     #259  Tildawn Flamme         Ignis Shrine
+    never met:     #260  Magic Knight Direwolf  Shrine Depths
+    never met:     #261  Magic Knight Heavy Ruby Shrine Depths
+    never met:     #262  Magic Knight Isra-Zeriel Shrine Depths
+    never met:     #263  Grianos-Aura           Shrine Depths
+    never met:     #264  Kestrel                Aurochs Fort
+    never met:     #265  Blade Cougar           Aurochs Fort
+    never met:     #266  Northern Jaeger - Gun  Aurochs Fort
+    never met:     #267  Northern Jaeger - Sword Aurochs Fort
+    never met:     #268  Vogel XX               Aurochs Fort
+    never met:     #269  Beep Seeker III        Aurochs Fort
+    never met:     #270  Phalanx J9             Aurochs Fort
+    never met:     #271  Provincial Army Soldier Aurochs Fort
+    never met:     #272  Kazakh Doven G         Aurochs Fort
+    never met:     #273  B-Zephyranthes         Aurochs Fort
+    never met:     #274  Provincial Army Officer Aurochs Fort
+    never met:     #275  Sleipnir               Aurochs Fort
+    never met:     #276  Duvalie                Aurochs Fort
+    never met:     #277  Patrick                Thors Academy
+    never met:     #278  Celestin               Thors Academy
+    never met:     #279  Vincent                Thors Academy
+    never met:     #280  Sariffa                Thors Academy
+    never met:     #281  Ferris                 Thors Academy
+    never met:     #282  Lambert                Thors Academy
+    never met:     #283  Friedel                Thors Academy
+    never met:     #284  Edel                   Thors Academy
+    never met:     #285  Kazakh Doven G         Karel Imperial Villa
+    never met:     #286  Imperial Guardsman     Karel Imperial Villa
+    never met:     #287  Sleipnir               Karel Imperial Villa
+    never met:     #288  Imperial Guard Officer Karel Imperial Villa
+    never met:     #289  G-Zephyranthes         Karel Imperial Villa
+    never met:     #290  Altina                 Karel Imperial Villa
+    never met:     #291  Ebony Pawn             Infernal Castle 1F
+    never met:     #292  Blood Brand            Infernal Castle 1F
+    never met:     #293  Judge Pillar           Infernal Castle 1F
+    never met:     #294  Nebilim                Infernal Castle 1F
+    never met:     #295  Seraphic Gate          Infernal Castle 1F
+    never met:     #296  Tildawn                Infernal Castle 1F
+    never met:     #297  Ol-Gadia               Infernal Castle 1F
+    never met:     #298  Magic Knight Ashurei   Infernal Castle 1F
+    never met:     #299  Balancing Clown        Infernal Castle 1F
+    never met:     #300  Duvalie                Infernal Castle 1F
+    never met:     #301  Bleublanc              Infernal Castle 1F
+    never met:     #302  Black Widow            Infernal Castle 2F
+    never met:     #303  Ramon                  Infernal Castle 2F
+    never met:     #304  Tyrant                 Infernal Castle 2F
+    never met:     #305  Magma Serpent          Infernal Castle 2F
+    never met:     #306  Crimsondile            Infernal Castle 2F
+    never met:     #307  Grim-Zanak             Infernal Castle 2F
+    never met:     #308  Abaddon                Infernal Castle 2F
+    never met:     #309  Reaver Garmr           Infernal Castle 2F
+    never met:     #310  Judgment Javelin       Infernal Castle 2F
+    never met:     #311  Xeno                   Infernal Castle 2F
+    never met:     #312  Leonidas               Infernal Castle 2F
+    never met:     #313  Black Ooze             Infernal Castle 3F
+    never met:     #314  Demonic Mirror         Infernal Castle 3F
+    never met:     #315  Demon Rider            Infernal Castle 3F
+    never met:     #316  Pit Demon              Infernal Castle 3F
+    never met:     #317  Freezing Knight        Infernal Castle 3F
+    never met:     #318  Nosferatu              Infernal Castle 3F
+    never met:     #319  Greater Devil          Infernal Castle 3F
+    never met:     #320  Elvavria R             Infernal Castle 3F
+    never met:     #321  McBurn                 Infernal Castle 3F
+    never met:     #322  Hades Pillar           Vermillion Throne
+    never met:     #323  Regna Bersel           Vermillion Throne
+    never met:     #324  NT-I                   Vermillion Throne
+    never met:     #325  Crow                   Vermillion Throne
+    never met:     #326  Vita Clotilde          Vermillion Throne
+    never met:     #327  Divine Knight Ordine   Vermillion Throne
+    never met:     #328  Vermillion Weapon      Vermillion Throne
+    never met:     #329  Vermillion Apocalypse  Vermillion Throne
+    never met:     #330  Vermillion Apocalypse  Vermillion Throne
+    never met:     #331  Vermillion Apocalypse  Vermillion Throne
+  EXTRA tab: 12/108 met, 10/108 fully scanned
+    (your best save for this tab is save061.dat: 23/108 scanned)
+    (use --extra to list)

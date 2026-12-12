@@ -1,0 +1,17 @@
+Trails of Cold Steel II
+Save: <saves>/save061.dat
+Modified: <time>   Location: Main Building 2F   Chapter: Epilogue
+
+== Chests ======================================================
+  Spoils of War: 221/221   chests: 231/237   trial: 25/25
+
+  PARTIALLY OPENED maps (3)  <- check these
+    m5000  Geofront E - Block 1 *                    4/5    missing: tbox03=monster chest
+    m5020  Geofront E - Block 2 *                    2/5    missing: tbox02=EP Charge IV; tbox03=Strega-S; tbox04=Emergency Puppet
+    m5030  Geofront E - Block 3 *                    4/6    missing: tbox01=Strega-P; tbox02=monster chest
+
+  NOT STARTED maps (0)
+
+  COMPLETE maps: 73  (-v to list them and show contents everywhere)
+  * not counted toward Spoils of War
+  kbox = trial chest

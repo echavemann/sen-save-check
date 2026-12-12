@@ -1,0 +1,24 @@
+Trails of Cold Steel II
+Save: <saves>/save061.dat
+Modified: <time>   Location: Main Building 2F   Chapter: Epilogue
+
+== Bonding (Rean) ==============================================
+                   Lv   EXP  to next   final event (12/30)
+  Alisa             7  8971      max   EXP ok (6000)
+  Elliot            4  3737      763   short 2263 (6000)
+  Laura             5  5949       51   short 51 (6000)
+  Machias           5  4865     1135   short 1135 (6000)
+  Emma              5  4613     1387   short 1387 (6000)
+  Jusis             4  4025      475   short 1975 (6000)
+  Fie               5  5807      193   short 193 (6000)
+  Gaius             4  4370      130   short 1630 (6000)
+  Millium           5  4725     1275   short 1275 (6000)
+  Sara              5  5438      562   short 562 (6000)
+  Angelica *        4  3313     1187
+  Towa *            5  4803     1197   EXP ok (4500)
+  Sharon            3  2590      410
+  Claire            3  2076      924
+  Toval             3  2263      737
+  Elise *           3  2022      978
+  Alfin *           4  4318      182   short 182 (4500)
+  * hidden in game. Final event also needs the 12/26 bonding event (+ Blade/Mech partner for Class VII & Sara).
