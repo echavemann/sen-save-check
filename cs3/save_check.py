@@ -1,8 +1,7 @@
-#!/usr/bin/env python3
-"""Trails of Cold Steel III (PC, NISA) save checker: story, chests, enemy notebook, links.
+"""Trails of Cold Steel III (PC, NISA) save checker: chests, enemy notebook, links.
 
     uv run cs3-check                 # newest save, every section
-    uv run cs3-check --no-chests     # turn a section off
+    uv run cs3-check -c              # only chests (-c chests, -e enemies, -b bonding; combine: -bec)
     uv run cs3-check --all           # one line per save
     uv run cs3-check path/to/save.dat
 
@@ -18,13 +17,9 @@ Chests: opcode 54 0D in data/scripts/scena/dat_en (224 unique flags, no trial ch
 Unverified: chapter numbers past 1, link EXP thresholds (not in the game tables or exe),
 and the separate CS3 bonding level (t_likelv.tbl, max 5) is not located in the save yet.
 """
-import os, sys
+import os
 
-try:
-    from sencore.core import Game, run
-except ImportError:   # run as a plain script from the repo
-    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-    from sencore.core import Game, run
+from sencore.core import Game, run
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -52,6 +47,3 @@ GAME = Game(
 
 def main(argv=None):
     run(GAME, argv)
-
-if __name__ == "__main__":
-    main()

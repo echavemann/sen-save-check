@@ -1,8 +1,7 @@
-#!/usr/bin/env python3
-"""Trails of Cold Steel II (PC) save checker: story, chests, enemy notebook, bonding.
+"""Trails of Cold Steel II (PC) save checker: chests, enemy notebook, bonding.
 
     uv run cs2-check                 # newest save, every section
-    uv run cs2-check --no-chests     # turn a section off
+    uv run cs2-check -c              # only chests (-c chests, -e enemies, -b bonding; combine: -bec)
     uv run cs2-check --extra         # also list EXTRA-tab enemies
     uv run cs2-check path/to/save.dat
 
@@ -12,13 +11,9 @@ CS2 offsets (493,976-byte PC save, Saved Games/Falcom/ed8_2):
   0x71210  enemy records, 0x30 bytes each: name[0x20], u16 info mask (0x7FFF = analyzed)
 Chests: opcode 4A 0D (237 regular, 221 for Spoils of War excluding Geofront E, 25 trial).
 """
-import os, sys
+import os
 
-try:
-    from sencore.core import Game, run
-except ImportError:   # run as a plain script from the repo
-    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-    from sencore.core import Game, run
+from sencore.core import Game, run
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -45,6 +40,3 @@ GAME = Game(
 
 def main(argv=None):
     run(GAME, argv)
-
-if __name__ == "__main__":
-    main()

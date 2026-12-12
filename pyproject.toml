@@ -1,18 +1,14 @@
 [project]
 name = "sen-save-check"
 version = "0.2.0"
-description = "Read-only save checkers for Trails of Cold Steel (chests, enemy notebook, bonding, story)"
+description = "Read-only save checkers for Trails of Cold Steel (chests, enemy notebook, bonding)"
 requires-python = ">=3.9"
 dependencies = []
 
 [project.scripts]
-save-check = "sencore.cli:main"
 cs1-check = "cs1.save_check:main"
 cs2-check = "cs2.save_check:main"
 cs3-check = "cs3.save_check:main"
-cs2-chests = "cs2.cs2_chests:main"
-cs2-progress = "cs2.cs2_progress:main"
-cs2-links = "cs2.cs2_links:main"
 
 [build-system]
 requires = ["hatchling"]
