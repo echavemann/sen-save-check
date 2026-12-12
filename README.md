@@ -1,6 +1,6 @@
 # sen save checkers
 
-a vibed save checker for the trails series, in the spirit of the zero/azure completion process: per-map chest tracking, enemy notebook tracking, and the hidden bonding levels the games don't show you.
+a vibed save checker for the trails series, designed to save time. per-map chest tracking, enemy notebook tracking, and hidden bonding levels.
 
 ## game support
 
