@@ -1,7 +1,6 @@
 Trails of Cold Steel III
 Save: <saves>/save030.dat
 Modified: <time>   Location: Einhel LV3 - Depths   Chapter: Chapter 3
-  note: CS3 support is new: chapter names past Chapter 1 and the bonding-level offset are unverified.
 
 == Combat links (Rean) =========================================
                    Lv   EXP

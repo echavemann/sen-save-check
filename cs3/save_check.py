@@ -43,7 +43,6 @@ GAME = Game(
     enemy_base=0x6D444, enemy_stride=0x30,
     ckpt_file=os.path.join(CS3_BASE, "checkpoints.json"),
     data_file=os.path.join(CS3_BASE, "gamedata.json"),
-    notes=["CS3 support is new: chapter names past Chapter 1 and the bonding-level offset are unverified."],
 )
 
 def main(argv=None):
