@@ -21,7 +21,7 @@ import os
 
 from sencore.core import Game, run
 
-HERE = os.path.dirname(os.path.abspath(__file__))
+CS3_BASE = os.path.dirname(os.path.abspath(__file__))
 
 GAME = Game(
     key="cs3", title="Trails of Cold Steel III", install_dir="The Legend of Heroes Trails of Cold Steel III",
@@ -41,7 +41,8 @@ GAME = Game(
     hidden=set(), final={}, final_label="", final_note="",
     link_title="Combat links (Rean)",
     enemy_base=0x6D444, enemy_stride=0x30,
-    ckpt_file=os.path.join(HERE, "checkpoints.json"),
+    ckpt_file=os.path.join(CS3_BASE, "checkpoints.json"),
+    data_file=os.path.join(CS3_BASE, "gamedata.json"),
     notes=["CS3 support is new: chapter names past Chapter 1 and the bonding-level offset are unverified."],
 )
 

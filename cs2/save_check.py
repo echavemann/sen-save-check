@@ -15,7 +15,7 @@ import os
 
 from sencore.core import Game, run
 
-HERE = os.path.dirname(os.path.abspath(__file__))
+CS2_BASE = os.path.dirname(os.path.abspath(__file__))
 
 GAME = Game(
     key="cs2", title="Trails of Cold Steel II", install_dir="Trails of Cold Steel II",
@@ -35,7 +35,8 @@ GAME = Game(
     final_label="12/30",
     final_note="Final event also needs the 12/26 bonding event (+ Blade/Mech partner for Class VII & Sara).",
     enemy_base=0x71210, enemy_stride=0x30,
-    ckpt_file=os.path.join(HERE, "checkpoints.json"),
+    ckpt_file=os.path.join(CS2_BASE, "checkpoints.json"),
+    data_file=os.path.join(CS2_BASE, "gamedata.json"),
 )
 
 def main(argv=None):

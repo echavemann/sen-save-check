@@ -3,7 +3,7 @@
 Expected output lives in tests/fixtures/<game>/expected/. After an intended
 output change, re-record it with:  UPDATE_GOLDEN=1 uv run pytest
 """
-import contextlib, gzip, io, json, os, re
+import contextlib, gzip, io, os, re
 
 import pytest
 
@@ -22,15 +22,6 @@ def saves_of(key):
     return sorted(f[:-3] for f in os.listdir(os.path.join(FIX, key, "saves")))
 
 
-@pytest.fixture(scope="module")
-def gamedata():
-    out = {}
-    for key in GAMES:
-        with open(os.path.join(FIX, key, "gamedata.json"), encoding="utf8") as f:
-            out[key] = json.load(f)
-    return out
-
-
 @pytest.fixture
 def save_dir(tmp_path):
     """Unpack one game's fixture saves into a temp dir, oldest-first mtimes."""
@@ -45,12 +36,10 @@ def save_dir(tmp_path):
     return make
 
 
-def report(g, gamedata, monkeypatch, argv, save_dir):
-    monkeypatch.setattr(core, "load_chests", lambda g_, _dir: gamedata[g_.key]["chests"])
-    monkeypatch.setattr(core, "load_notebook", lambda g_, _dir: gamedata[g_.key]["notebook"])
+def report(g, argv, save_dir):
     buf = io.StringIO()
     with contextlib.redirect_stdout(buf):
-        core.run(g, argv + ["--game", "unused", "--saves", str(save_dir)])
+        core.run(g, argv + ["--saves", str(save_dir)])
     out = buf.getvalue().replace(str(save_dir), "<saves>")
     return re.sub(r"\d{4}-\d\d-\d\d \d\d:\d\d", "<time>", out)
 
@@ -70,16 +59,16 @@ def check_golden(text, *parts):
 
 @pytest.mark.parametrize("case", CASES)
 @pytest.mark.parametrize("key,save", [(k, s) for k in GAMES for s in saves_of(k)])
-def test_report(key, save, case, gamedata, monkeypatch, save_dir):
+def test_report(key, save, case, save_dir):
     d = save_dir(key)
-    text = report(GAMES[key], gamedata, monkeypatch, [str(d / save)] + CASES[case], d)
+    text = report(GAMES[key], [str(d / save)] + CASES[case], d)
     check_golden(text, key, "expected", f"{save[:-4]}__{case}.txt")
 
 
 @pytest.mark.parametrize("key", GAMES)
-def test_timeline(key, gamedata, monkeypatch, save_dir):
+def test_timeline(key, save_dir):
     d = save_dir(key)
-    check_golden(report(GAMES[key], gamedata, monkeypatch, ["--all"], d), key, "expected", "timeline.txt")
+    check_golden(report(GAMES[key], ["--all"], d), key, "expected", "timeline.txt")
 
 
 SECTION_TITLES = ("Chests", "Enemy notebook", "Bonding (Rean)", "Combat links (Rean)")
@@ -92,20 +81,20 @@ SECTION_TITLES = ("Chests", "Enemy notebook", "Bonding (Rean)", "Combat links (R
     (["--no-chests"], ["Enemy notebook", "links"]),
 ])
 @pytest.mark.parametrize("key", GAMES)
-def test_section_flags(key, argv, want, gamedata, monkeypatch, save_dir):
+def test_section_flags(key, argv, want, save_dir):
     d = save_dir(key)
     g = GAMES[key]
-    text = report(g, gamedata, monkeypatch, argv, d)
+    text = report(g, argv, d)
     shown = re.findall(r"^== (.+?) =+$", text, re.M)
     assert shown == [g.link_title if w == "links" else w for w in want]
 
 
 @pytest.mark.parametrize("key", GAMES)
-def test_default_is_not_verbose(key, gamedata, monkeypatch, save_dir):
+def test_default_is_not_verbose(key, save_dir):
     d = save_dir(key)
     g = GAMES[key]
-    quiet = report(g, gamedata, monkeypatch, ["-c"], d)
-    loud = report(g, gamedata, monkeypatch, ["-c", "-v"], d)
+    quiet = report(g, ["-c"], d)
+    loud = report(g, ["-c", "-v"], d)
     assert "(-v to list them" in quiet and "COMPLETE maps (" not in quiet
     assert "COMPLETE maps (" in loud
 

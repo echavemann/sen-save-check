@@ -45,6 +45,7 @@ class Game:
     enemy_base: int
     enemy_stride: int
     ckpt_file: str
+    data_file: str                   # bundled chest/notebook tables (gamedata.json)
     trophy_exclude: Optional[Tuple[str, ...]] = None   # map prefixes outside the chest trophy
     trophy_name: str = ""
     clears_off: Optional[int] = None  # u16 completed-playthrough counter
@@ -91,7 +92,7 @@ def find_game_dir(g: Game):
         d = os.path.join(lib, "steamapps", "common", g.install_dir)
         if os.path.isdir(os.path.join(d, "data", "scripts", "scena", g.lang)):
             return d
-    sys.exit(f"Could not find the {g.title} install; pass --game.")
+    return None
 
 def list_saves(g: Game, save_dir):
     fs = [f for f in glob.glob(os.path.join(save_dir, "*.dat"))
@@ -100,6 +101,15 @@ def list_saves(g: Game, save_dir):
     return sorted(fs, key=os.path.getmtime)
 
 # ---------------------------------------------------------------- game data
+def load_gamedata(g: Game):
+    """The chest and notebook tables, as extracted from the game by extract_gamedata."""
+    with open(g.data_file, encoding="utf8") as f:
+        return json.load(f)
+
+def extract_gamedata(g: Game, game_dir):
+    """Read the chest and notebook tables out of a game install."""
+    return dict(chests=extract_chests(g, game_dir), notebook=extract_notebook(g, game_dir))
+
 def _tbl_header_end(data: bytes):
     """CS2+ tables start with u16 entry count, u32 tag count, then (name\\0, u32 count)
     per tag. Skip that so a tag name in the header isn't read as an entry. CS1 has none."""
@@ -126,7 +136,7 @@ def tbl_entries(data: bytes, tag: bytes):
 def _text(g: Game, game_dir, name):
     return open(os.path.join(game_dir, "data", "text", g.lang, name), "rb").read()
 
-def load_chests(g: Game, game_dir):
+def extract_chests(g: Game, game_dir):
     places = {}
     for e in tbl_entries(_text(g, game_dir, "t_place.tbl"), b"PlaceTableData"):
         s = e[4:].split(b"\0")
@@ -160,7 +170,7 @@ def load_chests(g: Game, game_dir):
                                          trial=name.startswith("k"), contents=what, flag=flag))
     return list(chests.values())
 
-def load_notebook(g: Game, game_dir):
+def extract_notebook(g: Game, game_dir):
     """t_notemons.tbl entries as dicts with tab = 'main' | 'extra' (others dropped)."""
     disp = {}
     for e in tbl_entries(_text(g, game_dir, "t_mons.tbl"), b"status"):
@@ -429,7 +439,6 @@ def build_parser(desc):
     ap.add_argument("--all", action="store_true", help="one summary line per save")
     ap.add_argument("--calibrate", action="store_true", help="rebuild story checkpoints")
     ap.add_argument("-v", "--verbose", action="store_true", help="list every unopened chest")
-    ap.add_argument("--game", help="game install dir")
     ap.add_argument("--saves", help="save dir")
     return ap
 
@@ -444,19 +453,19 @@ def pick_sections(a):
 
 def run(g: Game, argv=None, args=None):
     a = pick_sections(args or build_parser(f"{g.title} (PC) save checker").parse_args(argv))
-    game = a.game or find_game_dir(g)
     save_dir = a.saves or find_save_dir(g)
     saves = list_saves(g, save_dir) if save_dir else []
     path = a.save or (saves[-1] if saves else None)
     if not path:
         sys.exit(f"No {g.title} saves found; pass --saves.")
-    chests = load_chests(g, game)
+    data = load_gamedata(g)
+    chests = data["chests"]
     chest_flags = {c["flag"] for c in chests}
     if a.calibrate:
         calibrate(g, saves, chest_flags); return
     rows = [(p,) + read_save(g, p) for p in saves]
     if a.all:
-        timeline(g, rows, chests, load_notebook(g, game)); return
+        timeline(g, rows, chests, data["notebook"]); return
 
     d, loc = read_save(g, path)
     print(f"{g.title}\nSave: {path}\nModified: "
@@ -469,7 +478,7 @@ def run(g: Game, argv=None, args=None):
         section_chests(g, d, chests, a.verbose, rows)
     if a.enemies:
         _section("Enemy notebook")
-        section_enemies(g, d, load_notebook(g, game), a.extra, rows)
+        section_enemies(g, d, data["notebook"], a.extra, rows)
     if a.bonding:
         _section(g.link_title)
         section_bonding(g, d)
