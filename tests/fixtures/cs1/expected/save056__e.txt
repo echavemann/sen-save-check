@@ -1,0 +1,13 @@
+Trails of Cold Steel
+Save: <saves>/save056.dat
+Modified: <time>   Location: Thors Military Academy   Chapter: Final Chapter
+
+== Enemy notebook ==============================================
+  Main notebook: 193/197 met, 192/197 fully scanned
+    not scanned:   #188  NT-I                   Sachsen Iron Mine
+    never met:     #193  Drakkhen               Trista Outskirts
+    never met:     #194  Spiegel                Trista Outskirts
+    never met:     #195  Spiegel                Trista Outskirts
+    never met:     #196  Azure Knight           Trista Outskirts
+  EXTRA tab: 0/14 met, 0/14 fully scanned
+    (use --extra to list)

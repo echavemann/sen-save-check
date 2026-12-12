@@ -1,0 +1,80 @@
+Trails of Cold Steel
+Save: <saves>/save036.dat
+Modified: <time>   Location: Legram, the Lakeside Town   Chapter: Chapter 5
+
+== Enemy notebook ==============================================
+  Main notebook: 126/197 met, 126/197 fully scanned
+    (your best save for this tab is save056.dat: 192/197 scanned)
+    never met:     #18   ply011b                Thors Academy
+    never met:     #19   ply012a                Thors Academy
+    never met:     #46   Purple Ooze            Schoolhouse - 6F
+    never met:     #47   Ghost Soul             Schoolhouse - 6F
+    never met:     #48   Star Lambda            Schoolhouse - 6F
+    never met:     #49   Elvavria               Schoolhouse - 6F
+    never met:     #50   Lunar Bee              Schoolhouse - 7F
+    never met:     #51   Minos Demon            Schoolhouse - 7F
+    never met:     #52   Surtr                  Schoolhouse - 7F
+    never met:     #53   Obsidian Garmr         Schoolhouse - 7F
+    never met:     #54   Ramon                  Schoolhouse - 7F
+    never met:     #55   Rup Kamuy              Schoolhouse - 7F
+    never met:     #56   Thunder Hydra          Schoolhouse - 7F
+    never met:     #57   Steel Golem            Schoolhouse - 7F
+    never met:     #58   Og-Jior                Schoolhouse - 7F
+    never met:     #59   Judge Pillar           Schoolhouse - 7F
+    never met:     #60   Durgnessa              Schoolhouse - 7F
+    never met:     #61   Ashen Fragment         Schoolhouse - 7F
+    never met:     #62   Loa Erebonius          Schoolhouse - 7F
+    never met:     #145  Shadow Spirit          Lohengrin Castle
+    never met:     #146  Wandering Armor        Lohengrin Castle
+    never met:     #147  Wandering Sword        Lohengrin Castle
+    never met:     #148  Dark Canine            Lohengrin Castle
+    never met:     #149  Death Slugger          Lohengrin Castle
+    never met:     #150  Nosferatu              Lohengrin Castle
+    never met:     #151  Tri-Attacker R2        Garrelia Fortress
+    never met:     #152  Tri-Attacker HG        Garrelia Fortress
+    never met:     #153  Phalanx J9             Garrelia Fortress
+    never met:     #154  Zephyranthes           Garrelia Fortress
+    never met:     #155  Terrorist - Sword      Garrelia Fortress
+    never met:     #156  Terrorist - Gun        Garrelia Fortress
+    never met:     #157  R-Zephyranthes         Garrelia Fortress
+    never met:     #158  S (Scarlet)            Garrelia Fortress
+    never met:     #159  Great Grouse           Spina Byroad
+    never met:     #160  Steel Ladybug          Spina Byroad
+    never met:     #161  Greedy Wolf            Spina Byroad
+    never met:     #162  Mad Penguin            Spina Byroad
+    never met:     #163  Hellish Tomartian      Spina Byroad
+    never met:     #164  Rocky Croaker          Spina Byroad
+    never met:     #165  Crimson Dragonfly      Nortia Highway
+    never met:     #166  Rock Serpent           Nortia Highway
+    never met:     #167  Blue Horn              Nortia Highway
+    never met:     #168  Hydra                  Nortia Highway
+    never met:     #169  Dancing Owl            Sachsen Mtn Path
+    never met:     #170  Bomb Spider            Sachsen Mtn Path
+    never met:     #171  Cryon Bit              Sachsen Mtn Path
+    never met:     #172  Death Sickle           Sachsen Mtn Path
+    never met:     #173  Roc                    Sachsen Mtn Path
+    never met:     #174  Turtle Bug             Sachsen Iron Mine
+    never met:     #175  Metal Bat              Sachsen Iron Mine
+    never met:     #176  Gold Fungus            Sachsen Iron Mine
+    never met:     #177  Magma Drome            Sachsen Iron Mine
+    never met:     #178  Attack Dog G           Sachsen Iron Mine
+    never met:     #179  Phalanx J9             Sachsen Iron Mine
+    never met:     #180  Tri-Attacker R2        Sachsen Iron Mine
+    never met:     #181  Tri-Attacker HG        Sachsen Iron Mine
+    never met:     #182  Kazakh Doven G         Sachsen Iron Mine
+    never met:     #183  B-Zephyranthes         Sachsen Iron Mine
+    never met:     #185  Terrorist - Sword      Sachsen Iron Mine
+    never met:     #186  Terrorist - Gun        Sachsen Iron Mine
+    never met:     #187  V (Vulcan)             Sachsen Iron Mine
+    never met:     #188  NT-I                   Sachsen Iron Mine
+    never met:     #184  G-Zephyranthes         Sachsen Iron Mine
+    never met:     #189  C                      Sachsen Iron Mine
+    never met:     #190  Gespard G              Military Factory
+    never met:     #191  Metal Beetle           Roer Passage
+    never met:     #192  Moon Mole              Roer Passage
+    never met:     #193  Drakkhen               Trista Outskirts
+    never met:     #194  Spiegel                Trista Outskirts
+    never met:     #195  Spiegel                Trista Outskirts
+    never met:     #196  Azure Knight           Trista Outskirts
+  EXTRA tab: 0/14 met, 0/14 fully scanned
+    (use --extra to list)

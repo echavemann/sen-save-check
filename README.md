@@ -8,3 +8,10 @@ sections: `-c` chests, `-e` enemy notebook, `-b` bonding/links. flags combine (`
 
     uv run cs3-check -c             # chests only
     uv run cs1-check -be            # enemies + bonding
+
+## tests
+
+`uv run pytest` checks the reports for two of my saves per game (`tests/fixtures/<game>/saves`) against recorded output; CI runs it on every push/PR. The game tables the checker normally reads from the install are frozen in `gamedata.json`, so no game is needed.
+
+    uv run python tests/make_fixtures.py   # refresh saves + game data (needs the games installed)
+    UPDATE_GOLDEN=1 uv run pytest          # re-record expected output after an intended change

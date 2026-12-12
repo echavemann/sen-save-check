@@ -1,0 +1,116 @@
+Trails of Cold Steel III
+Save: <saves>/save070.dat
+Modified: <time>   Location: Gral of Erebos - Lower Level   Chapter: Final Chapter
+  note: CS3 support is new: chapter names past Chapter 1 and the bonding-level offset are unverified.
+
+== Chests ======================================================
+  chests: 221/224
+
+  PARTIALLY OPENED maps (0)  <- check these
+
+  NOT STARTED maps (2)
+    m4003  Gral of Erebos - Bottom Level             0/1    missing: tbox00=Zeram Capsule
+    m4040  Gral of Erebos - Final Corridor           0/2    missing: tbox00=Dragon Incense; tbox01=Brave Soul
+
+  COMPLETE maps (56)
+    e0900  Languedoc Canyon - Southwest (Outside)    4/4
+    m0000  Einhel LV0                                4/4
+    m0100  Einhel LV1                                5/5
+    m0200  Einhel LV2                                4/4
+    m0300  Einhel LV3                                3/3
+    m0310  Einhel LV3 - Midpoint                     3/3
+    m0400  Einhel LV4                                3/3
+    m0410  Einhel LV4 - Midpoint                     4/4
+    m1000  Geofront F Sector 1                       4/4
+    m1010  Geofront F Sector 2                       6/6
+    m1200  Geofront B Sector, S-II 1                 3/3
+    m1210  Geofront B Sector, S-II 2                 4/4
+    m1410  Stargazer's Tower 1                       4/4
+    m1430  Stargazer's Tower 2                       3/3
+    m3000  Juno N.F. - Main Route 1                  6/6
+    m3010  Juno N.F. - Main Route 2                  5/5
+    m3020  Juno N.F. - Main Route 3                  5/5
+    m3030  Juno N.F. - Sub 3                         1/1
+    m3040  Juno N.F. - Junction                      4/4
+    m3200  Heimdallr Underground 1                   5/5
+    m3210  Heimdallr Underground 2                   4/4
+    m3220  Heimdallr Underground 3                   2/2
+    m3400  Heimdallr Catacombs                       1/1
+    m3430  Dark Dragon's Nest 1                      9/9
+    m3440  Dark Dragon's Nest 2                     15/15
+    m3450  Dark Dragon's Nest 3                      6/6
+    m4000  Gral of Erebos - Top Level                3/3
+    m4001  Gral of Erebos - Middle Level             3/3
+    m4010  Gral of Erebos - Top Corridor             2/2
+    m4020  Gral of Erebos - Mid Corridor 1           2/2
+    m4021  Gral of Erebos - Mid Corridor 2           1/1
+    m4030  Gral of Erebos - Low Corridor 1           2/2
+    m4031  Gral of Erebos - Low Corridor 2           3/3
+    r0000  South Sutherland Highway 1                4/4
+    r0010  South Sutherland Highway 2                3/3
+    r0200  North Sutherland Highway 1                2/2
+    r0210  North Sutherland Highway 2                4/4
+    r0400  West Sutherland Highway                   3/3
+    r1000  Old Agria Road                            5/5
+    r1200  Parm Byroad                               5/5
+    r1400  Hamel Road 1                              6/6
+    r1410  Hamel Road 2                              4/4
+    r2200  Ursula Road 1                             3/3
+    r2210  Ursula Road 2                             4/4
+    r2400  East Crossbell Highway 1                  2/2
+    r2410  East Crossbell Highway 2                  4/4
+    r2420  East Crossbell Highway 3                  2/2
+    r3000  West Lamare Highway 1                     4/4
+    r3010  West Lamare Highway 2                     4/4
+    r3200  Auros Coastal Road                        4/4
+    r3400  West Languedoc Canyon Road                4/4
+    r3420  North Languedoc Canyon Road               2/2
+    r3430  Languedoc Canyon - North                  3/3
+    r3600  Bryonia Island                            8/8
+    r4200  South Ostia Highway                       4/4
+    r4400  West Ostia Highway                        4/4
+
+== Enemy notebook ==============================================
+  Main notebook: 272/281 met, 269/281 fully scanned
+    not scanned:   #2    Instructor Rean        Thors Branch Campus
+    not scanned:   #108  McBurn, Almighty Conflagration Orchis Tower
+    not scanned:   #171  Brigadier General Bardias Juno Naval Fortress
+    never met:     #252  Millium the White Rabbit Gral of Erebos - Lower Level
+    never met:     #253  Major Claire           Gral of Erebos - Lower Level
+    never met:     #254  Major Lechter          Gral of Erebos - Lower Level
+    never met:     #255  Governor General Rufus Gral of Erebos - Lower Level
+    never met:     #256  Afterglow Vessel       Gral of Erebos - Bottom Level
+    never met:     #257  Shadow Vessel          Gral of Erebos - Bottom Level
+    never met:     #258  Nameless One           Gral of Erebos - Bottom Level
+    never met:     #281  Nameless One           D. Knight/P. Soldat Fights
+    never met:     #282  Nameless One           D. Knight/P. Soldat Fights
+  EXTRA tab: 13/17 met, 11/17 fully scanned
+    not scanned:   #287  Blade Fang             EXTRA
+    not scanned:   #296  Goldcider              EXTRA
+
+== Combat links (Rean) =========================================
+                   Lv   EXP
+  Juna              4  3645
+  Kurt              3  2820
+  Altina            4  3905
+  Musse             3  3090
+  Ash               3  2630
+  Alisa             4  4715
+  Elliot            4  4515
+  Laura             4  4645
+  Machias           4  4380
+  Emma              4  4560
+  Jusis             4  4300
+  Fie               4  4565
+  Gaius             4  4350
+  Millium           4  4250
+  Sara              4  4780
+  Aurelia           4  4260
+  Agate             4  4450
+  Angelica          4  3860
+  Olivier           4  4250
+  Tita              4  4450
+  Tio               4  4450
+  Sharon            4  4475
+  Claire            4  4250
+  Lechter           4  4325

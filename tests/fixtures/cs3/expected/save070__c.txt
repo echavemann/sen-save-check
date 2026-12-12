@@ -1,0 +1,15 @@
+Trails of Cold Steel III
+Save: <saves>/save070.dat
+Modified: <time>   Location: Gral of Erebos - Lower Level   Chapter: Final Chapter
+  note: CS3 support is new: chapter names past Chapter 1 and the bonding-level offset are unverified.
+
+== Chests ======================================================
+  chests: 221/224
+
+  PARTIALLY OPENED maps (0)  <- check these
+
+  NOT STARTED maps (2)
+    m4003  Gral of Erebos - Bottom Level             0/1
+    m4040  Gral of Erebos - Final Corridor           0/2
+
+  COMPLETE maps: 56  (-v to list them and show contents everywhere)

@@ -1,0 +1,170 @@
+Trails of Cold Steel
+Save: <saves>/save036.dat
+Modified: <time>   Location: Legram, the Lakeside Town   Chapter: Chapter 5
+
+== Chests ======================================================
+  chests: 124/199
+  (your best save for chests is save056.dat: 199/199)
+
+  PARTIALLY OPENED maps (0)  <- check these
+
+  NOT STARTED maps (26)
+    m1010  Lohengrin Castle - Entrance Hall          0/2    missing: tbox00=monster chest; tbox01=Celestial Balm
+    m1020  Lohengrin Castle - Left Wing              0/2    missing: tbox00=Lunar Robe; tbox01=EP Charge III
+    m1030  Lohengrin Castle - Right Wing             0/2    missing: tbox00=Fire Bell; tbox01=random/event
+    m1040  Lohengrin Castle - External Corridor 1    0/1    missing: tbox00=Judgment Bolt
+    m1060  Lohengrin Castle - Staircase              0/1    missing: tbox00=Rakshasha
+    m1210  Sachsen Iron Mine - Delivery Area         0/1    missing: tbox00=Ragna Vortex
+    m1220  Sachsen Iron Mine - Delivery Area         0/3    missing: tbox01=random/event; tbox02=Confuse; tbox03=EP Charge III
+    m1230  Sachsen Iron Mine - Shaft 3               0/4    missing: tbox00=Tearal Balm; tbox01=EP Charge III; tbox02=Altair Cannon; tbox03=Purgatorial Flame
+    m1240  Sachsen Iron Mine - Relay Area            0/6    missing: tbox00=Reinford Medal; tbox01=Athelas; tbox02=random/event; tbox03=Celestial Balm EX; tbox04=monster chest; tbox05=Zeram Powder
+    m2561  Floor 6 - Area 1                          0/3    missing: tbox00=random/event; tbox01=Holy Breath; tbox02=monster chest
+    m2562  Floor 6 - Area 2                          0/3    missing: tbox00=monster chest; tbox01=EP Charge III; tbox02=Shadow Blade
+    m3001  Realm of the Great Shadow 1               0/5    missing: tbox00=Aurelia Dress; tbox01=EP Charge III; tbox02=Passionate Rouge; tbox04=Zeram Powder; tbox05=Kaleido Boots
+    m3002  Realm of the Great Shadow 2               0/4    missing: tbox00=EP Charge III; tbox01=Aeolus Gem; tbox02=Celestial Balm EX; tbox03=monster chest
+    m3003  Realm of the Great Shadow 3               0/6    missing: tbox00=Tearal Balm; tbox01=monster chest; tbox02=Ares Armor; tbox03=Zeram Capsule; tbox04=Orion Boots; tbox05=Mars Gem
+    m3004  Realm of the Great Shadow 1               0/1    missing: tbox03=monster chest
+    r0400  Spina Byroad                              0/3    missing: tbox00=monster chest; tbox01=Groundbait; tbox02=Crescent Mirror
+    r0410  Nortia Highway                            0/3    missing: tbox00=Attack 3; tbox01=EP Charge III; tbox02=Seraphic Ring
+    r0420  Sachsen Mountain Path 1                   0/3    missing: tbox00=Petrify; tbox01=Claiomh Solarion; tbox02=Tearal Balm
+    r0430  Sachsen Mountain Path 2                   0/4    missing: tbox00=Black Bell; tbox01=Speed Breaker; tbox02=random/event; tbox03=monster chest
+    t3780  Underground Passage 1                     0/1    missing: tbox00=EP Charge III
+    t3790  Underground Passage 2                     0/3    missing: tbox00=Curia Balm; tbox01=Celestial Balm EX; tbox02=Chrono Burst
+    t5530  Fortress - Central Freight Platform       0/1    missing: tbox00=Shield 3
+    t5610  Fortress - Storage Floor 1                0/3    missing: tbox00=monster chest; tbox01=Zeram Powder; tbox02=Action 3
+    t5620  Fortress - Barracks                       0/2    missing: tbox00=Mind 3; tbox01=Flare Bomb
+    t5630  Fortress - Storage Floor 2                0/3    missing: tbox00=EP Charge III; tbox01=Celestial Balm EX; tbox02=monster chest
+    t5640  Fortress - Relay Area                     0/5    missing: tbox00=Vanish; tbox01=random/event; tbox02=monster chest; tbox03=Tearal Balm; tbox04=Orange Cape
+
+  COMPLETE maps (38)
+    m0010  Lunaria Nature Park 1                     3/3
+    m0020  Lunaria Nature Park 2                     4/4
+    m0030  Lunaria Nature Park 3                     3/3
+    m0500  Underground Waterway 1                    1/1
+    m0510  Underground Waterway 2                    3/3
+    m0520  Underground Waterway 3                    4/4
+    m1500  Highlands - Ancient Quarry                2/2
+    m1540  Ancient Quarry - Interior                 3/3
+    m2000  Heimdallr Underground Passage 1           5/5
+    m2001  Heimdallr Underground Passage 2           4/4
+    m2005  Heimdallr Underground Passage 3           1/1
+    m2020  Heimdallr Underground Waterway 1          5/5
+    m2021  Heimdallr Underground Waterway 2          7/7
+    m2022  Heimdallr Underground Waterway 3          3/3
+    m2500  Old Schoolhouse - Underground Area 1      2/2
+    m2501  Old Schoolhouse - Underground Area 2      1/1
+    m2502  Old Schoolhouse - Underground Area 3      2/2
+    m2511  Floor 1 - Main Area                       3/3
+    m2521  Floor 2 - Main Area                       4/4
+    m2531  Floor 3 - Area 1                          3/3
+    m2532  Floor 3 - Area 2                          3/3
+    m2541  Floor 4 - Area 1                          3/3
+    m2542  Floor 4 - Area 2                          3/3
+    m2551  Floor 5 - Area 1                          3/3
+    m2552  Floor 5 - Area 2                          3/3
+    r0000  West Celdic Highway 1                     2/2
+    r0010  West Celdic Highway 2                     3/3
+    r0020  East Celdic Highway 1                     3/3
+    r0030  East Celdic Highway 2                     4/4
+    r0100  North Kreuzen Highway                     3/3
+    r0200  Aurochs Canyon Path 1                     1/1
+    r0210  Aurochs Canyon Path 2                     3/3
+    r0220  Aurochs Canyon Path 3                     2/2
+    r0300  Ebel Highway 1                            4/4
+    r0310  Ebel Highway 2                            4/4
+    r0800  Nord Highlands - South                    8/8
+    r0810  Nord Highlands - North                    8/8
+    t2100  Bareahard Central Plaza                   1/1
+
+== Enemy notebook ==============================================
+  Main notebook: 126/197 met, 126/197 fully scanned
+    (your best save for this tab is save056.dat: 192/197 scanned)
+    never met:     #18   ply011b                Thors Academy
+    never met:     #19   ply012a                Thors Academy
+    never met:     #46   Purple Ooze            Schoolhouse - 6F
+    never met:     #47   Ghost Soul             Schoolhouse - 6F
+    never met:     #48   Star Lambda            Schoolhouse - 6F
+    never met:     #49   Elvavria               Schoolhouse - 6F
+    never met:     #50   Lunar Bee              Schoolhouse - 7F
+    never met:     #51   Minos Demon            Schoolhouse - 7F
+    never met:     #52   Surtr                  Schoolhouse - 7F
+    never met:     #53   Obsidian Garmr         Schoolhouse - 7F
+    never met:     #54   Ramon                  Schoolhouse - 7F
+    never met:     #55   Rup Kamuy              Schoolhouse - 7F
+    never met:     #56   Thunder Hydra          Schoolhouse - 7F
+    never met:     #57   Steel Golem            Schoolhouse - 7F
+    never met:     #58   Og-Jior                Schoolhouse - 7F
+    never met:     #59   Judge Pillar           Schoolhouse - 7F
+    never met:     #60   Durgnessa              Schoolhouse - 7F
+    never met:     #61   Ashen Fragment         Schoolhouse - 7F
+    never met:     #62   Loa Erebonius          Schoolhouse - 7F
+    never met:     #145  Shadow Spirit          Lohengrin Castle
+    never met:     #146  Wandering Armor        Lohengrin Castle
+    never met:     #147  Wandering Sword        Lohengrin Castle
+    never met:     #148  Dark Canine            Lohengrin Castle
+    never met:     #149  Death Slugger          Lohengrin Castle
+    never met:     #150  Nosferatu              Lohengrin Castle
+    never met:     #151  Tri-Attacker R2        Garrelia Fortress
+    never met:     #152  Tri-Attacker HG        Garrelia Fortress
+    never met:     #153  Phalanx J9             Garrelia Fortress
+    never met:     #154  Zephyranthes           Garrelia Fortress
+    never met:     #155  Terrorist - Sword      Garrelia Fortress
+    never met:     #156  Terrorist - Gun        Garrelia Fortress
+    never met:     #157  R-Zephyranthes         Garrelia Fortress
+    never met:     #158  S (Scarlet)            Garrelia Fortress
+    never met:     #159  Great Grouse           Spina Byroad
+    never met:     #160  Steel Ladybug          Spina Byroad
+    never met:     #161  Greedy Wolf            Spina Byroad
+    never met:     #162  Mad Penguin            Spina Byroad
+    never met:     #163  Hellish Tomartian      Spina Byroad
+    never met:     #164  Rocky Croaker          Spina Byroad
+    never met:     #165  Crimson Dragonfly      Nortia Highway
+    never met:     #166  Rock Serpent           Nortia Highway
+    never met:     #167  Blue Horn              Nortia Highway
+    never met:     #168  Hydra                  Nortia Highway
+    never met:     #169  Dancing Owl            Sachsen Mtn Path
+    never met:     #170  Bomb Spider            Sachsen Mtn Path
+    never met:     #171  Cryon Bit              Sachsen Mtn Path
+    never met:     #172  Death Sickle           Sachsen Mtn Path
+    never met:     #173  Roc                    Sachsen Mtn Path
+    never met:     #174  Turtle Bug             Sachsen Iron Mine
+    never met:     #175  Metal Bat              Sachsen Iron Mine
+    never met:     #176  Gold Fungus            Sachsen Iron Mine
+    never met:     #177  Magma Drome            Sachsen Iron Mine
+    never met:     #178  Attack Dog G           Sachsen Iron Mine
+    never met:     #179  Phalanx J9             Sachsen Iron Mine
+    never met:     #180  Tri-Attacker R2        Sachsen Iron Mine
+    never met:     #181  Tri-Attacker HG        Sachsen Iron Mine
+    never met:     #182  Kazakh Doven G         Sachsen Iron Mine
+    never met:     #183  B-Zephyranthes         Sachsen Iron Mine
+    never met:     #185  Terrorist - Sword      Sachsen Iron Mine
+    never met:     #186  Terrorist - Gun        Sachsen Iron Mine
+    never met:     #187  V (Vulcan)             Sachsen Iron Mine
+    never met:     #188  NT-I                   Sachsen Iron Mine
+    never met:     #184  G-Zephyranthes         Sachsen Iron Mine
+    never met:     #189  C                      Sachsen Iron Mine
+    never met:     #190  Gespard G              Military Factory
+    never met:     #191  Metal Beetle           Roer Passage
+    never met:     #192  Moon Mole              Roer Passage
+    never met:     #193  Drakkhen               Trista Outskirts
+    never met:     #194  Spiegel                Trista Outskirts
+    never met:     #195  Spiegel                Trista Outskirts
+    never met:     #196  Azure Knight           Trista Outskirts
+  EXTRA tab: 0/14 met, 0/14 fully scanned
+
+== Bonding (Rean) ==============================================
+                   Lv   EXP  to next   final event (10/24)
+  Alisa             4  3985     1265   short 1265 (5250)
+  Elliot            4  4044     1206   short 1206 (5250)
+  Laura             4  3914     1336   short 1336 (5250)
+  Machias           3  2100     1400   short 3150 (5250)
+  Emma              4  3788     1462   short 1462 (5250)
+  Jusis             3  2723      777   short 2527 (5250)
+  Fie               4  4353      897   short 897 (5250)
+  Gaius             3  2267     1233   short 2983 (5250)
+  Millium           2  1266      734   short 2234 (3500)
+  Crow              2  1620      380   short 1880 (3500)
+  Sara              3  2500     1000   short 1900 (4400)
+  Angelica          3  2000     1500
+  Towa *            1   600      400   short 1400 (2000)
+  * hidden in game. Final event also needs the Chapter 6 bonding event (9/19; Towa: Ch.5, 8/22), or for Class VII: partner on 10/21 / two tickets on 10/23. Towa = link slot 15 (inferred).

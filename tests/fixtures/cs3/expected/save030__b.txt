@@ -1,0 +1,31 @@
+Trails of Cold Steel III
+Save: <saves>/save030.dat
+Modified: <time>   Location: Einhel LV3 - Depths   Chapter: Chapter 3
+  note: CS3 support is new: chapter names past Chapter 1 and the bonding-level offset are unverified.
+
+== Combat links (Rean) =========================================
+                   Lv   EXP
+  Juna              3  2260
+  Kurt              2  1790
+  Altina            3  2725
+  Musse             2  1680
+  Ash               2  1680
+  Alisa             4  3960
+  Elliot            3  2920
+  Laura             3  3190
+  Machias           4  3475
+  Emma              4  3465
+  Jusis             1     0
+  Fie               3  3170
+  Gaius             1     0
+  Millium           2  1460
+  Sara              1     0
+  Aurelia           1     0
+  Agate             3  2710
+  Angelica          1     0
+  Olivier           3  3325
+  Tita              1     0
+  Tio               4  3455
+  Sharon            3  3275
+  Claire            3  2630
+  Lechter           1     0

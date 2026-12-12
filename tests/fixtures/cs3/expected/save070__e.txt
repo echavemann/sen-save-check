@@ -1,0 +1,21 @@
+Trails of Cold Steel III
+Save: <saves>/save070.dat
+Modified: <time>   Location: Gral of Erebos - Lower Level   Chapter: Final Chapter
+  note: CS3 support is new: chapter names past Chapter 1 and the bonding-level offset are unverified.
+
+== Enemy notebook ==============================================
+  Main notebook: 272/281 met, 269/281 fully scanned
+    not scanned:   #2    Instructor Rean        Thors Branch Campus
+    not scanned:   #108  McBurn, Almighty Conflagration Orchis Tower
+    not scanned:   #171  Brigadier General Bardias Juno Naval Fortress
+    never met:     #252  Millium the White Rabbit Gral of Erebos - Lower Level
+    never met:     #253  Major Claire           Gral of Erebos - Lower Level
+    never met:     #254  Major Lechter          Gral of Erebos - Lower Level
+    never met:     #255  Governor General Rufus Gral of Erebos - Lower Level
+    never met:     #256  Afterglow Vessel       Gral of Erebos - Bottom Level
+    never met:     #257  Shadow Vessel          Gral of Erebos - Bottom Level
+    never met:     #258  Nameless One           Gral of Erebos - Bottom Level
+    never met:     #281  Nameless One           D. Knight/P. Soldat Fights
+    never met:     #282  Nameless One           D. Knight/P. Soldat Fights
+  EXTRA tab: 13/17 met, 11/17 fully scanned
+    (use --extra to list)

@@ -1,0 +1,278 @@
+Trails of Cold Steel II
+Save: <saves>/save030.dat
+Modified: <time>   Location: Dvance's Diner   Chapter: Act 2
+
+== Chests ======================================================
+  Spoils of War: 123/221   chests: 123/237   trial: 12/25
+  (your best save for chests is save061.dat: 231/237)
+
+  PARTIALLY OPENED maps (2)  <- check these
+    r0630  East Trista Highway 1                     3/6    missing: tbox03=Action 3; tbox04=random/event; tbox05=monster chest
+    r0920  Eisengard Range 3                         1/2    missing: kbox00=random/event
+
+  NOT STARTED maps (34)
+    c1000  Karel Imperial Villa                      0/3    missing: tbox00=monster chest; tbox01=Tear All Balm; tbox02=random/event
+    c1010  Karel Imperial Villa - 1F                 0/2    missing: tbox00=Claiomh Solarion; tbox01=Seraphic Ring
+    m1010  Lohengrin Castle - Entrance Hall          0/2    missing: tbox00=monster chest; tbox01=EP Charge IV
+    m1020  Lohengrin Castle - Left Wing              0/1    missing: tbox00=Dark Emblem
+    m4002  Terra Shrine - Proving Grounds            0/7    missing: tbox00=random/event; tbox01=Ancient Glyph; tbox02=Tear All Balm; tbox03=Earth Bell; tbox04=monster chest; kbox00=random/event; kbox01=random/event
+    m4012  Aria Shrine - Proving Grounds             0/7    missing: tbox00=Ragna Vortex; tbox01=monster chest; tbox02=Wind Bell; tbox03=Celestial Balm EX; tbox04=random/event; kbox00=random/event; kbox01=random/event
+    m4022  Aqua Shrine - Proving Grounds             0/8    missing: tbox00=Maelstrom; tbox01=EP Charge IV; tbox02=monster chest; tbox03=Curia Balm; tbox04=Water Bell; tbox05=random/event; kbox00=random/event; kbox01=random/event
+    m4032  Ignis Shrine - Proving Grounds            0/6    missing: tbox00=monster chest; tbox01=random/event; tbox02=Fire Bell; tbox03=Purgatorial Flame; kbox00=random/event; kbox01=random/event
+    m4510  Infernal Castle - 1st Stratum 1           0/2    missing: tbox00=Virgo Boots; tbox01=Tear All Balm
+    m4511  Infernal Castle - 1st Stratum 2           0/3    missing: tbox00=random/event; tbox01=Alfried's Armor; tbox02=monster chest
+    m4520  Infernal Castle - 2nd Stratum 1           0/4    missing: tbox00=Celestial Balm EX; tbox01=Sirius Boots; tbox02=monster chest; tbox03=random/event
+    m4521  Infernal Castle - 2nd Stratum 2           0/1    missing: tbox00=Zeram Powder
+    m4522  Infernal Castle - External Corridor       0/1    missing: tbox00=monster chest
+    m4540  Infernal Castle - 3rd Stratum 1           0/3    missing: tbox00=EP Charge IV; tbox01=random/event; tbox02=Celestial Armor
+    m4541  Infernal Castle - 3rd Stratum 2           0/2    missing: tbox00=Loa Boots; tbox01=monster chest
+    m4550  Infernal Castle - Highest Stratum         0/2    missing: tbox00=Chaos Armor; tbox01=Zeram Capsule
+    m5000  Geofront E - Block 1 *                    0/5    missing: tbox00=Celestial Balm EX; tbox01=Seven Dragons Armor; tbox02=EP Charge IV; tbox03=monster chest; tbox04=Bakuya
+    m5020  Geofront E - Block 2 *                    0/5    missing: tbox00=monster chest; tbox01=Celestial Balm EX; tbox02=EP Charge IV; tbox03=Strega-S; tbox04=Emergency Puppet
+    m5030  Geofront E - Block 3 *                    0/6    missing: tbox00=Celestial Balm EX; tbox01=Strega-P; tbox02=monster chest; tbox03=Heavenly Robe; tbox04=Pentagon; tbox05=Tear All Balm
+    r0110  North Kreuzen Highway 2                   0/4    missing: tbox00=random/event; tbox01=Golden Bell; tbox02=monster chest; kbox00=random/event
+    r0200  Aurochs Canyon Path 1                     0/1    missing: tbox00=random/event
+    r0210  Aurochs Canyon Path 2                     0/4    missing: tbox00=Celestial Balm EX; tbox01=monster chest; tbox02=Impede 2; kbox00=random/event
+    r0220  Aurochs Canyon Path 3                     0/2    missing: tbox00=Shadow Blade; tbox01=random/event
+    r0410  Nortia Highway 1                          0/3    missing: tbox00=Tearal Balm; tbox01=random/event; tbox02=Athelas
+    r0420  Sachsen Mountain Path 1                   0/3    missing: tbox00=Celestial Balm; tbox01=Red Pendulum; tbox02=monster chest
+    r0430  Sachsen Mountain Path 2                   0/5    missing: tbox00=Dragon Skin Shoes; tbox01=Tearal Balm; tbox02=random/event; tbox03=Cross Crusade; kbox00=random/event
+    r0440  Nortia Highway 2                          0/4    missing: tbox00=random/event; tbox01=Nightmare; tbox02=monster chest; kbox00=random/event
+    r0450  Nortia Highway 3                          0/3    missing: tbox00=EP Charge III; tbox01=Phantom Phobia; tbox02=EP Cut 2
+    r0620  East Trista Highway 2                     0/2    missing: tbox00=random/event; tbox01=Altair Cannon
+    t3810  Reinford Corporate HQ - 5F                0/3    missing: tbox00=random/event; tbox01=Celestial Balm; tbox02=Dragon Skin Jumpsuit
+    t3820  Reinford Corporate HQ - 12F               0/4    missing: tbox00=Grim Butterfly; tbox01=EP Charge III; tbox02=Curia Balm; tbox03=Dark Pendulum
+    t3830  Reinford Corporate HQ - 20F               0/4    missing: tbox00=monster chest; tbox01=Black Bell; tbox02=Tearal Balm; tbox03=random/event
+    t5020  Aurochs Fort - 1F                         0/6    missing: tbox00=Cast 2; tbox01=random/event; tbox02=Curia Balm; tbox03=Celestial Balm EX; tbox04=monster chest; tbox05=Tear All Balm
+    t5030  Aurochs Fort - 2F                         0/5    missing: tbox00=Chrono Burst; tbox01=HP 2; tbox02=Tearal; tbox03=random/event; tbox04=EP Charge IV
+
+  COMPLETE maps (40)
+    e7120  Pantagruel - Passageway                   3/3
+    e7610  Airliner                                  1/1
+    m0010  Lunaria Nature Park 1                     2/2
+    m0020  Lunaria Nature Park 2                     4/4
+    m0030  Lunaria Nature Park 3                     2/2
+    m0500  Underground Waterway 1                    1/1
+    m0510  Underground Waterway 2                    1/1
+    m1500  Highlands - Ancient Quarry                2/2
+    m1540  Ancient Quarry - Interior                 3/3
+    m4001  Terra Shrine                              4/4
+    m4011  Aria Shrine                               6/6
+    m4021  Aqua Shrine                               4/4
+    r0000  West Celdic Highway 1                     1/1
+    r0010  West Celdic Highway 2                     2/2
+    r0020  East Celdic Highway 1                     2/2
+    r0030  East Celdic Highway 2                     2/2
+    r0040  East Celdic Highway 3                     5/5
+    r0100  North Kreuzen Highway 1                   2/2
+    r0120  North Kreuzen Highway 3                   3/3
+    r0130  South Kreuzen Highway                     4/4
+    r0300  Ebel Highway 1                            4/4
+    r0310  Ebel Highway 2                            4/4
+    r0320  Ebel Highway 3                            4/4
+    r0400  Spina Byroad                              3/3
+    r0500  Ymir Valley 1                             3/3
+    r0510  Ymir Valley 2                             3/3
+    r0800  Nord Highlands - South                    9/9
+    r0810  Nord Highlands - North                    9/9
+    r0820  Nord Highlands - Northeast                4/4
+    r0910  Eisengard Range 2                         3/3
+    r1000  Garrelia Byroad 2                         3/3
+    r1010  Garrelia Byroad 1                         6/6
+    t4710  Imperial Army Watchtower - Inside         5/5
+    t5501  Garrelia Fortress - Ruins                 4/4
+    t6000  Twin Dragons Bridge - Celdic Side         1/1
+    t6020  Twin Dragons Bridge - Central Area        1/1
+    t6030  Twin Dragons Bridge - 2F                  4/4
+    t6040  Twin Dragons Bridge - 3F                  3/3
+    t6060  Twin Dragons Bridge - Top Floor           1/1
+    t6100  Twin Dragons Bridge - Garrelia Side       3/3
+  * not counted toward Spoils of War
+  kbox = trial chest
+
+== Enemy notebook ==============================================
+  Main notebook: 173/331 met, 173/331 fully scanned
+    (your best save for this tab is save061.dat: 326/331 scanned)
+    never met:     #5    Jaeger Dropout         Eisengard Range
+    never met:     #6    Shadow Dancer          Eisengard Range
+    never met:     #7    Venom Demon            Eisengard Range
+    never met:     #8    Steel Golem            Eisengard Range
+    never met:     #10   Lindbaum               Eisengard Range
+    never met:     #22   Sasquatch              Ymir Valley
+    never met:     #29   Heidrun                Lunaria Park
+    never met:     #45   Jormungand             Celdic Highway
+    never met:     #50   Lullaby Frog           E. Trista Highway
+    never met:     #51   Vamp Raptor            E. Trista Highway
+    never met:     #52   Ball Bat               E. Trista Highway
+    never met:     #53   Attack Dog G           E. Trista Highway
+    never met:     #54   Thunder Hydra          E. Trista Highway
+    never met:     #55   Goliath B              E. Trista Highway
+    never met:     #56   Kestrel B              E. Trista Highway
+    never met:     #72   Dark Papillon          Terra Shrine
+    never met:     #73   Orderbelisk            Terra Shrine
+    never met:     #74   Dissolution Slug       Terra Shrine
+    never met:     #75   Minos Demon            Terra Shrine
+    never met:     #76   Tildawn Gaia           Terra Shrine
+    never met:     #90   Nereid                 Highlands - South
+    never met:     #107  Guilder Quaker         Highlands - NE
+    never met:     #113  Stone Stalker          Aria Shrine
+    never met:     #114  Claydoll               Aria Shrine
+    never met:     #115  Star Lambda            Aria Shrine
+    never met:     #116  Cherubic Gate          Aria Shrine
+    never met:     #117  Tildawn Pazu           Aria Shrine
+    never met:     #141  Shadow Spirit          Lohengrin Castle
+    never met:     #142  Wandering Armor        Lohengrin Castle
+    never met:     #143  Wandering Sword        Lohengrin Castle
+    never met:     #144  Dark Canine            Lohengrin Castle
+    never met:     #145  Death Slugger          Lohengrin Castle
+    never met:     #146  Lucifuge               Lohengrin Castle
+    never met:     #156  Gillagance             Aqua Shrine
+    never met:     #157  Ghastly Frog           Aqua Shrine
+    never met:     #158  Glaceron               Aqua Shrine
+    never met:     #159  Great Sharkodile       Aqua Shrine
+    never met:     #160  Tildawn Glacia         Aqua Shrine
+    never met:     #175  Mad Weed               North Kreuzen Hwy
+    never met:     #176  Egg Viper              North Kreuzen Hwy
+    never met:     #177  Were Falena            North Kreuzen Hwy
+    never met:     #178  Cursed Roses           North Kreuzen Hwy
+    never met:     #179  Abearddon              North Kreuzen Hwy
+    never met:     #185  Anteater               Aurochs Canyon
+    never met:     #186  War Mantis             Aurochs Canyon
+    never met:     #187  Stealth Turtle         Aurochs Canyon
+    never met:     #188  Attack Dog             Aurochs Canyon
+    never met:     #189  Green Raccoon          Aurochs Canyon
+    never met:     #190  Hornteater             Aurochs Canyon
+    never met:     #191  Zwordar                Aurochs Canyon
+    never met:     #192  Volceron               Aurochs Canyon
+    never met:     #205  Combat Shell Type-F    Courageous
+    never met:     #206  Combat Shell Type-F2   Courageous
+    never met:     #208  Combat Shell Type-A2   Courageous
+    never met:     #209  Combat Shell Type-S    Courageous
+    never met:     #210  Combat Shell Type-S2   Courageous
+    never met:     #230  Crimson Dragonfly      Nortia Highway
+    never met:     #231  Rock Serpent           Nortia Highway
+    never met:     #232  Blue Horn              Nortia Highway
+    never met:     #233  Mad Penguin            Nortia Highway
+    never met:     #234  Jeweled Ripper         Nortia Highway
+    never met:     #235  Sharkodile             Nortia Highway
+    never met:     #236  Fate Spinner           Nortia Highway
+    never met:     #237  Hydra                  Nortia Highway
+    never met:     #238  Goliath                Nortia Highway
+    never met:     #239  Agnagarn               Nortia Highway
+    never met:     #240  Bomb Spider            Sachsen Mtn Path
+    never met:     #241  Cryon Bit              Sachsen Mtn Path
+    never met:     #242  Dancing Owl            Sachsen Mtn Path
+    never met:     #243  Death Sickle           Sachsen Mtn Path
+    never met:     #244  Roc                    Sachsen Mtn Path
+    never met:     #245  Gespard                Sachsen Mtn Path
+    never met:     #246  Blade Cougar           Sachsen Iron Mine
+    never met:     #247  Jaeger - Gun           Sachsen Iron Mine
+    never met:     #248  Jaeger - Sword         Sachsen Iron Mine
+    never met:     #249  Vogel XX               Reinford HQ
+    never met:     #250  Beep Seeker III        Reinford HQ
+    never met:     #251  Phalanx J9             Reinford HQ
+    never met:     #252  Zephyranthes           Reinford HQ
+    never met:     #253  Shigure                Reinford HQ
+    never met:     #254  Regenenkopf Type-0     Reinford HQ
+    never met:     #255  Magma Drome            Ignis Shrine
+    never met:     #256  Soul Geist             Ignis Shrine
+    never met:     #257  Hinomikoto             Ignis Shrine
+    never met:     #258  Surtr                  Ignis Shrine
+    never met:     #259  Tildawn Flamme         Ignis Shrine
+    never met:     #260  Magic Knight Direwolf  Shrine Depths
+    never met:     #261  Magic Knight Heavy Ruby Shrine Depths
+    never met:     #262  Magic Knight Isra-Zeriel Shrine Depths
+    never met:     #263  Grianos-Aura           Shrine Depths
+    never met:     #264  Kestrel                Aurochs Fort
+    never met:     #265  Blade Cougar           Aurochs Fort
+    never met:     #266  Northern Jaeger - Gun  Aurochs Fort
+    never met:     #267  Northern Jaeger - Sword Aurochs Fort
+    never met:     #268  Vogel XX               Aurochs Fort
+    never met:     #269  Beep Seeker III        Aurochs Fort
+    never met:     #270  Phalanx J9             Aurochs Fort
+    never met:     #271  Provincial Army Soldier Aurochs Fort
+    never met:     #272  Kazakh Doven G         Aurochs Fort
+    never met:     #273  B-Zephyranthes         Aurochs Fort
+    never met:     #274  Provincial Army Officer Aurochs Fort
+    never met:     #275  Sleipnir               Aurochs Fort
+    never met:     #276  Duvalie                Aurochs Fort
+    never met:     #277  Patrick                Thors Academy
+    never met:     #278  Celestin               Thors Academy
+    never met:     #279  Vincent                Thors Academy
+    never met:     #280  Sariffa                Thors Academy
+    never met:     #281  Ferris                 Thors Academy
+    never met:     #282  Lambert                Thors Academy
+    never met:     #283  Friedel                Thors Academy
+    never met:     #284  Edel                   Thors Academy
+    never met:     #285  Kazakh Doven G         Karel Imperial Villa
+    never met:     #286  Imperial Guardsman     Karel Imperial Villa
+    never met:     #287  Sleipnir               Karel Imperial Villa
+    never met:     #288  Imperial Guard Officer Karel Imperial Villa
+    never met:     #289  G-Zephyranthes         Karel Imperial Villa
+    never met:     #290  Altina                 Karel Imperial Villa
+    never met:     #291  Ebony Pawn             Infernal Castle 1F
+    never met:     #292  Blood Brand            Infernal Castle 1F
+    never met:     #293  Judge Pillar           Infernal Castle 1F
+    never met:     #294  Nebilim                Infernal Castle 1F
+    never met:     #295  Seraphic Gate          Infernal Castle 1F
+    never met:     #296  Tildawn                Infernal Castle 1F
+    never met:     #297  Ol-Gadia               Infernal Castle 1F
+    never met:     #298  Magic Knight Ashurei   Infernal Castle 1F
+    never met:     #299  Balancing Clown        Infernal Castle 1F
+    never met:     #300  Duvalie                Infernal Castle 1F
+    never met:     #301  Bleublanc              Infernal Castle 1F
+    never met:     #302  Black Widow            Infernal Castle 2F
+    never met:     #303  Ramon                  Infernal Castle 2F
+    never met:     #304  Tyrant                 Infernal Castle 2F
+    never met:     #305  Magma Serpent          Infernal Castle 2F
+    never met:     #306  Crimsondile            Infernal Castle 2F
+    never met:     #307  Grim-Zanak             Infernal Castle 2F
+    never met:     #308  Abaddon                Infernal Castle 2F
+    never met:     #309  Reaver Garmr           Infernal Castle 2F
+    never met:     #310  Judgment Javelin       Infernal Castle 2F
+    never met:     #311  Xeno                   Infernal Castle 2F
+    never met:     #312  Leonidas               Infernal Castle 2F
+    never met:     #313  Black Ooze             Infernal Castle 3F
+    never met:     #314  Demonic Mirror         Infernal Castle 3F
+    never met:     #315  Demon Rider            Infernal Castle 3F
+    never met:     #316  Pit Demon              Infernal Castle 3F
+    never met:     #317  Freezing Knight        Infernal Castle 3F
+    never met:     #318  Nosferatu              Infernal Castle 3F
+    never met:     #319  Greater Devil          Infernal Castle 3F
+    never met:     #320  Elvavria R             Infernal Castle 3F
+    never met:     #321  McBurn                 Infernal Castle 3F
+    never met:     #322  Hades Pillar           Vermillion Throne
+    never met:     #323  Regna Bersel           Vermillion Throne
+    never met:     #324  NT-I                   Vermillion Throne
+    never met:     #325  Crow                   Vermillion Throne
+    never met:     #326  Vita Clotilde          Vermillion Throne
+    never met:     #327  Divine Knight Ordine   Vermillion Throne
+    never met:     #328  Vermillion Weapon      Vermillion Throne
+    never met:     #329  Vermillion Apocalypse  Vermillion Throne
+    never met:     #330  Vermillion Apocalypse  Vermillion Throne
+    never met:     #331  Vermillion Apocalypse  Vermillion Throne
+  EXTRA tab: 12/108 met, 10/108 fully scanned
+    (your best save for this tab is save061.dat: 23/108 scanned)
+    not scanned:   #410  Megalon Buffa          EX: Trial Chests
+    not scanned:   #417  Ghost Tomartian        EX: Trial Chests
+
+== Bonding (Rean) ==============================================
+                   Lv   EXP  to next   final event (12/30)
+  Alisa             4  4139      361   short 1861 (6000)
+  Elliot            3  2635      365   short 3365 (6000)
+  Laura             4  3008     1492   short 2992 (6000)
+  Machias           3  2899      101   short 3101 (6000)
+  Emma              4  3183     1317   short 2817 (6000)
+  Jusis             3  2796      204   short 3204 (6000)
+  Fie               4  3026     1474   short 2974 (6000)
+  Gaius             3  2439      561   short 3561 (6000)
+  Millium           4  3102     1398   short 2898 (6000)
+  Sara              4  3396     1104   short 2604 (6000)
+  Angelica *        3  2250      750
+  Towa *            4  3000     1500   short 1500 (4500)
+  Sharon            3  2590      410
+  Claire            3  2076      924
+  Toval             3  2263      737
+  Elise *           3  2022      978
+  Alfin *           3  2018      982   short 2482 (4500)
+  * hidden in game. Final event also needs the 12/26 bonding event (+ Blade/Mech partner for Class VII & Sara).

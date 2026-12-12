@@ -1,0 +1,20 @@
+Trails of Cold Steel
+Save: <saves>/save056.dat
+Modified: <time>   Location: Thors Military Academy   Chapter: Final Chapter
+
+== Bonding (Rean) ==============================================
+                   Lv   EXP  to next   final event (10/24)
+  Alisa             5  5415      max   EXP ok (5250)
+  Elliot            5  5992      max   EXP ok (5250)
+  Laura             5  6340      max   EXP ok (5250)
+  Machias           3  3223      277   short 2027 (5250)
+  Emma              5  5598      max   EXP ok (5250)
+  Jusis             4  4959      291   short 291 (5250)
+  Fie               5  6505      max   EXP ok (5250)
+  Gaius             3  3303      197   short 1947 (5250)
+  Millium           3  3076      424   short 424 (3500)
+  Crow              3  2735      765   short 765 (3500)
+  Sara              3  3066      434   short 1334 (4400)
+  Angelica          3  2029     1471
+  Towa *            1   900      100   short 1100 (2000)
+  * hidden in game. Final event also needs the Chapter 6 bonding event (9/19; Towa: Ch.5, 8/22), or for Class VII: partner on 10/21 / two tickets on 10/23. Towa = link slot 15 (inferred).

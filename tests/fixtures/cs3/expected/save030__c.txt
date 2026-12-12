@@ -1,0 +1,47 @@
+Trails of Cold Steel III
+Save: <saves>/save030.dat
+Modified: <time>   Location: Einhel LV3 - Depths   Chapter: Chapter 3
+  note: CS3 support is new: chapter names past Chapter 1 and the bonding-level offset are unverified.
+
+== Chests ======================================================
+  chests: 94/224
+  (your best save for chests is save070.dat: 221/224)
+
+  PARTIALLY OPENED maps (0)  <- check these
+
+  NOT STARTED maps (33)
+    e0900  Languedoc Canyon - Southwest (Outside)    0/4
+    m0400  Einhel LV4                                0/3
+    m0410  Einhel LV4 - Midpoint                     0/4
+    m3000  Juno N.F. - Main Route 1                  0/6
+    m3010  Juno N.F. - Main Route 2                  0/5
+    m3020  Juno N.F. - Main Route 3                  0/5
+    m3030  Juno N.F. - Sub 3                         0/1
+    m3040  Juno N.F. - Junction                      0/4
+    m3200  Heimdallr Underground 1                   0/5
+    m3210  Heimdallr Underground 2                   0/4
+    m3220  Heimdallr Underground 3                   0/2
+    m3400  Heimdallr Catacombs                       0/1
+    m3430  Dark Dragon's Nest 1                      0/9
+    m3440  Dark Dragon's Nest 2                      0/15
+    m3450  Dark Dragon's Nest 3                      0/6
+    m4000  Gral of Erebos - Top Level                0/3
+    m4001  Gral of Erebos - Middle Level             0/3
+    m4003  Gral of Erebos - Bottom Level             0/1
+    m4010  Gral of Erebos - Top Corridor             0/2
+    m4020  Gral of Erebos - Mid Corridor 1           0/2
+    m4021  Gral of Erebos - Mid Corridor 2           0/1
+    m4030  Gral of Erebos - Low Corridor 1           0/2
+    m4031  Gral of Erebos - Low Corridor 2           0/3
+    m4040  Gral of Erebos - Final Corridor           0/2
+    r3000  West Lamare Highway 1                     0/4
+    r3010  West Lamare Highway 2                     0/4
+    r3200  Auros Coastal Road                        0/4
+    r3400  West Languedoc Canyon Road                0/4
+    r3420  North Languedoc Canyon Road               0/2
+    r3430  Languedoc Canyon - North                  0/3
+    r3600  Bryonia Island                            0/8
+    r4200  South Ostia Highway                       0/4
+    r4400  West Ostia Highway                        0/4
+
+  COMPLETE maps: 25  (-v to list them and show contents everywhere)

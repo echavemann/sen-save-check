@@ -1,0 +1,13 @@
+Trails of Cold Steel II
+Save: <saves>/save061.dat
+Modified: <time>   Location: Main Building 2F   Chapter: Epilogue
+
+== Enemy notebook ==============================================
+  Main notebook: 330/331 met, 326/331 fully scanned
+    not scanned:   #90   Nereid                 Highlands - South
+    not scanned:   #144  Dark Canine            Lohengrin Castle
+    not scanned:   #186  War Mantis             Aurochs Canyon
+    not scanned:   #317  Freezing Knight        Infernal Castle 3F
+    never met:     #324  NT-I                   Vermillion Throne
+  EXTRA tab: 36/108 met, 23/108 fully scanned
+    (use --extra to list)

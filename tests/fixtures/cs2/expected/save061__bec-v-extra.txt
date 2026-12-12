@@ -1,0 +1,133 @@
+Trails of Cold Steel II
+Save: <saves>/save061.dat
+Modified: <time>   Location: Main Building 2F   Chapter: Epilogue
+
+== Chests ======================================================
+  Spoils of War: 221/221   chests: 231/237   trial: 25/25
+
+  PARTIALLY OPENED maps (3)  <- check these
+    m5000  Geofront E - Block 1 *                    4/5    missing: tbox03=monster chest
+    m5020  Geofront E - Block 2 *                    2/5    missing: tbox02=EP Charge IV; tbox03=Strega-S; tbox04=Emergency Puppet
+    m5030  Geofront E - Block 3 *                    4/6    missing: tbox01=Strega-P; tbox02=monster chest
+
+  NOT STARTED maps (0)
+
+  COMPLETE maps (73)
+    c1000  Karel Imperial Villa                      3/3
+    c1010  Karel Imperial Villa - 1F                 2/2
+    e7120  Pantagruel - Passageway                   3/3
+    e7610  Airliner                                  1/1
+    m0010  Lunaria Nature Park 1                     2/2
+    m0020  Lunaria Nature Park 2                     4/4
+    m0030  Lunaria Nature Park 3                     2/2
+    m0500  Underground Waterway 1                    1/1
+    m0510  Underground Waterway 2                    1/1
+    m1010  Lohengrin Castle - Entrance Hall          2/2
+    m1020  Lohengrin Castle - Left Wing              1/1
+    m1500  Highlands - Ancient Quarry                2/2
+    m1540  Ancient Quarry - Interior                 3/3
+    m4001  Terra Shrine                              4/4
+    m4002  Terra Shrine - Proving Grounds            7/7
+    m4011  Aria Shrine                               6/6
+    m4012  Aria Shrine - Proving Grounds             7/7
+    m4021  Aqua Shrine                               4/4
+    m4022  Aqua Shrine - Proving Grounds             8/8
+    m4032  Ignis Shrine - Proving Grounds            6/6
+    m4510  Infernal Castle - 1st Stratum 1           2/2
+    m4511  Infernal Castle - 1st Stratum 2           3/3
+    m4520  Infernal Castle - 2nd Stratum 1           4/4
+    m4521  Infernal Castle - 2nd Stratum 2           1/1
+    m4522  Infernal Castle - External Corridor       1/1
+    m4540  Infernal Castle - 3rd Stratum 1           3/3
+    m4541  Infernal Castle - 3rd Stratum 2           2/2
+    m4550  Infernal Castle - Highest Stratum         2/2
+    r0000  West Celdic Highway 1                     1/1
+    r0010  West Celdic Highway 2                     2/2
+    r0020  East Celdic Highway 1                     2/2
+    r0030  East Celdic Highway 2                     2/2
+    r0040  East Celdic Highway 3                     5/5
+    r0100  North Kreuzen Highway 1                   2/2
+    r0110  North Kreuzen Highway 2                   4/4
+    r0120  North Kreuzen Highway 3                   3/3
+    r0130  South Kreuzen Highway                     4/4
+    r0200  Aurochs Canyon Path 1                     1/1
+    r0210  Aurochs Canyon Path 2                     4/4
+    r0220  Aurochs Canyon Path 3                     2/2
+    r0300  Ebel Highway 1                            4/4
+    r0310  Ebel Highway 2                            4/4
+    r0320  Ebel Highway 3                            4/4
+    r0400  Spina Byroad                              3/3
+    r0410  Nortia Highway 1                          3/3
+    r0420  Sachsen Mountain Path 1                   3/3
+    r0430  Sachsen Mountain Path 2                   5/5
+    r0440  Nortia Highway 2                          4/4
+    r0450  Nortia Highway 3                          3/3
+    r0500  Ymir Valley 1                             3/3
+    r0510  Ymir Valley 2                             3/3
+    r0620  East Trista Highway 2                     2/2
+    r0630  East Trista Highway 1                     6/6
+    r0800  Nord Highlands - South                    9/9
+    r0810  Nord Highlands - North                    9/9
+    r0820  Nord Highlands - Northeast                4/4
+    r0910  Eisengard Range 2                         3/3
+    r0920  Eisengard Range 3                         2/2
+    r1000  Garrelia Byroad 2                         3/3
+    r1010  Garrelia Byroad 1                         6/6
+    t3810  Reinford Corporate HQ - 5F                3/3
+    t3820  Reinford Corporate HQ - 12F               4/4
+    t3830  Reinford Corporate HQ - 20F               4/4
+    t4710  Imperial Army Watchtower - Inside         5/5
+    t5020  Aurochs Fort - 1F                         6/6
+    t5030  Aurochs Fort - 2F                         5/5
+    t5501  Garrelia Fortress - Ruins                 4/4
+    t6000  Twin Dragons Bridge - Celdic Side         1/1
+    t6020  Twin Dragons Bridge - Central Area        1/1
+    t6030  Twin Dragons Bridge - 2F                  4/4
+    t6040  Twin Dragons Bridge - 3F                  3/3
+    t6060  Twin Dragons Bridge - Top Floor           1/1
+    t6100  Twin Dragons Bridge - Garrelia Side       3/3
+  * not counted toward Spoils of War
+  kbox = trial chest
+
+== Enemy notebook ==============================================
+  Main notebook: 330/331 met, 326/331 fully scanned
+    not scanned:   #90   Nereid                 Highlands - South
+    not scanned:   #144  Dark Canine            Lohengrin Castle
+    not scanned:   #186  War Mantis             Aurochs Canyon
+    not scanned:   #317  Freezing Knight        Infernal Castle 3F
+    never met:     #324  NT-I                   Vermillion Throne
+  EXTRA tab: 36/108 met, 23/108 fully scanned
+    not scanned:   #339  Giant Drome            EX: Geofront E
+    not scanned:   #341  Crystal Medusa         EX: Geofront E
+    not scanned:   #342  Black-Clad Girl        EX: Geofront E
+    not scanned:   #343  Black-Haired Boy       EX: Geofront E
+    not scanned:   #410  Megalon Buffa          EX: Trial Chests
+    not scanned:   #417  Ghost Tomartian        EX: Trial Chests
+    not scanned:   #421  Dino Slug              EX: Trial Chests
+    not scanned:   #423  Grand Ghastly          EX: Trial Chests
+    not scanned:   #425  Homuranomikoto         EX: Trial Chests
+    not scanned:   #426  Arch Geist             EX: Trial Chests
+    not scanned:   #427  Heavy Stalker          EX: Trial Chests
+    not scanned:   #428  Claydoll Omega         EX: Trial Chests
+    not scanned:   #429  Elder Mantis           EX: Trial Chests
+
+== Bonding (Rean) ==============================================
+                   Lv   EXP  to next   final event (12/30)
+  Alisa             7  8971      max   EXP ok (6000)
+  Elliot            4  3737      763   short 2263 (6000)
+  Laura             5  5949       51   short 51 (6000)
+  Machias           5  4865     1135   short 1135 (6000)
+  Emma              5  4613     1387   short 1387 (6000)
+  Jusis             4  4025      475   short 1975 (6000)
+  Fie               5  5807      193   short 193 (6000)
+  Gaius             4  4370      130   short 1630 (6000)
+  Millium           5  4725     1275   short 1275 (6000)
+  Sara              5  5438      562   short 562 (6000)
+  Angelica *        4  3313     1187
+  Towa *            5  4803     1197   EXP ok (4500)
+  Sharon            3  2590      410
+  Claire            3  2076      924
+  Toval             3  2263      737
+  Elise *           3  2022      978
+  Alfin *           4  4318      182   short 182 (4500)
+  * hidden in game. Final event also needs the 12/26 bonding event (+ Blade/Mech partner for Class VII & Sara).

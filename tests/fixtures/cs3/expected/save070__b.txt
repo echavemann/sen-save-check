@@ -1,0 +1,31 @@
+Trails of Cold Steel III
+Save: <saves>/save070.dat
+Modified: <time>   Location: Gral of Erebos - Lower Level   Chapter: Final Chapter
+  note: CS3 support is new: chapter names past Chapter 1 and the bonding-level offset are unverified.
+
+== Combat links (Rean) =========================================
+                   Lv   EXP
+  Juna              4  3645
+  Kurt              3  2820
+  Altina            4  3905
+  Musse             3  3090
+  Ash               3  2630
+  Alisa             4  4715
+  Elliot            4  4515
+  Laura             4  4645
+  Machias           4  4380
+  Emma              4  4560
+  Jusis             4  4300
+  Fie               4  4565
+  Gaius             4  4350
+  Millium           4  4250
+  Sara              4  4780
+  Aurelia           4  4260
+  Agate             4  4450
+  Angelica          4  3860
+  Olivier           4  4250
+  Tita              4  4450
+  Tio               4  4450
+  Sharon            4  4475
+  Claire            4  4250
+  Lechter           4  4325

@@ -1,0 +1,102 @@
+Trails of Cold Steel
+Save: <saves>/save056.dat
+Modified: <time>   Location: Thors Military Academy   Chapter: Final Chapter
+
+== Chests ======================================================
+  chests: 199/199
+
+  PARTIALLY OPENED maps (0)  <- check these
+
+  NOT STARTED maps (0)
+
+  COMPLETE maps (64)
+    m0010  Lunaria Nature Park 1                     3/3
+    m0020  Lunaria Nature Park 2                     4/4
+    m0030  Lunaria Nature Park 3                     3/3
+    m0500  Underground Waterway 1                    1/1
+    m0510  Underground Waterway 2                    3/3
+    m0520  Underground Waterway 3                    4/4
+    m1010  Lohengrin Castle - Entrance Hall          2/2
+    m1020  Lohengrin Castle - Left Wing              2/2
+    m1030  Lohengrin Castle - Right Wing             2/2
+    m1040  Lohengrin Castle - External Corridor 1    1/1
+    m1060  Lohengrin Castle - Staircase              1/1
+    m1210  Sachsen Iron Mine - Delivery Area         1/1
+    m1220  Sachsen Iron Mine - Delivery Area         3/3
+    m1230  Sachsen Iron Mine - Shaft 3               4/4
+    m1240  Sachsen Iron Mine - Relay Area            6/6
+    m1500  Highlands - Ancient Quarry                2/2
+    m1540  Ancient Quarry - Interior                 3/3
+    m2000  Heimdallr Underground Passage 1           5/5
+    m2001  Heimdallr Underground Passage 2           4/4
+    m2005  Heimdallr Underground Passage 3           1/1
+    m2020  Heimdallr Underground Waterway 1          5/5
+    m2021  Heimdallr Underground Waterway 2          7/7
+    m2022  Heimdallr Underground Waterway 3          3/3
+    m2500  Old Schoolhouse - Underground Area 1      2/2
+    m2501  Old Schoolhouse - Underground Area 2      1/1
+    m2502  Old Schoolhouse - Underground Area 3      2/2
+    m2511  Floor 1 - Main Area                       3/3
+    m2521  Floor 2 - Main Area                       4/4
+    m2531  Floor 3 - Area 1                          3/3
+    m2532  Floor 3 - Area 2                          3/3
+    m2541  Floor 4 - Area 1                          3/3
+    m2542  Floor 4 - Area 2                          3/3
+    m2551  Floor 5 - Area 1                          3/3
+    m2552  Floor 5 - Area 2                          3/3
+    m2561  Floor 6 - Area 1                          3/3
+    m2562  Floor 6 - Area 2                          3/3
+    m3001  Realm of the Great Shadow 1               5/5
+    m3002  Realm of the Great Shadow 2               4/4
+    m3003  Realm of the Great Shadow 3               6/6
+    m3004  Realm of the Great Shadow 1               1/1
+    r0000  West Celdic Highway 1                     2/2
+    r0010  West Celdic Highway 2                     3/3
+    r0020  East Celdic Highway 1                     3/3
+    r0030  East Celdic Highway 2                     4/4
+    r0100  North Kreuzen Highway                     3/3
+    r0200  Aurochs Canyon Path 1                     1/1
+    r0210  Aurochs Canyon Path 2                     3/3
+    r0220  Aurochs Canyon Path 3                     2/2
+    r0300  Ebel Highway 1                            4/4
+    r0310  Ebel Highway 2                            4/4
+    r0400  Spina Byroad                              3/3
+    r0410  Nortia Highway                            3/3
+    r0420  Sachsen Mountain Path 1                   3/3
+    r0430  Sachsen Mountain Path 2                   4/4
+    r0800  Nord Highlands - South                    8/8
+    r0810  Nord Highlands - North                    8/8
+    t2100  Bareahard Central Plaza                   1/1
+    t3780  Underground Passage 1                     1/1
+    t3790  Underground Passage 2                     3/3
+    t5530  Fortress - Central Freight Platform       1/1
+    t5610  Fortress - Storage Floor 1                3/3
+    t5620  Fortress - Barracks                       2/2
+    t5630  Fortress - Storage Floor 2                3/3
+    t5640  Fortress - Relay Area                     5/5
+
+== Enemy notebook ==============================================
+  Main notebook: 193/197 met, 192/197 fully scanned
+    not scanned:   #188  NT-I                   Sachsen Iron Mine
+    never met:     #193  Drakkhen               Trista Outskirts
+    never met:     #194  Spiegel                Trista Outskirts
+    never met:     #195  Spiegel                Trista Outskirts
+    never met:     #196  Azure Knight           Trista Outskirts
+  EXTRA tab: 0/14 met, 0/14 fully scanned
+
+== Bonding (Rean) ==============================================
+                   Lv   EXP  to next   final event (10/24)
+  Alisa             5  5415      max   EXP ok (5250)
+  Elliot            5  5992      max   EXP ok (5250)
+  Laura             5  6340      max   EXP ok (5250)
+  Machias           3  3223      277   short 2027 (5250)
+  Emma              5  5598      max   EXP ok (5250)
+  Jusis             4  4959      291   short 291 (5250)
+  Fie               5  6505      max   EXP ok (5250)
+  Gaius             3  3303      197   short 1947 (5250)
+  Millium           3  3076      424   short 424 (3500)
+  Crow              3  2735      765   short 765 (3500)
+  Sara              3  3066      434   short 1334 (4400)
+  Angelica          3  2029     1471
+  Towa *            1   900      100   short 1100 (2000)
+  * hidden in game. Final event also needs the Chapter 6 bonding event (9/19; Towa: Ch.5, 8/22), or for Class VII: partner on 10/21 / two tickets on 10/23. Towa = link slot 15 (inferred).
