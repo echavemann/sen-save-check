@@ -1,3 +1,5 @@
+> found 2 saves in <saves>
+> game install not found; skipping game data validation
 file            modified         chapter          clr   chests  enemies  where
 save036.dat     <time> Chapter 5          0  124/199  126/197  Legram, the Lakeside Town
 save056.dat     <time> Final Chapter      0  199/199  192/197  Thors Military Academy

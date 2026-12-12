@@ -157,7 +157,7 @@ def test_tables_match_install_is_cached(key, fake_install, capsys):
     assert core.game_tables(g) == bundled
     assert core.game_tables(g) == bundled
     assert len(calls) == 1                      # second run skipped the re-extract
-    assert capsys.readouterr().err == ""
+    assert "warning" not in capsys.readouterr().out
 
 
 @pytest.mark.parametrize("key", GAMES)
@@ -166,8 +166,27 @@ def test_tables_mismatch_warns_and_uses_install(key, fake_install, capsys):
     bundled = core.load_gamedata(g)
     fresh = {**bundled, "chests": bundled["chests"][1:]}
     calls = fake_install(g, fresh)
+    core.setup_logging()
     assert core.game_tables(g) == fresh
     assert core.game_tables(g) == fresh
     assert len(calls) == 2                      # mismatch is not cached
-    err = capsys.readouterr().err
-    assert "differs from your install" in err and "only in gamedata.json" in err
+    out = capsys.readouterr().out
+    assert "warning: " in out and "differs from your install" in out and "only in gamedata.json" in out
+
+
+@pytest.mark.parametrize("argv,want", [
+    ([], {">"}),
+    (["-q"], set()),
+    (["--log-level", "warning"], set()),
+    (["--debug"], {">", "[debug"}),
+])
+def test_log_levels(argv, want, save_dir, capsys):
+    d = save_dir("cs1")
+    core.run(CS1, ["-c", "--saves", str(d)] + argv)
+    out = capsys.readouterr().out
+    head = out[:out.index("Trails of Cold Steel\n")]       # diagnostics come before the report
+    assert {l.split()[0] for l in head.splitlines()} == want
+    if ">" in want:
+        assert "> found 2 saves in" in head
+        assert "> game install not found; skipping game data validation" in head
+        assert "> reporting on save056.dat (newest)" in head

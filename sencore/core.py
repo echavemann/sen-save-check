@@ -13,9 +13,45 @@ Shared format facts (CS1 and CS2 PC):
   * link levels: an N x N u8 matrix; link EXP: u32 per character on Rean's row
   * sdslot.dat: 0x2D0-byte save-menu summary per manual slot
 """
-import argparse, glob, hashlib, json, os, re, struct, sys, time
+import argparse, glob, hashlib, json, logging, os, re, struct, sys, time
 from dataclasses import dataclass, field
 from typing import Callable, Dict, List, Optional, Tuple
+
+log = logging.getLogger("sencore")
+
+class _StdoutHandler(logging.StreamHandler):
+    """Writes to whatever sys.stdout is at the time (so redirects/pytest capture work)."""
+    def __init__(self):
+        super().__init__()
+    @property
+    def stream(self):
+        return sys.stdout
+    @stream.setter
+    def stream(self, _):
+        pass
+    def handleError(self, record):
+        if isinstance(sys.exc_info()[1], BrokenPipeError):   # e.g. piped into `head`
+            return
+        super().handleError(record)
+
+class _Formatter(logging.Formatter):
+    def format(self, r):
+        msg = super().format(r)
+        if r.levelno >= logging.WARNING:
+            return f"{r.levelname.lower()}: {msg}"
+        if r.levelno <= logging.DEBUG:
+            return f"[debug +{r.relativeCreated:.0f}ms] {msg}"
+        return f"> {msg}"
+
+def setup_logging(level="info"):
+    """Diagnostics go to stdout ahead of the report: '> ...' lines (info), warnings,
+    and with --debug also '[debug +Nms] ...' lines with timings."""
+    log.setLevel(level.upper())
+    if not any(isinstance(h, _StdoutHandler) for h in log.handlers):
+        h = _StdoutHandler()
+        h.setFormatter(_Formatter())
+        log.addHandler(h)
+        log.propagate = False
 
 FULL_SCAN = 0x7FFF
 SLOT_SIZE = 0x2D0
@@ -70,7 +106,10 @@ def find_save_dir(g: Game):
     for u in _user_dirs():
         d = os.path.join(u, "Saved Games", "Falcom", g.save_subdir)
         if os.path.isdir(d) and glob.glob(os.path.join(d, "save*.dat")):
+            log.debug("save dir: %s", d)
             return d
+        log.debug("no saves in %s", d)
+    log.debug("no %s save dir found", g.key)
     return None
 
 def steam_libraries():
@@ -80,11 +119,13 @@ def steam_libraries():
     for r in roots:
         vdf = os.path.join(r, "steamapps", "libraryfolders.vdf")
         if os.path.exists(vdf):
+            log.debug("steam library list: %s", vdf)
             for p in re.findall(r'"path"\s+"([^"]+)"', open(vdf, encoding="utf8", errors="replace").read()):
                 p = p.replace("\\\\", "/").replace("\\", "/")
                 if os.name != "nt" and re.match(r"[A-Za-z]:", p):
                     p = "/mnt/" + p[0].lower() + p[2:]
                 libs.append(p)
+    log.debug("steam libraries: %s", libs)
     return libs
 
 def find_game_dir(g: Game):
@@ -92,19 +133,29 @@ def find_game_dir(g: Game):
         d = os.path.join(lib, "steamapps", "common", g.install_dir)
         if os.path.isdir(os.path.join(d, "data", "scripts", "scena", g.lang)):
             return d
+        log.debug("no install at %s", d)
     return None
 
 def list_saves(g: Game, save_dir):
-    fs = [f for f in glob.glob(os.path.join(save_dir, "*.dat"))
-          if re.fullmatch(r"(save\d{3}|autosave\d{2})\.dat", os.path.basename(f))
-          and os.path.getsize(f) == g.save_size]
+    fs = []
+    for f in glob.glob(os.path.join(save_dir, "*.dat")):
+        if not re.fullmatch(r"(save\d{3}|autosave\d{2})\.dat", os.path.basename(f)):
+            continue
+        size = os.path.getsize(f)
+        if size == g.save_size:
+            fs.append(f)
+        else:
+            log.debug("skipping %s: %d bytes, not a %s save (%d)", os.path.basename(f), size, g.key, g.save_size)
+    log.info("found %d save%s in %s", len(fs), "s" * (len(fs) != 1), save_dir)
     return sorted(fs, key=os.path.getmtime)
 
 # ---------------------------------------------------------------- game data
 def load_gamedata(g: Game):
     """The chest and notebook tables, as extracted from the game by extract_gamedata."""
     with open(g.data_file, encoding="utf8") as f:
-        return json.load(f)
+        data = json.load(f)
+    log.debug("loaded %s: %d chests, %d enemies", g.data_file, len(data["chests"]), len(data["notebook"]))
+    return data
 
 def extract_gamedata(g: Game, game_dir):
     """Read the chest and notebook tables out of a game install."""
@@ -150,34 +201,43 @@ def game_tables(g: Game):
     bundled = load_gamedata(g)
     game_dir = find_game_dir(g)
     if not game_dir:
+        log.info("game install not found; skipping game data validation")
         return bundled
+    log.info("found the game in %s", game_dir)
     try:
         fp = _fingerprint(g, game_dir)
         with open(_check_cache(g)) as f:
             if f.read() == fp:
+                log.info("game data already validated against this install")
                 return bundled
-    except OSError:
-        pass
+        log.info("install or gamedata.json changed since the last validation; re-validating")
+    except FileNotFoundError:
+        log.info("validating game data against the install")
+    except OSError as e:
+        log.info("could not read the validation cache (%s); validating", e)
+    t = time.perf_counter()
     try:
         fresh = extract_gamedata(g, game_dir)
     except Exception as e:   # odd install: the bundled tables are still fine
-        print(f"warning: could not read tables from {game_dir} ({e}); using gamedata.json", file=sys.stderr)
+        log.warning("could not read tables from %s (%s); using gamedata.json", game_dir, e)
+        log.debug("extract failure", exc_info=True)
         return bundled
+    log.debug("extracted tables from the install in %.0fms", (time.perf_counter() - t) * 1000)
     diff = diff_gamedata(bundled, fresh)
     if not diff:
+        log.info("game data validated: %d chests, %d enemies match the install",
+                 len(fresh["chests"]), len(fresh["notebook"]))
         try:
             with open(_check_cache(g), "w") as f:
                 f.write(fp)
-        except OSError:
-            pass
+        except OSError as e:
+            log.debug("could not write %s: %s", _check_cache(g), e)
         return bundled
-    print(f"warning: {g.key}/gamedata.json differs from your install ({len(diff)} difference{'s' * (len(diff) != 1)}); "
-          f"using the install's tables.\n  update it with: uv run python tools/extract_gamedata.py {g.key}",
-          file=sys.stderr)
-    for line in diff[:5]:
-        print("    " + line, file=sys.stderr)
-    if len(diff) > 5:
-        print(f"    ... {len(diff) - 5} more", file=sys.stderr)
+    more = f"\n    ... {len(diff) - 5} more" if len(diff) > 5 else ""
+    log.warning("%s/gamedata.json differs from your install (%d difference%s); using the install's tables.\n"
+                "  update it with: uv run python tools/extract_gamedata.py %s\n%s%s",
+                g.key, len(diff), "s" * (len(diff) != 1), g.key,
+                "\n".join("    " + line for line in diff[:5]), more)
     return fresh
 
 def _tbl_header_end(data: bytes):
@@ -510,6 +570,12 @@ def build_parser(desc):
     ap.add_argument("--calibrate", action="store_true", help="rebuild story checkpoints")
     ap.add_argument("-v", "--verbose", action="store_true", help="list every unopened chest")
     ap.add_argument("--saves", help="save dir")
+    ap.add_argument("--log-level", default="info", choices=["debug", "info", "warning", "error"],
+                    help="diagnostic lines before the report (default: info)")
+    ap.add_argument("-q", "--quiet", action="store_const", dest="log_level", const="warning",
+                    help="only warnings, no diagnostic lines")
+    ap.add_argument("--debug", action="store_const", dest="log_level", const="debug",
+                    help="same as --log-level debug")
     return ap
 
 SECTIONS = ("chests", "enemies", "bonding")
@@ -523,6 +589,8 @@ def pick_sections(a):
 
 def run(g: Game, argv=None, args=None):
     a = pick_sections(args or build_parser(f"{g.title} (PC) save checker").parse_args(argv))
+    setup_logging(a.log_level)
+    log.debug("%s, python %s, args %s", g.title, sys.version.split()[0], vars(a))
     save_dir = a.saves or find_save_dir(g)
     saves = list_saves(g, save_dir) if save_dir else []
     path = a.save or (saves[-1] if saves else None)
@@ -533,10 +601,13 @@ def run(g: Game, argv=None, args=None):
     chest_flags = {c["flag"] for c in chests}
     if a.calibrate:
         calibrate(g, saves, chest_flags); return
+    t = time.perf_counter()
     rows = [(p,) + read_save(g, p) for p in saves]
+    log.debug("read %d saves in %.0fms", len(rows), (time.perf_counter() - t) * 1000)
     if a.all:
         timeline(g, rows, chests, data["notebook"]); return
 
+    log.info("reporting on %s%s", os.path.basename(path), "" if a.save else " (newest)")
     d, loc = read_save(g, path)
     print(f"{g.title}\nSave: {path}\nModified: "
           f"{time.strftime('%Y-%m-%d %H:%M', time.localtime(os.path.getmtime(path)))}"

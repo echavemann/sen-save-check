@@ -1,3 +1,6 @@
+> found 2 saves in <saves>
+> game install not found; skipping game data validation
+> reporting on save030.dat
 Trails of Cold Steel III
 Save: <saves>/save030.dat
 Modified: <time>   Location: Einhel LV3 - Depths   Chapter: Chapter 3

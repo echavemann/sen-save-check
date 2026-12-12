@@ -1,3 +1,6 @@
+> found 2 saves in <saves>
+> game install not found; skipping game data validation
+> reporting on save070.dat
 Trails of Cold Steel III
 Save: <saves>/save070.dat
 Modified: <time>   Location: Gral of Erebos - Lower Level   Chapter: Final Chapter

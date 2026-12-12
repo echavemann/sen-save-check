@@ -1,3 +1,5 @@
+> found 2 saves in <saves>
+> game install not found; skipping game data validation
 file            modified         chapter          clr   chests  enemies  where
 save030.dat     <time> Act 2                 123/237  173/331  Dvance's Diner
 save061.dat     <time> Epilogue              231/237  326/331  Main Building 2F
