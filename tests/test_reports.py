@@ -11,9 +11,10 @@ from sencore import core
 from cs1.save_check import GAME as CS1
 from cs2.save_check import GAME as CS2
 from cs3.save_check import GAME as CS3
+from cs4.save_check import GAME as CS4
 
 FIX = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures")
-GAMES = {g.key: g for g in (CS1, CS2, CS3)}
+GAMES = {g.key: g for g in (CS1, CS2, CS3, CS4)}
 UPDATE = bool(os.environ.get("UPDATE_GOLDEN"))
 CASES = {"all": [], "c": ["-c"], "e": ["-e"], "b": ["-b"], "bec-v-extra": ["-bec", "-v", "--extra"]}
 

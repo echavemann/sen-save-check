@@ -1,0 +1,104 @@
+Trails of Cold Steel IV
+Save: <saves>/save001.dat
+Modified: <time>   Location: Prologue - End   Chapter: Prologue
+
+== Chests ======================================================
+  chests: 6/364
+  (your best save for chests is save008.dat: 25/364)
+
+  PARTIALLY OPENED maps (0)  <- check these
+
+  NOT STARTED maps (91)
+    m0500  Einhel LVX                                0/4
+    m0510  Einhel LVX - Midpoint                     0/4
+    m0600  Isthmia Great Forest                      0/4
+    m0620  Eerie Woods - South                       0/4
+    m0630  Eerie Woods - North                       0/4
+    m1000  Geofront F Sector 1                       0/4
+    m1010  Geofront F Sector 2                       0/6
+    m1300  Geofront X Sector 1                       0/4
+    m1310  Geofront X Sector 2                       0/3
+    m1410  Stargazer's Tower 1                       0/4
+    m1430  Stargazer's Tower 2                       0/3
+    m2200  Draco Shrine                              0/5
+    m2250  Draco Sanctuary                           0/8
+    m2450  Luna Sanctuary                            0/6
+    m2600  Stella Shrine                             0/4
+    m2650  Stella Sanctuary                          0/8
+    m5010  Orchis Tower - Outer Wall (Low)           0/5
+    m5020  Orchis Tower - Outer Wall (Mid)           0/8
+    m5050  Orchis Tower - Core (Low)                 0/4
+    m5070  Orchis Tower - Core (High)                0/2
+    m5510  Saint-Gral - Phase 1                      0/6
+    m5540  Saint-Gral - Phase 2                      0/6
+    m5560  Saint-Gral - Phase 3                      0/5
+    m5580  Saint-Gral - Phase 4                      0/6
+    m6000  The Black Workshop - Route A1             0/4
+    m6010  The Black Workshop - Route A2             0/4
+    m6020  The Black Workshop - Route B1             0/4
+    m6030  The Black Workshop - Route B2             0/4
+    m6040  The Black Workshop - Route C1             0/7
+    m6050  The Black Workshop - Route C2             0/4
+    m6500  Ordis Waterway 1                          0/4
+    m6510  Ordis Waterway 2                          0/4
+    m7000  Dreknor Fortress 1                        0/3
+    m7010  Dreknor Fortress 2                        0/3
+    m7410  Pantagruel 1                              0/2
+    m7600  Gargantua - Ship's Hold                   0/3
+    m7610  Gargantua - Corridor                      0/3
+    m8000  Salt Pale A                               0/4
+    m8100  Salt Pale B                               0/4
+    m8200  Salt Pale C                               0/4
+    m8300  Salt Pale D                               0/4
+    m8400  Salt Pale E                               0/4
+    m9001  Emp. Fortress - Entrance                  0/2
+    m9010  Emp. Fortress - Hall A                    0/3
+    m9020  Emp. Fortress - Hall B                    0/5
+    m9030  Emp. Fortress - Hall C                    0/5
+    m9040  Emp. Fortress - Hall C Tower              0/5
+    m9050  Emp. Fortress - Core                      0/5
+    m9060  Emp. Fortress - Core Depths               0/4
+    r0000  South Sutherland Highway 1                0/4
+    r0010  South Sutherland Highway 2                0/3
+    r0200  North Sutherland Highway 1                0/2
+    r0210  North Sutherland Highway 2                0/4
+    r0400  West Sutherland Highway                   0/3
+    r1000  Old Agria Road                            0/5
+    r1200  Parm Byroad 1                             0/4
+    r1210  Parm Byroad 2                             0/5
+    r1400  Hamel Road 1                              0/5
+    r1410  Hamel Road 2                              0/4
+    r2200  Ursula Road 1                             0/3
+    r2210  Ursula Road 2                             0/4
+    r2220  Ursula Road 3                             0/4
+    r2400  East Crossbell Highway 1                  0/2
+    r2410  East Crossbell Highway 2                  0/4
+    r2420  East Crossbell Highway 3                  0/1
+    r2600  Lake Elm Wetlands 1                       0/4
+    r2610  Lake Elm Wetlands 2                       0/4
+    r3000  West Lamare Highway 1                     0/3
+    r3010  West Lamare Highway 2                     0/3
+    r3200  Auros Coastal Road 1                      0/4
+    r3210  Auros Coastal Road 2                      0/4
+    r3400  West Languedoc Canyon Road                0/3
+    r3410  Rock Patio                                0/4
+    r3420  North Languedoc Canyon Road 1             0/2
+    r3430  Languedoc Canyon - North                  0/2
+    r3450  North Languedoc Canyon Road 2             0/3
+    r3500  Milsante Byroad 2                         0/3
+    r3600  Bryonia Island                            0/7
+    r5000  Milsante Byroad 1                         0/5
+    r5200  Lake Gala Byroad                          0/3
+    r6000  Avon Hills                                0/8
+    r7000  Old Lamare Road 1                         0/4
+    r7010  Old Lamare Road 2                         0/3
+    r8000  Osgiliath Basin                           0/6
+    t0200  Thors Branch Campus                       0/2
+    t0210  Main Building                             0/2
+    t0230  Cafeteria                                 0/1
+    t0240  Clubhouse                                 0/1
+    t0250  Pool / Training Ground                    0/2
+    t0260  Hangar                                    0/1
+    t0270  Platform                                  0/2
+
+  COMPLETE maps: 3  (-v to list them and show contents everywhere)

@@ -1,0 +1,46 @@
+Trails of Cold Steel IV
+Save: <saves>/save001.dat
+Modified: <time>   Location: Prologue - End   Chapter: Prologue
+
+== Bonding (Rean) ==============================================
+                   Lv   pts  to next
+  Juna              3   600      200
+  Kurt              3   600      200
+  Altina            3   600      200
+  Musse             3   600      200
+  Ash               3   600      200
+  Towa              3   600      200
+  Alisa             3   600      200
+  Elliot            3   600      200
+  Laura             3   600      200
+  Machias           3   600      200
+  Emma              3   600      200
+  Jusis             3   600      200
+  Fie               3   600      200
+  Gaius             3   600      200
+  Duvalie           1   300      100
+  Sara              3   600      200
+  Celine            3   600      200
+  Elise             3   600      200
+  Alfin             3   600      200
+  Crow              3   600      200
+  Lv = notebook stars (200 pts each, max 5); points past the max still count up.
+
+== Combat links (Rean) =========================================
+                   Lv   EXP  to next
+  Juna              1     0      400
+  Kurt              1     0      400
+  Altina            1     0      400
+  Musse             1     0      400
+  Ash               1     0      400
+  Alisa             1     0      400
+  Elliot            1     0      400
+  Laura             1     0      400
+  Machias           1     0      400
+  Emma              1     0      400
+  Jusis             1     0      400
+  Fie               1     0      400
+  Gaius             1     0      400
+  Millium           1     0      400
+  Sara              1     0      400
+  Crow              1     0      400

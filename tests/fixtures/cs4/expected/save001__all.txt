@@ -1,0 +1,601 @@
+Trails of Cold Steel IV
+Save: <saves>/save001.dat
+Modified: <time>   Location: Prologue - End   Chapter: Prologue
+
+== Chests ======================================================
+  chests: 6/364
+  (your best save for chests is save008.dat: 25/364)
+
+  PARTIALLY OPENED maps (0)  <- check these
+
+  NOT STARTED maps (91)
+    m0500  Einhel LVX                                0/4
+    m0510  Einhel LVX - Midpoint                     0/4
+    m0600  Isthmia Great Forest                      0/4
+    m0620  Eerie Woods - South                       0/4
+    m0630  Eerie Woods - North                       0/4
+    m1000  Geofront F Sector 1                       0/4
+    m1010  Geofront F Sector 2                       0/6
+    m1300  Geofront X Sector 1                       0/4
+    m1310  Geofront X Sector 2                       0/3
+    m1410  Stargazer's Tower 1                       0/4
+    m1430  Stargazer's Tower 2                       0/3
+    m2200  Draco Shrine                              0/5
+    m2250  Draco Sanctuary                           0/8
+    m2450  Luna Sanctuary                            0/6
+    m2600  Stella Shrine                             0/4
+    m2650  Stella Sanctuary                          0/8
+    m5010  Orchis Tower - Outer Wall (Low)           0/5
+    m5020  Orchis Tower - Outer Wall (Mid)           0/8
+    m5050  Orchis Tower - Core (Low)                 0/4
+    m5070  Orchis Tower - Core (High)                0/2
+    m5510  Saint-Gral - Phase 1                      0/6
+    m5540  Saint-Gral - Phase 2                      0/6
+    m5560  Saint-Gral - Phase 3                      0/5
+    m5580  Saint-Gral - Phase 4                      0/6
+    m6000  The Black Workshop - Route A1             0/4
+    m6010  The Black Workshop - Route A2             0/4
+    m6020  The Black Workshop - Route B1             0/4
+    m6030  The Black Workshop - Route B2             0/4
+    m6040  The Black Workshop - Route C1             0/7
+    m6050  The Black Workshop - Route C2             0/4
+    m6500  Ordis Waterway 1                          0/4
+    m6510  Ordis Waterway 2                          0/4
+    m7000  Dreknor Fortress 1                        0/3
+    m7010  Dreknor Fortress 2                        0/3
+    m7410  Pantagruel 1                              0/2
+    m7600  Gargantua - Ship's Hold                   0/3
+    m7610  Gargantua - Corridor                      0/3
+    m8000  Salt Pale A                               0/4
+    m8100  Salt Pale B                               0/4
+    m8200  Salt Pale C                               0/4
+    m8300  Salt Pale D                               0/4
+    m8400  Salt Pale E                               0/4
+    m9001  Emp. Fortress - Entrance                  0/2
+    m9010  Emp. Fortress - Hall A                    0/3
+    m9020  Emp. Fortress - Hall B                    0/5
+    m9030  Emp. Fortress - Hall C                    0/5
+    m9040  Emp. Fortress - Hall C Tower              0/5
+    m9050  Emp. Fortress - Core                      0/5
+    m9060  Emp. Fortress - Core Depths               0/4
+    r0000  South Sutherland Highway 1                0/4
+    r0010  South Sutherland Highway 2                0/3
+    r0200  North Sutherland Highway 1                0/2
+    r0210  North Sutherland Highway 2                0/4
+    r0400  West Sutherland Highway                   0/3
+    r1000  Old Agria Road                            0/5
+    r1200  Parm Byroad 1                             0/4
+    r1210  Parm Byroad 2                             0/5
+    r1400  Hamel Road 1                              0/5
+    r1410  Hamel Road 2                              0/4
+    r2200  Ursula Road 1                             0/3
+    r2210  Ursula Road 2                             0/4
+    r2220  Ursula Road 3                             0/4
+    r2400  East Crossbell Highway 1                  0/2
+    r2410  East Crossbell Highway 2                  0/4
+    r2420  East Crossbell Highway 3                  0/1
+    r2600  Lake Elm Wetlands 1                       0/4
+    r2610  Lake Elm Wetlands 2                       0/4
+    r3000  West Lamare Highway 1                     0/3
+    r3010  West Lamare Highway 2                     0/3
+    r3200  Auros Coastal Road 1                      0/4
+    r3210  Auros Coastal Road 2                      0/4
+    r3400  West Languedoc Canyon Road                0/3
+    r3410  Rock Patio                                0/4
+    r3420  North Languedoc Canyon Road 1             0/2
+    r3430  Languedoc Canyon - North                  0/2
+    r3450  North Languedoc Canyon Road 2             0/3
+    r3500  Milsante Byroad 2                         0/3
+    r3600  Bryonia Island                            0/7
+    r5000  Milsante Byroad 1                         0/5
+    r5200  Lake Gala Byroad                          0/3
+    r6000  Avon Hills                                0/8
+    r7000  Old Lamare Road 1                         0/4
+    r7010  Old Lamare Road 2                         0/3
+    r8000  Osgiliath Basin                           0/6
+    t0200  Thors Branch Campus                       0/2
+    t0210  Main Building                             0/2
+    t0230  Cafeteria                                 0/1
+    t0240  Clubhouse                                 0/1
+    t0250  Pool / Training Ground                    0/2
+    t0260  Hangar                                    0/1
+    t0270  Platform                                  0/2
+
+  COMPLETE maps: 3  (-v to list them and show contents everywhere)
+
+== Enemy notebook ==============================================
+  Main notebook: 0/448 met, 0/448 fully scanned
+    (your best save for this tab is save008.dat: 19/448 scanned)
+    never met:     #1    Homing Mold            Saint-Gral Labyrinth
+    never met:     #2    Mizerambler            Saint-Gral Labyrinth
+    never met:     #3    Masked Magewraith      Saint-Gral Labyrinth
+    never met:     #4    Rubbletroll            Saint-Gral Labyrinth
+    never met:     #5    Crimson Roselia        Saint-Gral Labyrinth
+    never met:     #6    Blood Monad            Saint-Gral Labyrinth
+    never met:     #7    Vampire Bat            Saint-Gral Labyrinth
+    never met:     #8    Grimblade              Saint-Gral Labyrinth
+    never met:     #9    Gargoylorus            Saint-Gral Labyrinth
+    never met:     #10   Spike Jellyfish        Saint-Gral Labyrinth
+    never met:     #11   Kijimun                Saint-Gral Labyrinth
+    never met:     #12   Ashen Crusher          Saint-Gral Labyrinth
+    never met:     #13   Mega Kraken            Saint-Gral Labyrinth
+    never met:     #14   Octofiend              Saint-Gral Labyrinth
+    never met:     #15   Blurred Shadow         Saint-Gral Labyrinth
+    never met:     #16   Ultimate Being         Saint-Gral Labyrinth
+    never met:     #17   Arachne Graia          Saint-Gral Labyrinth
+    never met:     #18   Astral Butterfly       Isthmia / Eerie Woods
+    never met:     #19   Sleepfrog              Isthmia / Eerie Woods
+    never met:     #20   Silver Fang            Isthmia / Eerie Woods
+    never met:     #21   Devil Flower           Isthmia / Eerie Woods
+    never met:     #22   Sylvan Banshee         Isthmia / Eerie Woods
+    never met:     #23   Dedigaga               Isthmia / Eerie Woods
+    never met:     #24   Starer                 Isthmia / Eerie Woods
+    never met:     #25   Great Zan Su           Isthmia / Eerie Woods
+    never met:     #26   Weed Beetle            Isthmia / Eerie Woods
+    never met:     #27   Dog Mummy              Isthmia / Eerie Woods
+    never met:     #28   Agilataran             Isthmia / Eerie Woods
+    never met:     #29   Fornelius              Isthmia / Eerie Woods
+    never met:     #30   Simiamanita            W. Sutherland Highway
+    never met:     #31   Brockary               W. Sutherland Highway
+    never met:     #32   Hypnotoad              W. Sutherland Highway
+    never met:     #33   Pom                    S. Sutherland Highway
+    never met:     #34   Vampskipper            S. Sutherland Highway
+    never met:     #35   Jeweled Ripper         S. Sutherland Highway
+    never met:     #36   Feathered Guest        S. Sutherland Highway
+    never met:     #37   Neo Mantis             S. Sutherland Highway
+    never met:     #38   Rhinocider             S. Sutherland Highway
+    never met:     #39   Magic Knight Sigheim   S. Sutherland Highway
+    never met:     #40   Kumanba                Parm Byroad
+    never met:     #41   Forest Mosquito        Parm Byroad
+    never met:     #42   Ogrefly                Parm Byroad
+    never met:     #43   Tagamemnon             Parm Byroad
+    never met:     #44   Doom Spinner           Parm Byroad
+    never met:     #45   Queen Kumanba          Parm Byroad
+    never met:     #47   Creepink Squad         Parm Byroad
+    never met:     #50   Egg-Guard Snake        Old Agria Road
+    never met:     #51   Fanged Wolf            Old Agria Road
+    never met:     #52   Emperor Sparrow        Old Agria Road
+    never met:     #53   Crimowl                Old Agria Road
+    never met:     #54   Fell Hydra             Old Agria Road
+    never met:     #55   Adamanclion            Draco Shrine
+    never met:     #56   Wyvern Warrior         Draco Shrine
+    never met:     #57   Wyvern Wizard          Draco Shrine
+    never met:     #58   Petrifying Hydra       Draco Shrine
+    never met:     #59   Stone Domina           Draco Shrine
+    never met:     #60   Bite Plant             Hamel Village / Road
+    never met:     #61   Bomb Grass             Hamel Village / Road
+    never met:     #62   Feeler Blob            Hamel Village / Road
+    never met:     #63   King Snail             Hamel Village / Road
+    never met:     #64   Hamel Kong             Hamel Village / Road
+    never met:     #65   Bite Plant King        Hamel Village / Road
+    never met:     #66   Blade Cougar           Hamel Village / Road
+    never met:     #67   Enhanced Jaeger - Rifle Hamel Village / Road
+    never met:     #68   Enhanced Jaeger - Greatsword Hamel Village / Road
+    never met:     #69   Gilbert                Hamel Village / Road
+    never met:     #70   Trap Master Xeno       Hamel Village / Road
+    never met:     #71   Leonidas the Behemoth  Hamel Village / Road
+    never met:     #72   Jaeger King Rutger     Hamel Village / Road
+    never met:     #73   Magic Knight Sigheim   Hamel Village / Road
+    never met:     #74   Deadman                Hamel Village / Road
+    never met:     #75   Cursed Shadow          Hamel Village / Road
+    never met:     #76   Lucifuge               Hamel Village / Road
+    never met:     #77   Angry Maggot           Hamel Village / Road
+    never met:     #78   Plutus Bennu           Hamel Village / Road
+    never met:     #79   Tail Jumper            Avon Hills
+    never met:     #80   Hyenadon               Avon Hills
+    never met:     #81   Gourd Boar             Avon Hills
+    never met:     #82   Ice Condor             Avon Hills
+    never met:     #83   Rock Bison             Avon Hills
+    never met:     #84   Crushbone Boar         Avon Hills
+    never met:     #85   Rostrum Bug            Avon Hills
+    never met:     #86   Rostrum                Avon Hills
+    never met:     #87   Witch Cat              Avon Hills
+    never met:     #88   Stray Dog              Avon Hills
+    never met:     #89   Green Raccoon          Avon Hills
+    never met:     #90   Abyss Maggot           Avon Hills
+    never met:     #91   Goldcider              Avon Hills
+    never met:     #92   Hercules - Rifle       Avon Hills
+    never met:     #93   Hercules - Greatsword  Avon Hills
+    never met:     #94   Lucifuge               Avon Hills
+    never met:     #95   Grass Drome            Milsante Byroad
+    never met:     #96   Rainbow Mosquito       Milsante Byroad
+    never met:     #97   Koboldfly              Milsante Byroad
+    never met:     #98   Neo Roach              Milsante Byroad
+    never met:     #99   Fate Spinner           Milsante Byroad
+    never met:     #100  Pestcargot             Milsante Byroad
+    never met:     #102  Lilith Domina          Luna Shrine
+    never met:     #103  Billgasso              N. Languedoc Canyon Road
+    never met:     #104  Celestial Scarab       N. Languedoc Canyon Road
+    never met:     #105  Dancing Owl            N. Languedoc Canyon Road
+    never met:     #106  Dahng Tiger            N. Languedoc Canyon Road
+    never met:     #107  Rockbuster             N. Languedoc Canyon Road
+    never met:     #108  Mother Billgasso       N. Languedoc Canyon Road
+    never met:     #109  Great Abyss            N. Languedoc Canyon Road
+    never met:     #110  Bloody Fang            N. Languedoc Canyon Road
+    never met:     #111  Deathstench            N. Languedoc Canyon Road
+    never met:     #112  Dark Widow             N. Languedoc Canyon Road
+    never met:     #113  Yyd Vats               N. Languedoc Canyon Road
+    never met:     #114  Yyd Vanas              N. Languedoc Canyon Road
+    never met:     #115  Magma Drome            Old Lamare Road
+    never met:     #116  Crop Munchling         Old Lamare Road
+    never met:     #117  Rolling Stone          Old Lamare Road
+    never met:     #118  Juicy Organ            Old Lamare Road
+    never met:     #119  Giant Crop Muncher     Old Lamare Road
+    never met:     #120  Rock Spider            Old Lamare Road
+    never met:     #121  Eldergeist             Old Lamare Road
+    never met:     #124  Lantern Spider         Osgiliath Basin
+    never met:     #125  Carabase               Osgiliath Basin
+    never met:     #126  Death Scorp            Osgiliath Basin
+    never met:     #127  Guelmar                Osgiliath Basin
+    never met:     #128  Scorpion King          Osgiliath Basin
+    never met:     #129  Fritz                  Osgiliath Basin
+    never met:     #130  Ada                    Osgiliath Basin
+    never met:     #131  Shirley, the Sanguine Ogre Osgiliath Basin
+    never met:     #132  Crown Prince Cedric    Osgiliath Basin
+    never met:     #133  Luminous Rat           Osgiliath Basin
+    never met:     #134  Sinister Hornet        Osgiliath Basin
+    never met:     #135  Grass Hydra            Osgiliath Basin
+    never met:     #136  Sepith Bison           Osgiliath Basin
+    never met:     #137  Grand Kumanba          Osgiliath Basin
+    never met:     #138  Agaragion              Osgiliath Basin
+    never met:     #139  Acerbic Tomartian      East Crossbell Highway
+    never met:     #140  Ripper Noa             East Crossbell Highway
+    never met:     #141  Harimander             East Crossbell Highway
+    never met:     #142  Softshellion           East Crossbell Highway
+    never met:     #143  Neo Fall Eagle         East Crossbell Highway
+    never met:     #144  Blade Fang             East Crossbell Highway
+    never met:     #146  Saccharine Tomartian   Geofront X Sector
+    never met:     #147  Rozu                   Geofront X Sector
+    never met:     #148  Tri-Copter             Geofront X Sector
+    never met:     #149  Torso Mk. III          Geofront X Sector
+    never met:     #150  Great Geenew           Geofront X Sector
+    never met:     #151  Empress Geenew         Geofront X Sector
+    never met:     #152  Genesic Clown          Geofront X Sector
+    never met:     #153  Dimension Destroyer    Geofront X Sector
+    never met:     #154  Harpoon Hornet         Ursula Road
+    never met:     #155  Bracken Monkey         Ursula Road
+    never met:     #156  Coco Panda             Ursula Road
+    never met:     #157  Terribrous             Ursula Road
+    never met:     #158  Forest Snail           Ursula Road
+    never met:     #159  Nauseating Tomartian   Ursula Road
+    never met:     #160  Goldflier              Ursula Road
+    never met:     #161  Spineedler             Ursula Road
+    never met:     #162  Fire Beetle            Ursula Road
+    never met:     #163  Gordi Ossa             Ursula Road
+    never met:     #164  Man o' War             Ursula Road
+    never met:     #165  Bennu Nucleus          Ursula Road
+    never met:     #166  Armored Veil           Stella Shrine
+    never met:     #167  MKE Maus               Stella Shrine
+    never met:     #168  Misfortune-teller      Stella Shrine
+    never met:     #169  Star Lambda            Stella Shrine
+    never met:     #170  Nebras Domina          Stella Shrine
+    never met:     #171  Cryon Bit              Wetlands
+    never met:     #172  Mist Flower            Wetlands
+    never met:     #173  Rime Butterfly         Wetlands
+    never met:     #174  Massibrus              Wetlands
+    never met:     #175  Dimension Gravemaker   Wetlands
+    never met:     #176  Campanella the Fool    Wetlands
+    never met:     #177  Kreuger the Severing Eclipse Wetlands
+    never met:     #178  Major Lechter          Wetlands
+    never met:     #179  Eunoira                Wetlands
+    never met:     #180  Metal Monsilo          Wetlands
+    never met:     #181  Dimensional Bug        Wetlands
+    never met:     #182  Nightmare Frog         Wetlands
+    never met:     #183  Tiamat                 Wetlands
+    never met:     #184  Easy Trigger           The Black Workshop
+    never met:     #185  Mein Gada              The Black Workshop
+    never met:     #186  Proto Tron             The Black Workshop
+    never met:     #187  Hecatoncheir           The Black Workshop
+    never met:     #188  Generot                The Black Workshop
+    never met:     #189  Killerpillar           The Black Workshop
+    never met:     #190  Sol Blein              The Black Workshop
+    never met:     #191  Oz Mirage 'Crimson'    The Black Workshop
+    never met:     #192  Oz Mirage 'Cobalt'     The Black Workshop
+    never met:     #193  Easy Trigger G         The Black Workshop
+    never met:     #194  Copper Georg           The Black Workshop
+    never met:     #195  Red Rossweisse         The Black Workshop
+    never met:     #196  Ines the Stout         The Black Workshop
+    never met:     #197  Ennea the Sharp        The Black Workshop
+    never met:     #198  McBurn the Blazing Demon The Black Workshop
+    never met:     #199  ???                    The Black Workshop
+    never met:     #200  Arianrhod the Steel Maiden The Black Workshop
+    never met:     #201  Chancellor Osborne     The Black Workshop
+    never met:     #202  Zippoda                Bryonia Island / Sol Shrine
+    never met:     #203  Spark Herb             Bryonia Island / Sol Shrine
+    never met:     #204  Spike Gellar           Bryonia Island / Sol Shrine
+    never met:     #205  Sasa Panda             Bryonia Island / Sol Shrine
+    never met:     #206  Sidelle                Bryonia Island / Sol Shrine
+    never met:     #207  Volg Tiger             Bryonia Island / Sol Shrine
+    never met:     #208  Armored Dino           Bryonia Island / Sol Shrine
+    never met:     #209  Scalyptera             Bryonia Island / Sol Shrine
+    never met:     #210  Ancient Ossa           Bryonia Island / Sol Shrine
+    never met:     #211  Duvalie the Swift      Bryonia Island / Sol Shrine
+    never met:     #212  Crow                   Bryonia Island / Sol Shrine
+    never met:     #213  Magic Knight Regulus-Zamiel Bryonia Island / Sol Shrine
+    never met:     #214  Creepy Sheep           West Lamare Highway
+    never met:     #215  Silver Drome           West Lamare Highway
+    never met:     #216  Fell Broodmother       West Lamare Highway
+    never met:     #217  Hinomikoto             West Lamare Highway
+    never met:     #218  Hornbore               West Lamare Highway
+    never met:     #219  Omegacean              West Lamare Highway
+    never met:     #220  Nastilus               West Lamare Highway
+    never met:     #221  Scyllamarme            West Lamare Highway
+    never met:     #222  Tomb Beetle            Ordis
+    never met:     #223  Red Hammerhead         Ordis
+    never met:     #224  Murder Organ           Ordis
+    never met:     #225  Absorbling             Ordis
+    never met:     #230  Major Claire           Ordis
+    never met:     #231  Red Rossweisse         Ordis
+    never met:     #232  Iron Vise              N. Sutherland Highway
+    never met:     #233  Stone Fly              N. Sutherland Highway
+    never met:     #234  Attack Dog             N. Sutherland Highway
+    never met:     #235  Mothro                 N. Sutherland Highway
+    never met:     #236  Danghorn               N. Sutherland Highway
+    never met:     #237  Thunder Dino           N. Sutherland Highway
+    never met:     #238  Tainted Stallion       N. Sutherland Highway
+    never met:     #239  Sneak Gunner G         Dreknor Fortress
+    never met:     #240  Sneak Gunner R         Dreknor Fortress
+    never met:     #241  Sneak Gunner M         Dreknor Fortress
+    never met:     #242  Phalanx J9             Dreknor Fortress
+    never met:     #243  Zephyranthes           Dreknor Fortress
+    never met:     #244  Pale Apache II         Dreknor Fortress
+    never met:     #245  4th Div. Soldier - Sword Dreknor Fortress
+    never met:     #246  4th Div. Soldier - Gun Dreknor Fortress
+    never met:     #247  Lt. Colonel Neithardt  Dreknor Fortress
+    never met:     #248  General Craig          Dreknor Fortress
+    never met:     #249  Death Squirm           W. Languedoc Canyon Road
+    never met:     #250  Dong                   W. Languedoc Canyon Road
+    never met:     #251  Bundidge               W. Languedoc Canyon Road
+    never met:     #252  Elder Burdon           W. Languedoc Canyon Road
+    never met:     #253  Abyss Worm             W. Languedoc Canyon Road
+    never met:     #254  Calvary Lancer         W. Languedoc Canyon Road
+    never met:     #255  Jagd Cougar            W. Languedoc Canyon Road
+    never met:     #256  Saber Cougar           W. Languedoc Canyon Road
+    never met:     #257  Nidhoggr - Rifle       W. Languedoc Canyon Road
+    never met:     #258  Nidhoggr - Greatsword  W. Languedoc Canyon Road
+    never met:     #259  Former N. Jaeger - Rifle W. Languedoc Canyon Road
+    never met:     #260  Former N. Jaeger - Greatsword W. Languedoc Canyon Road
+    never met:     #261  Baba Batusi            Lake Gala Byroad
+    never met:     #262  Ice Drome              Lake Gala Byroad
+    never met:     #263  Death Pisces           Lake Gala Byroad
+    never met:     #264  Wild Dang              Lake Gala Byroad
+    never met:     #265  Galliosaurus           Lake Gala Byroad
+    never met:     #266  Tri-Attacker R2        Thors Branch Campus
+    never met:     #267  Tri-Attacker HG        Thors Branch Campus
+    never met:     #268  Phalanx J9             Thors Branch Campus
+    never met:     #269  Gespard Gerrod         Thors Branch Campus
+    never met:     #270  Dovon PRO              Thors Branch Campus
+    never met:     #271  Diver Bit EX           Thors Branch Campus
+    never met:     #272  Gigant Organ           Thors Branch Campus
+    never met:     #273  Zephyranthes S         Thors Branch Campus
+    never met:     #274  Teropes                Thors Branch Campus
+    never met:     #275  Stratos Diver EX       Thors Branch Campus
+    never met:     #281  Fritz                  Thors Branch Campus
+    never met:     #282  Ada                    Thors Branch Campus
+    never met:     #283  Instructor Michael     Thors Branch Campus
+    never met:     #284  Sneak Gunner G48C      Thors Branch Campus
+    never met:     #285  Sneak Gunner R48C      Thors Branch Campus
+    never met:     #286  Sneak Gunner M48C      Thors Branch Campus
+    never met:     #287  Sneak Gunner G         Pantagruel
+    never met:     #288  Sneak Gunner R         Pantagruel
+    never met:     #289  Sneak Gunner M         Pantagruel
+    never met:     #293  Balance Clown          Pantagruel
+    never met:     #294  Sleipnir F2X           Pantagruel
+    never met:     #312  Sleipnir F2-I          Courageous II
+    never met:     #313  Sleipnir F2-II         Courageous II
+    never met:     #314  Sleipnir F2-I          Courageous II
+    never met:     #315  Sleipnir F2-II         Courageous II
+    never met:     #316  Sleipnir F2-I          Courageous II
+    never met:     #317  Sleipnir F2-II         Courageous II
+    never met:     #320  Kijimunmon             Luna Sanctuary
+    never met:     #321  Double Sickle          Luna Sanctuary
+    never met:     #322  Redmoon Drome          Luna Sanctuary
+    never met:     #323  Silvermoon Drome       Luna Sanctuary
+    never met:     #324  Luna Abyss             Luna Sanctuary
+    never met:     #325  Soul Eater             Luna Sanctuary
+    never met:     #326  Vita, the Azure Abyss  Luna Sanctuary
+    never met:     #327  Principal Le Guin      Luna Sanctuary
+    never met:     #328  Holy Beast Roselia     Luna Sanctuary
+    never met:     #329  Meteor Sparrow         Auros Coastal Road
+    never met:     #330  Wingal                 Auros Coastal Road
+    never met:     #331  Killer Shmark          Auros Coastal Road
+    never met:     #332  Rotten Lancelet        Auros Coastal Road
+    never met:     #333  Stealthskulk Shark     Auros Coastal Road
+    never met:     #335  Jilvaglyph             Auros Coastal Road
+    never met:     #336  Easy Trigger           Gargantua
+    never met:     #337  Diver Bit G            Gargantua
+    never met:     #338  Proto Tron             Gargantua
+    never met:     #339  Hecatoncheir           Gargantua
+    never met:     #340  Oz Mirage 'Crimson'    Gargantua
+    never met:     #341  Oz Mirage 'Cobalt'     Gargantua
+    never met:     #342  Stratos Diver G        Gargantua
+    never met:     #345  Easy Trigger G         Gargantua
+    never met:     #346  Copper Georg           Gargantua
+    never met:     #347  Kreuger the Severing Eclipse Gargantua
+    never met:     #348  Salamandragon          Draco Sanctuary
+    never met:     #349  Genbu Draco            Draco Sanctuary
+    never met:     #350  Dracol - Sword         Draco Sanctuary
+    never met:     #351  Dracol - Staff         Draco Sanctuary
+    never met:     #352  Astral Domina          Draco Sanctuary
+    never met:     #353  Twin Bite              Draco Sanctuary
+    never met:     #355  Trap Master Xeno       Draco Sanctuary
+    never met:     #356  Leonidas the Behemoth  Draco Sanctuary
+    never met:     #357  Jaeger King Rutger     Draco Sanctuary
+    never met:     #358  Blade Cougar           Eryn Village
+    never met:     #359  Enhanced Jaeger - Rifle Eryn Village
+    never met:     #360  Enhanced Jaeger - Greatsword Eryn Village
+    never met:     #361  Gespard Gerrod         Eryn Village
+    never met:     #362  Achtzen                Eryn Village
+    never met:     #363  Gilbert's Apache       Eryn Village
+    never met:     #364  Gilbert                Eryn Village
+    never met:     #365  Titania                Orchis Tower - Th. Sector
+    never met:     #366  Clay Doll              Orchis Tower - Th. Sector
+    never met:     #367  RBF-AL-OO              Orchis Tower - Th. Sector
+    never met:     #368  RBF-SL-DD              Orchis Tower - Th. Sector
+    never met:     #369  RBF-CN-ZZ              Orchis Tower - Th. Sector
+    never met:     #370  Spiral Clotho          Orchis Tower - Th. Sector
+    never met:     #371  Divine Delf            Orchis Tower - Th. Sector
+    never met:     #372  McBurn the Blazing Demon Orchis Tower - Th. Sector
+    never met:     #373  Viscount Arseid        Orchis Tower - Th. Sector
+    never met:     #374  Star Cryon             Stella Sanctuary
+    never met:     #375  Skullscythe            Stella Sanctuary
+    never met:     #376  Dancing Maiden         Stella Sanctuary
+    never met:     #377  Ruin Spinner           Stella Sanctuary
+    never met:     #378  Crescent Knight        Stella Sanctuary
+    never met:     #379  Sleipnir F2-0          Stella Sanctuary
+    never met:     #380  Ines the Stout         Stella Sanctuary
+    never met:     #382  Ennea the Sharp        Stella Sanctuary
+    never met:     #383  Arianrhod the Steel Maiden Stella Sanctuary
+    never met:     #384  Shadow Spirit          Geofront F Sector
+    never met:     #385  Vargem                 Geofront F Sector
+    never met:     #386  Regenenkopf Type-0     Geofront F Sector
+    never met:     #387  Oozetilus              Geofront F Sector
+    never met:     #388  Laomedeia Scylla       Geofront F Sector
+    never met:     #389  Speculo I              Stargazer's Tower
+    never met:     #390  Speculo II             Stargazer's Tower
+    never met:     #391  Octogeist              Stargazer's Tower
+    never met:     #392  Fyeye                  Stargazer's Tower
+    never met:     #393  Death Slugger          Stargazer's Tower
+    never met:     #394  Living Armor           Stargazer's Tower
+    never met:     #395  Loa Phantasma          Stargazer's Tower
+    never met:     #396  Holy Beast of Earth    Sanctus Shrine
+    never met:     #397  Abyss Sprite           Salt Pale A
+    never met:     #398  Wormhood               Salt Pale A
+    never met:     #399  Nastilus               Salt Pale A
+    never met:     #400  Monides                Salt Pale A
+    never met:     #401  Scyllamarme            Salt Pale A
+    never met:     #402  Aion-γ 'Umbra'         Salt Pale A
+    never met:     #403  Rostrum Bug            Salt Pale B
+    never met:     #404  Dragdroc - Sword       Salt Pale B
+    never met:     #405  Dragdroc - Staff       Salt Pale B
+    never met:     #406  Murder Scales          Salt Pale B
+    never met:     #407  Ol-Gadia               Salt Pale B
+    never met:     #408  Rostrum                Salt Pale B
+    never met:     #409  Belis-Agruga           Salt Pale B
+    never met:     #410  Man o' War             Salt Pale C
+    never met:     #411  Easy Trigger S         Salt Pale C
+    never met:     #412  Mein Gada S            Salt Pale C
+    never met:     #413  Proto Tron S           Salt Pale C
+    never met:     #414  Aurgelmir              Salt Pale C
+    never met:     #415  Bennu Nucleus          Salt Pale C
+    never met:     #416  Aion-β 'Fulgor'        Salt Pale C
+    never met:     #417  Oberon                 Salt Pale D
+    never met:     #418  Yyd Vats               Salt Pale D
+    never met:     #419  Marble Doll            Salt Pale D
+    never met:     #420  Spiral Norn            Salt Pale D
+    never met:     #421  Maddened Delf          Salt Pale D
+    never met:     #422  Yyd Vanas              Salt Pale D
+    never met:     #423  Necrovaris             Salt Pale D
+    never met:     #424  Basilisk Starer        Salt Pale E
+    never met:     #425  Uriel                  Salt Pale E
+    never met:     #426  Matriel                Salt Pale E
+    never met:     #427  Samael                 Salt Pale E
+    never met:     #428  Thousand-Strong        Salt Pale E
+    never met:     #429  Great Zan Su           Salt Pale E
+    never met:     #430  Aion-α 'Potentia'      Salt Pale E
+    never met:     #431  Rostrum Pallas         Tuatha De Danann 1
+    never met:     #432  Demonfloat             Tuatha De Danann 1
+    never met:     #433  Gust Inferno           Tuatha De Danann 1
+    never met:     #434  Goliath Lugh           Tuatha De Danann 1
+    never met:     #435  Queen Rostrum          Tuatha De Danann 1
+    never met:     #436  Curascylla             Tuatha De Danann 1
+    never met:     #437  Major Claire           Tuatha De Danann 1
+    never met:     #438  Major Lechter          Tuatha De Danann 1
+    never met:     #439  Shirley the Sanguine Ogre Tuatha De Danann 1
+    never met:     #440  Crown Prince Cedric    Tuatha De Danann 1
+    never met:     #441  Demonglare             Tuatha De Danann 2
+    never met:     #442  Cursed Looper          Tuatha De Danann 2
+    never met:     #443  Nyarlathotep           Tuatha De Danann 2
+    never met:     #444  Findias Nuada          Tuatha De Danann 2
+    never met:     #445  Zan Su the Dark        Tuatha De Danann 2
+    never met:     #446  Alucard Bennu          Tuatha De Danann 2
+    never met:     #447  Mein Gada              Tuatha De Danann 2
+    never met:     #448  Campanella the Fool    Tuatha De Danann 2
+    never met:     #449  Mariabell the Wellspring Tuatha De Danann 2
+    never met:     #450  Black Alberich         Tuatha De Danann 2
+    never met:     #451  Governor General Rufus Tuatha De Danann 2
+    never met:     #452  Mach Vats              Tuatha De Danann 3
+    never met:     #453  Amon                   Tuatha De Danann 3
+    never met:     #454  Aka Manah              Tuatha De Danann 3
+    never met:     #455  Mach Vanas             Tuatha De Danann 3
+    never met:     #456  Unsurtr Maris          Tuatha De Danann 3
+    never met:     #457  Overlord McBurn        Tuatha De Danann 3
+    never met:     #458  Osborne the Ironblooded Tuatha De Danann 3
+    never met:     #461  Afterglow Vessel       Tuatha De Danann 3
+    never met:     #462  Shadow Vessel          Tuatha De Danann 3
+    never met:     #463  Ishmelga Loge          Tuatha De Danann 3
+    never met:     #464  Loge Ogre              Tuatha De Danann 3
+    never met:     #465  Loge Aura              Tuatha De Danann 3
+    never met:     #498  Palatinate Knight, Zector D. Knight/P. Soldat Fights
+    never met:     #499  Vermillion Knight, Testa-Rossa D. Knight/P. Soldat Fights
+    never met:     #500  Sorge - Gun            D. Knight/P. Soldat Fights
+    never met:     #501  Sorge - Sword          D. Knight/P. Soldat Fights
+    never met:     #502  Auric Knight, El-Prado D. Knight/P. Soldat Fights
+    never met:     #503  Azure Knight, Ordine   D. Knight/P. Soldat Fights
+    never met:     #504  Melgea - Sword         D. Knight/P. Soldat Fights
+    never met:     #505  Sorge - Gun            D. Knight/P. Soldat Fights
+    never met:     #506  Melgea - Sword         D. Knight/P. Soldat Fights
+    never met:     #507  Sorge - Gun            D. Knight/P. Soldat Fights
+    never met:     #508  Sorge - Sword          D. Knight/P. Soldat Fights
+    never met:     #509  Mordred                D. Knight/P. Soldat Fights
+    never met:     #510  Sorge - Gun            D. Knight/P. Soldat Fights
+    never met:     #511  Hannibal               D. Knight/P. Soldat Fights
+    never met:     #512  Sorge - Sword          D. Knight/P. Soldat Fights
+    never met:     #513  Leviathan              D. Knight/P. Soldat Fights
+    never met:     #514  Palatinate Knight, Zector D. Knight/P. Soldat Fights
+    never met:     #515  Argent Knight, Argreion D. Knight/P. Soldat Fights
+    never met:     #516  Melgea - Sword         D. Knight/P. Soldat Fights
+    never met:     #517  Sorge - Gun            D. Knight/P. Soldat Fights
+    never met:     #518  Sorge - Sword          D. Knight/P. Soldat Fights
+    never met:     #519  Vermillion Knight, Testa-Rossa D. Knight/P. Soldat Fights
+    never met:     #520  Melgea - Sword         D. Knight/P. Soldat Fights
+    never met:     #521  Melgea - Gun           D. Knight/P. Soldat Fights
+    never met:     #522  Auric Knight, El-Prado D. Knight/P. Soldat Fights
+    never met:     #523  Mordred                D. Knight/P. Soldat Fights
+    never met:     #524  Hannibal               D. Knight/P. Soldat Fights
+    never met:     #525  Ebon Knight, Ishmelga  D. Knight/P. Soldat Fights
+  EXTRA tab: 4/47 met, 4/47 fully scanned
+    (use --extra to list)
+
+== Bonding (Rean) ==============================================
+                   Lv   pts  to next
+  Juna              3   600      200
+  Kurt              3   600      200
+  Altina            3   600      200
+  Musse             3   600      200
+  Ash               3   600      200
+  Towa              3   600      200
+  Alisa             3   600      200
+  Elliot            3   600      200
+  Laura             3   600      200
+  Machias           3   600      200
+  Emma              3   600      200
+  Jusis             3   600      200
+  Fie               3   600      200
+  Gaius             3   600      200
+  Duvalie           1   300      100
+  Sara              3   600      200
+  Celine            3   600      200
+  Elise             3   600      200
+  Alfin             3   600      200
+  Crow              3   600      200
+  Lv = notebook stars (200 pts each, max 5); points past the max still count up.
+
+== Combat links (Rean) =========================================
+                   Lv   EXP  to next
+  Juna              1     0      400
+  Kurt              1     0      400
+  Altina            1     0      400
+  Musse             1     0      400
+  Ash               1     0      400
+  Alisa             1     0      400
+  Elliot            1     0      400
+  Laura             1     0      400
+  Machias           1     0      400
+  Emma              1     0      400
+  Jusis             1     0      400
+  Fie               1     0      400
+  Gaius             1     0      400
+  Millium           1     0      400
+  Sara              1     0      400
+  Crow              1     0      400
