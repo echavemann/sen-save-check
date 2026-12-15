@@ -1,6 +1,6 @@
-# sen save checkers
+# trails save checkers
 
-a vibed save checker for the trails series, designed to save time. per-map chest tracking, enemy notebook tracking, and hidden bonding levels.
+a vibed save checkers for the trails series, designed to save time. per-map chest tracking, enemy notebook tracking, and hidden bonding levels.
 
 ## game support
 
@@ -11,6 +11,9 @@ a vibed save checker for the trails series, designed to save time. per-map chest
 | Trails of Cold Steel III | supported | `uv run cs3-check` |
 | Trails of Cold Steel IV | supported | `uv run cs4-check` |
 | Trails into Reverie | todo | |
+
+earlier games - maybe. At least crossbell most likely.
+later games - tbd. probably, though I expect QOL to improve.
 
 ## usage
 
