@@ -4,7 +4,7 @@ Modified: <time>   Location: Prologue - End   Chapter: Prologue
 
 == Enemy notebook ==============================================
   Main notebook: 0/448 met, 0/448 fully scanned
-    (your best save for this tab is save048.dat: 301/448 scanned)
+    (your best save for this tab is save048.dat: 302/448 scanned)
     never met:     #1    Homing Mold            Saint-Gral Labyrinth
     never met:     #2    Mizerambler            Saint-Gral Labyrinth
     never met:     #3    Masked Magewraith      Saint-Gral Labyrinth
@@ -454,5 +454,5 @@ Modified: <time>   Location: Prologue - End   Chapter: Prologue
     never met:     #524  Hannibal               D. Knight/P. Soldat Fights
     never met:     #525  Ebon Knight, Ishmelga  D. Knight/P. Soldat Fights
   EXTRA tab: 4/47 met, 4/47 fully scanned
-    (your best save for this tab is save048.dat: 22/47 scanned)
+    (your best save for this tab is save048.dat: 27/47 scanned)
     (use --extra to list)

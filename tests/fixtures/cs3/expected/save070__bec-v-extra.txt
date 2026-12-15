@@ -70,10 +70,7 @@ Modified: <time>   Location: Gral of Erebos - Lower Level   Chapter: Final Chapt
     r4400  West Ostia Highway                        4/4
 
 == Enemy notebook ==============================================
-  Main notebook: 272/281 met, 269/281 fully scanned
-    not scanned:   #2    Instructor Rean        Thors Branch Campus
-    not scanned:   #108  McBurn, Almighty Conflagration Orchis Tower
-    not scanned:   #171  Brigadier General Bardias Juno Naval Fortress
+  Main notebook: 272/281 met, 272/281 fully scanned
     never met:     #252  Millium the White Rabbit Gral of Erebos - Lower Level
     never met:     #253  Major Claire           Gral of Erebos - Lower Level
     never met:     #254  Major Lechter          Gral of Erebos - Lower Level
@@ -83,9 +80,8 @@ Modified: <time>   Location: Gral of Erebos - Lower Level   Chapter: Final Chapt
     never met:     #258  Nameless One           Gral of Erebos - Bottom Level
     never met:     #281  Nameless One           D. Knight/P. Soldat Fights
     never met:     #282  Nameless One           D. Knight/P. Soldat Fights
-  EXTRA tab: 13/17 met, 11/17 fully scanned
+  EXTRA tab: 13/17 met, 12/17 fully scanned
     not scanned:   #287  Blade Fang             EXTRA
-    not scanned:   #296  Goldcider              EXTRA
 
 == Bonding (Rean) ==============================================
                    Lv   pts  to next

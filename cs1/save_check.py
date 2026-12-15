@@ -9,7 +9,7 @@ CS1 offsets (460,992-byte PC save, Saved Games/Falcom/ed8):
   0x67418  scenario flags (0x400 bytes)      0x67828  chapter (3 = Prologue .. 10 = Final)
   0x678C0  u16 completed-playthrough count
   0x20C0   16x16 u8 link-level matrix        0x23C0   16x16 u32 link EXP (Rean = row 0)
-  0x6B750  enemy records, 0x42 bytes each: name[0x20], u16 info mask (0x7FFF = analyzed)
+  0x6B750  enemy records, 0x42 bytes each: name[0x20], u16 info mask (high byte 0x7F = fully scanned)
 Chests: opcode 49 0D in data/scripts/scena/dat_us (199 total, matches the Kiseki wiki).
 """
 import os

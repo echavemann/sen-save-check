@@ -90,20 +90,14 @@ Modified: <time>   Location: Main Building 2F   Chapter: Epilogue
   kbox = trial chest
 
 == Enemy notebook ==============================================
-  Main notebook: 330/331 met, 326/331 fully scanned
-    not scanned:   #90   Nereid                 Highlands - South
+  Main notebook: 330/331 met, 329/331 fully scanned
     not scanned:   #144  Dark Canine            Lohengrin Castle
-    not scanned:   #186  War Mantis             Aurochs Canyon
-    not scanned:   #317  Freezing Knight        Infernal Castle 3F
     never met:     #324  NT-I                   Vermillion Throne
-  EXTRA tab: 36/108 met, 23/108 fully scanned
+  EXTRA tab: 36/108 met, 26/108 fully scanned
     not scanned:   #339  Giant Drome            EX: Geofront E
     not scanned:   #341  Crystal Medusa         EX: Geofront E
-    not scanned:   #342  Black-Clad Girl        EX: Geofront E
-    not scanned:   #343  Black-Haired Boy       EX: Geofront E
     not scanned:   #410  Megalon Buffa          EX: Trial Chests
     not scanned:   #417  Ghost Tomartian        EX: Trial Chests
-    not scanned:   #421  Dino Slug              EX: Trial Chests
     not scanned:   #423  Grand Ghastly          EX: Trial Chests
     not scanned:   #425  Homuranomikoto         EX: Trial Chests
     not scanned:   #426  Arch Geist             EX: Trial Chests

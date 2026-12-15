@@ -4,7 +4,7 @@ Modified: <time>   Location: Dvance's Diner   Chapter: Act 2
 
 == Enemy notebook ==============================================
   Main notebook: 173/331 met, 173/331 fully scanned
-    (your best save for this tab is save061.dat: 326/331 scanned)
+    (your best save for this tab is save061.dat: 329/331 scanned)
     never met:     #5    Jaeger Dropout         Eisengard Range
     never met:     #6    Shadow Dancer          Eisengard Range
     never met:     #7    Venom Demon            Eisengard Range
@@ -164,5 +164,5 @@ Modified: <time>   Location: Dvance's Diner   Chapter: Act 2
     never met:     #330  Vermillion Apocalypse  Vermillion Throne
     never met:     #331  Vermillion Apocalypse  Vermillion Throne
   EXTRA tab: 12/108 met, 10/108 fully scanned
-    (your best save for this tab is save061.dat: 23/108 scanned)
+    (your best save for this tab is save061.dat: 26/108 scanned)
     (use --extra to list)

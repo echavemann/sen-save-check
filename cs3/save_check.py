@@ -10,7 +10,7 @@ CS3 offsets (1,311,424-byte PC save, Saved Games/Falcom/ed8_psv3):
   0x365A0  inventory, 32-byte records (u16 id, u16 qty; 9999 = empty)
   0x676B8  scenario flags (0x800 bytes)      0x67EC4  chapter (0 Prologue .. 5 Final Chapter)
   0x6C7C   48x48 u8 combat-link matrix       0x877C   Rean's link EXP, u32 per char ID
-  0x6D444  enemy records, 0x30 bytes each: name[0x20], u16 info mask (0x7FFF = analyzed), u16 level
+  0x6D444  enemy records, 0x30 bytes each: name[0x20], u16 info mask (high byte 0x7F = fully scanned), u16 level
   0x13FF28 bonding points, u32 x 21 in t_likelv.tbl LikeChara order (200 per star, max 5)
 Same relative layout as CS2 (chapter = flags + 0x80C, link EXP = matrix + 0x1B00).
 Chests: opcode 54 0D in data/scripts/scena/dat_en (224 unique flags, no trial chests).

@@ -8,7 +8,7 @@
 CS2 offsets (493,976-byte PC save, Saved Games/Falcom/ed8_2):
   0x692EC  scenario flags (0x800 bytes)      0x69AF8  chapter (0 Prologue .. 6 Epilogue)
   0x53A4   48x48 u8 link-level matrix        0x6EA4   Rean's link EXP, u32 per char ID
-  0x71210  enemy records, 0x30 bytes each: name[0x20], u16 info mask (0x7FFF = analyzed)
+  0x71210  enemy records, 0x30 bytes each: name[0x20], u16 info mask (high byte 0x7F = fully scanned)
 Chests: opcode 4A 0D (237 regular, 221 for Spoils of War excluding Geofront E, 25 trial).
 """
 import os
