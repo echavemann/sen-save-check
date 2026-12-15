@@ -71,9 +71,8 @@ Modified: <time>   Location: Einhel LV3 - Depths   Chapter: Chapter 3
     r2420  East Crossbell Highway 3                  2/2
 
 == Enemy notebook ==============================================
-  Main notebook: 122/281 met, 120/281 fully scanned
-    (your best save for this tab is save070.dat: 269/281 scanned)
-    not scanned:   #2    Instructor Rean        Thors Branch Campus
+  Main notebook: 122/281 met, 122/281 fully scanned
+    (your best save for this tab is save070.dat: 272/281 scanned)
     never met:     #3    Principal Le Guin      Thors Branch Campus
     never met:     #4    Viscount Arseid        Thors Branch Campus
     never met:     #25   Oliphemus              Einhel Keep LV3
@@ -84,7 +83,6 @@ Modified: <time>   Location: Einhel LV3 - Depths   Chapter: Chapter 3
     never met:     #30   Brain Matter           Einhel Keep LV4
     never met:     #31   Rainbow Drome          Einhel Keep LV4
     never met:     #32   Pale Apache S          Einhel Keep LV4
-    not scanned:   #108  McBurn, Almighty Conflagration Orchis Tower
     never met:     #124  Creepy Sheep           West Lamare Highway
     never met:     #125  Rime Butterfly         West Lamare Highway
     never met:     #126  Fell Broodmother       West Lamare Highway
@@ -235,7 +233,7 @@ Modified: <time>   Location: Einhel LV3 - Depths   Chapter: Chapter 3
     never met:     #281  Nameless One           D. Knight/P. Soldat Fights
     never met:     #282  Nameless One           D. Knight/P. Soldat Fights
   EXTRA tab: 7/17 met, 6/17 fully scanned
-    (your best save for this tab is save070.dat: 11/17 scanned)
+    (your best save for this tab is save070.dat: 12/17 scanned)
     not scanned:   #287  Blade Fang             EXTRA
 
 == Bonding (Rean) ==============================================

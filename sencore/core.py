@@ -8,8 +8,11 @@ Shared format facts (CS1 and CS2 PC):
   * 0x414: location / chapter title string
   * scenario flags: a bit array, flag N = bit N&7 of byte base + N>>3
   * chests: map-script opcode <op> "tboxNN|kboxNN\\0 callback\\0 u16 flag u16 item"
-  * enemy notebook: fixed-stride records of name[0x20] + u16 info mask,
-    0x7FFF = fully analyzed
+  * enemy notebook: fixed-stride records of name[0x20] + u16 info mask;
+    high byte = notebook sections revealed (0x40 met, 0x7F all), low byte
+    0xFF once analyzed, else what looks like a defeat count. Story bosses
+    that can't be beaten normally stop at 0x7Fnn and still show as complete
+    in-game, so "fully scanned" = high byte 0x7F
   * link levels: an N x N u8 matrix; link EXP: u32 per character on Rean's row
   * sdslot.dat: 0x2D0-byte save-menu summary per manual slot
 """
@@ -53,7 +56,10 @@ def setup_logging(level="info"):
         log.addHandler(h)
         log.propagate = False
 
-FULL_SCAN = 0x7FFF
+FULL_SCAN = 0x7F   # high byte of the info mask: every notebook section revealed
+
+def fully_scanned(mask):
+    return mask is not None and mask >> 8 == FULL_SCAN
 SLOT_SIZE = 0x2D0
 
 
@@ -398,7 +404,7 @@ def enemy_summary(d, g, book):
     out = {}
     for tab in ("main", "extra"):
         bk = [b for b in book if b["tab"] == tab]
-        out[tab] = (sum(b["id"] in r for b in bk), sum(r.get(b["id"]) == FULL_SCAN for b in bk), len(bk))
+        out[tab] = (sum(b["id"] in r for b in bk), sum(fully_scanned(r.get(b["id"])) for b in bk), len(bk))
     return out
 
 # ---------------------------------------------------------------- story checkpoints
@@ -517,7 +523,7 @@ def section_enemies(g, d, book, extra, rows):
         if not bk:
             continue
         met = [b for b in bk if b["id"] in r]
-        full = [b for b in met if r[b["id"]] == FULL_SCAN]
+        full = [b for b in met if fully_scanned(r[b["id"]])]
         print(f"  {title}: {len(met)}/{len(bk)} met, {len(full)}/{len(bk)} fully scanned")
         if rows:
             v, name = _best(rows, lambda row: enemy_summary(row[1], g, book)[tab][1])
@@ -529,7 +535,7 @@ def section_enemies(g, d, book, extra, rows):
             if b["id"] not in r:
                 if tab == "main":
                     print(f"    never met:     #{b['idx']:<4d} {b['name']:22s} {b['area']}")
-            elif r[b["id"]] != FULL_SCAN:
+            elif not fully_scanned(r[b["id"]]):
                 print(f"    not scanned:   #{b['idx']:<4d} {b['name']:22s} {b['area']}")
 
 def bond_points(g: Game, d):

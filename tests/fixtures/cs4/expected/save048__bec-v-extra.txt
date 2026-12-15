@@ -106,7 +106,7 @@ Modified: <time>   Location: Courageous II 4F - Bridge   Chapter: Act 3
     t0270  Platform                                  2/2
 
 == Enemy notebook ==============================================
-  Main notebook: 306/448 met, 301/448 fully scanned
+  Main notebook: 306/448 met, 302/448 fully scanned
     not scanned:   #51   Fanged Wolf            Old Agria Road
     never met:     #73   Magic Knight Sigheim   Hamel Village / Road
     never met:     #74   Deadman                Hamel Village / Road
@@ -127,7 +127,6 @@ Modified: <time>   Location: Courageous II 4F - Bridge   Chapter: Act 3
     never met:     #182  Nightmare Frog         Wetlands
     never met:     #183  Tiamat                 Wetlands
     not scanned:   #210  Ancient Ossa           Bryonia Island / Sol Shrine
-    not scanned:   #211  Duvalie the Swift      Bryonia Island / Sol Shrine
     not scanned:   #274  Teropes                Thors Branch Campus
     never met:     #284  Sneak Gunner G48C      Thors Branch Campus
     never met:     #285  Sneak Gunner R48C      Thors Branch Campus
@@ -254,19 +253,14 @@ Modified: <time>   Location: Courageous II 4F - Bridge   Chapter: Act 3
     never met:     #523  Mordred                D. Knight/P. Soldat Fights
     never met:     #524  Hannibal               D. Knight/P. Soldat Fights
     never met:     #525  Ebon Knight, Ishmelga  D. Knight/P. Soldat Fights
-  EXTRA tab: 37/47 met, 22/47 fully scanned
-    not scanned:   #477  Ippoda                 Trial Chests
+  EXTRA tab: 37/47 met, 27/47 fully scanned
     not scanned:   #478  Lone Rontes            Trial Chests
     not scanned:   #479  Panda Sage             Trial Chests
     not scanned:   #480  Iglute Garmr           Trial Chests
-    not scanned:   #482  Runaway Sheep          Trial Chests
     not scanned:   #484  Jeweled Ohr            Trial Chests
     not scanned:   #485  Jeweled Zahr           Trial Chests
     not scanned:   #486  Jeweled Pahr           Trial Chests
-    not scanned:   #487  Dino Jupiter           Trial Chests
-    not scanned:   #488  Stone Dragonfly        Trial Chests
     not scanned:   #489  Magnum Dong            Trial Chests
-    not scanned:   #490  Venom Stalker          Trial Chests
     not scanned:   #534  Golden Pom             EXTRA
     not scanned:   #536  Golden Pom             EXTRA
     not scanned:   #537  Golden Pom             EXTRA

@@ -10,7 +10,7 @@ CS4 offsets (1,463,976-byte PC save, Saved Games/Falcom/ed8_psv4):
   0x9058   64x64 u8 link-level matrix (t_name.tbl IDs; Rean = row 0)
   0xC058   64x64 u32 link EXP (matrix + 0x3000)
   0x682BC  scenario flags (0xC00 bytes)      0x68EC8  chapter (0 Prologue .. 4 Act 3) = flags + 0xC0C
-  0x6EA58  enemy records, 0x30 bytes each: name[0x20], u16 info mask (0x7FFF = analyzed), u16 level
+  0x6EA58  enemy records, 0x30 bytes each: name[0x20], u16 info mask (high byte 0x7F = fully scanned), u16 level
   0x164E20 bonding points, u32 x 20 in t_likelv.tbl LikeChara order (200 per star, max 5),
            after the same ffff/0cNN run as CS3's
 Chests: opcode 54 0D in data/scripts/scena/dat_en (364 unique flags, no trial chests);
