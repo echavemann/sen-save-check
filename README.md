@@ -9,7 +9,7 @@ a vibed save checker for the trails series, designed to save time. per-map chest
 | Trails of Cold Steel | supported | `uv run cs1-check` |
 | Trails of Cold Steel II | supported | `uv run cs2-check` |
 | Trails of Cold Steel III | supported | `uv run cs3-check` |
-| Trails of Cold Steel IV | supported (early game verified) | `uv run cs4-check` |
+| Trails of Cold Steel IV | supported | `uv run cs4-check` |
 | Trails into Reverie | todo | |
 
 ## usage

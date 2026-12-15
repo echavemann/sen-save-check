@@ -16,7 +16,7 @@ from cs4.save_check import GAME as CS4
 PICKS = [(CS1, ["save036.dat", "save056.dat"]),
          (CS2, ["save030.dat", "save061.dat"]),
          (CS3, ["save030.dat", "save070.dat"]),
-         (CS4, ["save001.dat", "save008.dat"])]
+         (CS4, ["save001.dat", "save048.dat"])]
 
 FIX = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures")
 

@@ -4,7 +4,7 @@ Modified: <time>   Location: Prologue - End   Chapter: Prologue
 
 == Chests ======================================================
   chests: 6/364
-  (your best save for chests is save008.dat: 25/364)
+  (your best save for chests is save048.dat: 265/364)
 
   PARTIALLY OPENED maps (0)  <- check these
 

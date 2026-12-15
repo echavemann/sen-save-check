@@ -1,3 +1,3 @@
 file            modified         chapter          clr   chests  enemies  where
 save001.dat     <time> Prologue                6/364    0/448  Prologue - End
-save008.dat     <time> Act 1                  25/364   19/448  South Sutherland Highway 1
+save048.dat     <time> Act 3                 265/364  301/448  Courageous II 4F - Bridge
