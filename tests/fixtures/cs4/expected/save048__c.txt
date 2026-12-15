@@ -1,0 +1,35 @@
+Trails of Cold Steel IV
+Save: <saves>/save048.dat
+Modified: <time>   Location: Courageous II 4F - Bridge   Chapter: Act 3
+
+== Chests ======================================================
+  chests: 265/364
+
+  PARTIALLY OPENED maps (0)  <- check these
+
+  NOT STARTED maps (23)
+    m1000  Geofront F Sector 1                       0/4
+    m1010  Geofront F Sector 2                       0/6
+    m1410  Stargazer's Tower 1                       0/4
+    m1430  Stargazer's Tower 2                       0/3
+    m2650  Stella Sanctuary                          0/8
+    m5010  Orchis Tower - Outer Wall (Low)           0/5
+    m5020  Orchis Tower - Outer Wall (Mid)           0/8
+    m5050  Orchis Tower - Core (Low)                 0/4
+    m5070  Orchis Tower - Core (High)                0/2
+    m8000  Salt Pale A                               0/4
+    m8100  Salt Pale B                               0/4
+    m8200  Salt Pale C                               0/4
+    m8300  Salt Pale D                               0/4
+    m8400  Salt Pale E                               0/4
+    m9001  Emp. Fortress - Entrance                  0/2
+    m9010  Emp. Fortress - Hall A                    0/3
+    m9020  Emp. Fortress - Hall B                    0/5
+    m9030  Emp. Fortress - Hall C                    0/5
+    m9040  Emp. Fortress - Hall C Tower              0/5
+    m9050  Emp. Fortress - Core                      0/5
+    m9060  Emp. Fortress - Core Depths               0/4
+    r2600  Lake Elm Wetlands 1                       0/4
+    r3430  Languedoc Canyon - North                  0/2
+
+  COMPLETE maps: 71  (-v to list them and show contents everywhere)

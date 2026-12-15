@@ -97,6 +97,8 @@ class Game:
     bond_names: List[str] = field(default_factory=list)   # LikeChara order
     bond_step: int = 200                                   # points per star
     bond_max: int = 5
+    # link-matrix index -> name, listed after `slots` only once Rean has link EXP with them
+    link_extra: Dict[int, str] = field(default_factory=dict)
 
 
 # ---------------------------------------------------------------- locating
@@ -293,7 +295,7 @@ def extract_chests(g: Game, game_dir):
     chests = {}
     for f in sorted(glob.glob(os.path.join(game_dir, "data", "scripts", "scena", g.lang, "*.dat"))):
         mp = os.path.basename(f)[:-4]
-        if mp.startswith("a"):          # debug/test maps
+        if mp.startswith("a") or not mp.isalnum():   # debug/test maps; stray copies like "m1310 (1)"
             continue
         for m in pat.finditer(open(f, "rb").read()):
             flag, item = struct.unpack("<HH", m.group(3))
@@ -311,7 +313,8 @@ def extract_notebook(g: Game, game_dir):
     for e in tbl_entries(_text(g, game_dir, "t_mons.tbl"), b"status"):
         p = e.split(b"\0")
         if len(p) > 4:
-            disp[p[0].decode("ascii", "replace")] = e.rstrip(b"\0").split(b"\0")[-2].decode("utf8", "replace")
+            name = e.rstrip(b"\0").split(b"\0")[-2].split(b"\xff\xff")[-1]   # CS4: \xff\xff<name>
+            disp[p[0].decode("ascii", "replace")] = name.decode("utf8", "replace")
     nm = _text(g, game_dir, "t_notemons.tbl")
     areas = {struct.unpack_from("<H", e)[0]: e[2:].split(b"\0")[0].decode("utf8", "replace")
              for e in tbl_entries(nm, b"QSChapter") if len(e) > 2}
@@ -363,7 +366,7 @@ def slot_info(path):
         f.seek(int(m.group(1)) * SLOT_SIZE); b = f.read(SLOT_SIZE)
     if not b.strip(b"\0"):
         return None
-    lines = b[0xC0:0x2C0].split(b"Playtime")[0].decode("utf8", "replace").split("\n")
+    lines = re.split(rb"Play ?[Tt]ime", b[0xC0:0x2C0])[0].decode("utf8", "replace").split("\n")
     return dict(title=lines[0].strip("\0 "), objective=(lines[1].strip("\0 \u3000") if len(lines) > 1 else ""))
 
 def enemy_records(g: Game, d):
@@ -548,7 +551,9 @@ def section_bonding(g, d):
     if g.final:
         head += f"   final event ({g.final_label})"
     print(head)
-    for i, name in g.slots.items():
+    shown = list(g.slots.items()) + [(i, n) for i, n in g.link_extra.items()
+                                     if link_exp(g, d, i) or link_level(g, d, i) > 1]
+    for i, name in shown:
         exp = link_exp(g, d, i)
         row = f"  {name + (' *' if i in g.hidden else ''):16s} {link_level(g, d, i):2d} {exp:5d}"
         if g.levels:

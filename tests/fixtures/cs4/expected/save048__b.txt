@@ -1,0 +1,59 @@
+Trails of Cold Steel IV
+Save: <saves>/save048.dat
+Modified: <time>   Location: Courageous II 4F - Bridge   Chapter: Act 3
+
+== Bonding (Rean) ==============================================
+                   Lv   pts  to next
+  Juna              5  1400      max
+  Kurt              4   800      200
+  Altina            5  1350      max
+  Musse             5  1200      max
+  Ash               4   800      200
+  Towa              5  1150      max
+  Alisa             5  1050      max
+  Elliot            4   800      200
+  Laura             5  1200      max
+  Machias           5  1000      max
+  Emma              5  1150      max
+  Jusis             5  1000      max
+  Fie               5  1200      max
+  Gaius             3   750       50
+  Duvalie           3   700      100
+  Sara              5  1200      max
+  Celine            5  1050      max
+  Elise             4   800      200
+  Alfin             5  1150      max
+  Crow              3   750       50
+  Lv = notebook stars (200 pts each, max 5); points past the max still count up.
+
+== Combat links (Rean) =========================================
+                   Lv   EXP  to next
+  Juna              5  3925       75
+  Kurt              5  3955       45
+  Altina            6  4715      685
+  Musse             5  3950       50
+  Ash               5  3940       60
+  Alisa             6  4115     1285
+  Elliot            5  3920       80
+  Laura             5  3920       80
+  Machias           5  3960       40
+  Emma              5  3915       85
+  Jusis             5  3915       85
+  Fie               6  4560      840
+  Gaius             5  3915       85
+  Millium           1     0      400
+  Sara              5  3915       85
+  Crow              5  3120      880
+  Agate             3  1170      630
+  Angelica          4  2660      140
+  Tita              4  2635      165
+  Tio               3  1020      780
+  Sharon            5  2800     1200
+  Estelle           3  1000      800
+  Joshua            3  1025      775
+  Renne             3  1000      800
+  Lloyd             3  1060      740
+  Elie              3  1000      800
+  Randy             5  3290      710
+  Duvalie           3  1485      315
+  Celine            6  4045     1355
