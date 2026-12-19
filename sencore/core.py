@@ -15,10 +15,11 @@ Shared format facts (CS1 and CS2 PC):
     in-game, so "fully scanned" = high byte 0x7F
   * link levels: an N x N u8 matrix; link EXP: u32 per character on Rean's row
   * sdslot.dat: 0x2D0-byte save-menu summary per manual slot
+  * Reverie: the same kind of dump, but each save file is one zstd frame
 """
 import argparse, glob, hashlib, json, logging, os, re, struct, sys, time
 from dataclasses import dataclass, field
-from typing import Callable, Dict, List, Optional, Tuple
+from typing import Callable, Dict, List, Optional, Tuple, Union
 
 log = logging.getLogger("sencore")
 
@@ -56,6 +57,43 @@ def setup_logging(level="info"):
         log.addHandler(h)
         log.propagate = False
 
+ZSTD_MAGIC = b"\x28\xb5\x2f\xfd"
+
+def _zstd_decompress(data):
+    try:
+        from compression import zstd          # Python 3.14+
+        return zstd.decompress(data)
+    except ImportError:
+        pass
+    try:
+        import zstandard
+    except ImportError:
+        sys.exit("This game's saves are zstd-compressed: install the 'zstandard' package "
+                 "(uv run does this for you) or use Python 3.14+.")
+    return zstandard.ZstdDecompressor().decompress(data)
+
+def _zstd_content_size(head):
+    """Decompressed size declared in a zstd frame header (None if not declared)."""
+    fhd = head[4]
+    fcs_flag, single, did_flag = fhd >> 6, fhd >> 5 & 1, fhd & 3
+    i = 5 + (not single) + (0, 1, 2, 4)[did_flag]
+    n = (1 if single else 0, 2, 4, 8)[fcs_flag]
+    if not n or len(head) < i + n:
+        return None
+    return int.from_bytes(head[i:i + n], "little") + (256 if n == 2 else 0)
+
+def save_size(path):
+    """Size of the save once unpacked: the file size, or a zstd frame's declared size."""
+    with open(path, "rb") as f:
+        head = f.read(18)
+    if head[:4] == ZSTD_MAGIC and len(head) >= 6:
+        return _zstd_content_size(head)
+    return os.path.getsize(path)
+
+def read_bytes(path):
+    d = open(path, "rb").read()
+    return _zstd_decompress(d) if d[:4] == ZSTD_MAGIC else d
+
 FULL_SCAN = 0x7F   # high byte of the info mask: every notebook section revealed
 
 def fully_scanned(mask):
@@ -74,20 +112,21 @@ class Game:
     flag_bytes: int
     chapter_off: int
     chapters: Dict[int, str]
-    chest_opcode: bytes
-    link_base: int
-    link_n: int
-    exp_base: int
-    levels: List[int]                # total EXP for Lv1, Lv2, ...
-    slots: Dict[int, str]            # link-matrix index -> name (shown order)
-    hidden: set
-    final: Dict[int, int]            # slot -> Link EXP needed for the final event
-    final_label: str
-    final_note: str
+    chest_opcode: Union[bytes, Tuple[bytes, ...]]   # one opcode, or several (Reverie)
     enemy_base: int
     enemy_stride: int
     ckpt_file: str
     data_file: str                   # bundled chest/notebook tables (gamedata.json)
+    # link levels + EXP; link_base None = the game has no bonding section
+    link_base: Optional[int] = None
+    link_n: int = 0
+    exp_base: int = 0
+    levels: List[int] = field(default_factory=list)       # total EXP for Lv1, Lv2, ...
+    slots: Dict[int, str] = field(default_factory=dict)   # link-matrix index -> name (shown order)
+    hidden: set = field(default_factory=set)
+    final: Dict[int, int] = field(default_factory=dict)   # slot -> Link EXP needed for the final event
+    final_label: str = ""
+    final_note: str = ""
     trophy_exclude: Optional[Tuple[str, ...]] = None   # map prefixes outside the chest trophy
     trophy_name: str = ""
     clears_off: Optional[int] = None  # u16 completed-playthrough counter
@@ -154,11 +193,11 @@ def list_saves(g: Game, save_dir):
     for f in glob.glob(os.path.join(save_dir, "*.dat")):
         if not re.fullmatch(r"(save\d{3}|autosave\d{2})\.dat", os.path.basename(f)):
             continue
-        size = os.path.getsize(f)
+        size = save_size(f)
         if size == g.save_size:
             fs.append(f)
         else:
-            log.debug("skipping %s: %d bytes, not a %s save (%d)", os.path.basename(f), size, g.key, g.save_size)
+            log.debug("skipping %s: %s bytes, not a %s save (%d)", os.path.basename(f), size, g.key, g.save_size)
     log.info("found %d save%s in %s", len(fs), "s" * (len(fs) != 1), save_dir)
     return sorted(fs, key=os.path.getmtime)
 
@@ -293,11 +332,13 @@ def extract_chests(g: Game, game_dir):
         s = e.rstrip(b"\0").split(b"\0")
         if len(s) >= 2:
             items[struct.unpack_from("<H", e)[0]] = s[-2].split(b"\xff\xff")[-1].decode("utf8", "replace")
-    for e in tbl_entries(it, b"item_q"):   # quartz: name is the last "\xff\xff<text>\0"
+    for e in [*tbl_entries(it, b"item_q"), *tbl_entries(it, b"item_e")]:
+        # quartz, and Reverie's item_e equipment: name is the last "\xff\xff<text>\0"
         names = re.findall(rb"\xff\xff([^\x00\xff]{2,})\x00", e)
         if names and len(e) >= 2:
             items.setdefault(struct.unpack_from("<H", e)[0], names[-1].decode("utf8", "replace"))
-    pat = re.compile(re.escape(g.chest_opcode) + rb"([tk]box\d+)\x00([\x20-\x7e]*)\x00(....)", re.S)
+    ops = g.chest_opcode if isinstance(g.chest_opcode, tuple) else (g.chest_opcode,)
+    pat = re.compile(rb"(?:" + b"|".join(map(re.escape, ops)) + rb")" + rb"([tk]box\d+)\x00([\x20-\x7e]*)\x00(....)", re.S)
     chests = {}
     for f in sorted(glob.glob(os.path.join(game_dir, "data", "scripts", "scena", g.lang, "*.dat"))):
         mp = os.path.basename(f)[:-4]
@@ -319,7 +360,11 @@ def extract_notebook(g: Game, game_dir):
     for e in tbl_entries(_text(g, game_dir, "t_mons.tbl"), b"status"):
         p = e.split(b"\0")
         if len(p) > 4:
-            name = e.rstrip(b"\0").split(b"\0")[-2].split(b"\xff\xff")[-1]   # CS4: \xff\xff<name>
+            name = e.rstrip(b"\0").split(b"\0")[-2]
+            if b"\xff\xff" in name:            # CS4+: \xff\xff<name>
+                name = name.split(b"\xff\xff")[-1]
+            else:                               # Reverie: some have a binary u16 before the name
+                name = re.sub(rb"^.?[\x01-\x1f]", b"", name, flags=re.S)
             disp[p[0].decode("ascii", "replace")] = name.decode("utf8", "replace")
     nm = _text(g, game_dir, "t_notemons.tbl")
     areas = {struct.unpack_from("<H", e)[0]: e[2:].split(b"\0")[0].decode("utf8", "replace")
@@ -344,7 +389,7 @@ def extract_notebook(g: Game, game_dir):
 
 # ---------------------------------------------------------------- save
 def read_save(g: Game, path):
-    d = open(path, "rb").read()
+    d = read_bytes(path)
     if len(d) != g.save_size or struct.unpack_from("<I", d, g.size_off)[0] != g.save_size:
         raise ValueError(f"{path}: not a {g.title} PC save (size/header mismatch)")
     loc = re.search(rb"[\x20-\x7e][^\x00]{2,}", d[g.loc_off:g.loc_off + 0x4C])
@@ -608,16 +653,23 @@ def build_parser(desc):
 
 SECTIONS = ("chests", "enemies", "bonding")
 
-def pick_sections(a):
-    """Sections asked for explicitly (-c/-e/-b) win; otherwise all except --no-* ones."""
+def pick_sections(a, g: Optional[Game] = None):
+    """Sections asked for explicitly (-c/-e/-b) win; otherwise all except --no-* ones.
+    A game without bonding data never shows that section."""
+    no_bonding = g is not None and g.link_base is None and g.bond_base is None
+    if no_bonding and a.bonding is True:
+        log.warning("%s has no bonding section; ignoring -b", g.title)
     on = [s for s in SECTIONS if getattr(a, s) is True]
     for s in SECTIONS:
         setattr(a, s, s in on if on else getattr(a, s) is not False)
+    if no_bonding:
+        a.bonding = False
     return a
 
 def run(g: Game, argv=None, args=None):
-    a = pick_sections(args or build_parser(f"{g.title} (PC) save checker").parse_args(argv))
+    a = args or build_parser(f"{g.title} (PC) save checker").parse_args(argv)
     setup_logging(a.log_level)
+    a = pick_sections(a, g)
     log.debug("%s, python %s, args %s", g.title, sys.version.split()[0], vars(a))
     save_dir = a.saves or find_save_dir(g)
     saves = list_saves(g, save_dir) if save_dir else []
@@ -652,5 +704,6 @@ def run(g: Game, argv=None, args=None):
         if g.bond_base is not None:
             _section("Bonding (Rean)")
             section_bond_points(g, d)
-        _section(g.link_title)
-        section_bonding(g, d)
+        if g.link_base is not None:
+            _section(g.link_title)
+            section_bonding(g, d)
