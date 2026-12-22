@@ -10,7 +10,7 @@ a vibed save checkers for the trails series, designed to save time. per-map ches
 | Trails of Cold Steel II | supported | `uv run cs2-check` |
 | Trails of Cold Steel III | supported | `uv run cs3-check` |
 | Trails of Cold Steel IV | supported | `uv run cs4-check` |
-| Trails into Reverie | supported (chests + enemies) | `uv run rev-check` |
+| Trails into Reverie | supported | `uv run rev-check` |
 
 earlier games - maybe. At least crossbell most likely.
 later games - tbd. probably, though I expect QOL to improve.
