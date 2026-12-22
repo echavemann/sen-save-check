@@ -1,4 +1,0 @@
-warning: Trails into Reverie has no bonding section; ignoring -b
-Trails into Reverie
-Save: <saves>/save001.dat
-Modified: <time>   Location: Orchis Tower - 36F   Chapter: Prologue

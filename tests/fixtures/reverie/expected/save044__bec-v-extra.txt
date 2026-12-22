@@ -1,0 +1,126 @@
+warning: Trails into Reverie has no bonding section; ignoring -b
+Trails into Reverie
+Save: <saves>/save044.dat
+Modified: <time>   Location: Reverie Corridor - Reverie Garden   Chapter: Coda (Garden)
+
+== Chests ======================================================
+  chests: 207/209
+
+  PARTIALLY OPENED maps (1)  <- check these
+    d9200  Einhel Keep LV.XX                         2/4    missing: tbox02=random/event; tbox03=Zeram Capsule
+
+  NOT STARTED maps (0)
+
+  COMPLETE maps (53)
+    c1060  Orchis Tower - 36F                        3/3
+    c1090  Orchis Tower - 37F                        2/2
+    c1100  Orchis Tower - 38F                        1/1
+    d0010  Watchtower - Interior                     7/7
+    d1010  Prison 1                                  4/4
+    d1020  Prison 2                                  5/5
+    d1090  Prison 3                                  3/3
+    d2010  Military Factory 1                        4/4
+    d2020  Military Factory 2                        6/6
+    d3010  Moon Temple 1                             4/4
+    d3020  Moon Temple 2                             4/4
+    d3030  Moon Temple 3                             4/4
+    d4010  Doll Studio 1                             4/4
+    d4020  Doll Studio 2                             4/4
+    d6000  Castle of Mirrors 1                       4/4
+    d6010  Castle of Mirrors 2                       3/3
+    d7030  Retributive Tower 2                      14/14
+    d7050  Retributive Tower 3                      14/14
+    d9000  The Black Workshop - Hidden Sector        2/2
+    m1200  Geofront B Sector/S-II 1                  3/3
+    m1210  Geofront B Sector/S-II 2                  4/4
+    m3230  Heimdallr Underground 1                   3/3
+    m3240  Heimdallr Underground 2                   1/1
+    m3300  Heimdallr Waterway                        3/3
+    m3410  Heimdallr Catacombs                       1/1
+    r2200  Ursula Road 1                             3/3
+    r2210  Ursula Road 2                             4/4
+    r2220  Ursula Road 3                             5/5
+    r2400  East Crossbell Highway 1                  2/2
+    r2410  East Crossbell Highway 2                  4/4
+    r2420  East Crossbell Highway 3                  1/1
+    r2600  Lake Elm Wetlands 1                       4/4
+    r2610  Lake Elm Wetlands 2                       5/5
+    r9200  Eisengard Range 1                         2/2
+    r9210  Eisengard Range 2                         2/2
+    w0000  Old Armorica Road 1                       4/4
+    w0020  Old Armorica Road 2                       3/3
+    w0200  Ancient Battlefield                       8/8
+    w0210  Ancient Battlefield - Underground Path    2/2
+    w0410  Underground Freight Line                  7/7
+    w0420  Underground Freight Line - Passage        3/3
+    w0600  Mainz Mountain Path 1                     2/2
+    w0610  Mainz Mountain Path 2                     2/2
+    w0620  Mainz Tunnel                              2/2
+    w0630  Mainz Mountain Path 3                     2/2
+    w0640  Mainz Mountain Path Temple - Outside      1/1
+    w0800  Knox Forest Road 1                        3/3
+    w0810  Knox Forest Road 2                        2/2
+    w0900  West Crossbell Highway                    2/2
+    w1000  Ymir Valley 1                             3/3
+    w1010  Ymir Valley 2                             3/3
+    w1200  Nord Highlands - South                    8/8
+    w1210  Nord Highlands - North                    9/9
+
+== Enemy notebook ==============================================
+  Main notebook: 323/323 met, 323/323 fully scanned
+  EXTRA tab: 105/202 met, 50/202 fully scanned
+    not scanned:   #527  Hollow Elie            Void Spires
+    not scanned:   #528  Hollow Mariabell       Void Spires
+    not scanned:   #529  Mein Gada              Void Spires
+    not scanned:   #540  Doven Kaiser           Void Spires
+    not scanned:   #541  Black Doven            Void Spires
+    not scanned:   #542  Thunder Doven          Void Spires
+    not scanned:   #543  Kazakh Doven           Void Spires
+    not scanned:   #544  Kazakh Doven D         Void Spires
+    not scanned:   #801  Hinomikoto             Reverie Corridor - 5th Strat.
+    not scanned:   #803  Iglute Garmr           Reverie Corridor - 5th Strat.
+    not scanned:   #804  Ebony Cubile           Reverie Corridor - 5th Strat.
+    not scanned:   #807  Hollow Heiyue Member   Reverie Corridor - 5th Strat.
+    not scanned:   #808  Hollow Heiyue Member   Reverie Corridor - 5th Strat.
+    not scanned:   #809  Hollow Lau             Reverie Corridor - 5th Strat.
+    not scanned:   #810  Hollow Cao             Reverie Corridor - 5th Strat.
+    not scanned:   #813  Raging Armor           Reverie Corridor - 5th Strat.
+    not scanned:   #814  Giant Isopod           Reverie Corridor - 5th Strat.
+    not scanned:   #815  Gildarganon            Reverie Corridor - 5th Strat.
+    not scanned:   #824  Musket Dwarf           Reverie Corridor - 6th Strat.
+    not scanned:   #825  Shadow Moon            Reverie Corridor - 6th Strat.
+    not scanned:   #826  Shadow Sun             Reverie Corridor - 6th Strat.
+    not scanned:   #827  Shadow Star            Reverie Corridor - 6th Strat.
+    not scanned:   #829  Torturer               Reverie Corridor - 6th Strat.
+    not scanned:   #830  Hollow Swin            Reverie Corridor - 6th Strat.
+    not scanned:   #831  Hollow Nadia           Reverie Corridor - 6th Strat.
+    not scanned:   #832  Hollow Emperor         Reverie Corridor - 6th Strat.
+    not scanned:   #833  Wild Dang              Reverie Corridor - 6th Strat.
+    not scanned:   #840  Belis-Agruga           Reverie Corridor - 6th Strat.
+    not scanned:   #841  Holy Beast Roselia     Reverie Corridor - 6th Strat.
+    not scanned:   #842  Unicorned Argres       Reverie Corridor - 6th Strat.
+    not scanned:   #846  Galactic Shark         Reverie Corridor - 7th Strat.
+    not scanned:   #849  Regenenkopf Type-0     Reverie Corridor - 7th Strat.
+    not scanned:   #851  Zero Sorcerer          Reverie Corridor - 7th Strat.
+    not scanned:   #852  Zero Timelord          Reverie Corridor - 7th Strat.
+    not scanned:   #853  Glitter Adept          Reverie Corridor - 7th Strat.
+    not scanned:   #854  Vessel of Silver Light Reverie Corridor - 7th Strat.
+    not scanned:   #857  Ilya the Duskwraith Dancer Reverie Corridor - 7th Strat.
+    not scanned:   #858  Rixia the Moonmist Dancer Reverie Corridor - 7th Strat.
+    not scanned:   #859  Thousand-Strong        Reverie Corridor - 7th Strat.
+    not scanned:   #865  Necrovaris             Reverie Corridor - 7th Strat.
+    not scanned:   #869  Hollow Gaius           Reverie Corridor - 7th Strat.
+    not scanned:   #870  Hollow Thomas          Reverie Corridor - 7th Strat.
+    not scanned:   #875  Tainted Stallion       Reverie Corridor - 0th Strat.
+    not scanned:   #877  Magic Knight Direwolf  Reverie Corridor - 0th Strat.
+    not scanned:   #878  Speculo I              Reverie Corridor - 0th Strat.
+    not scanned:   #879  Speculo II             Reverie Corridor - 0th Strat.
+    not scanned:   #880  Ramiel                 Reverie Corridor - 0th Strat.
+    not scanned:   #881  Uriel                  Reverie Corridor - 0th Strat.
+    not scanned:   #882  Matriel                Reverie Corridor - 0th Strat.
+    not scanned:   #884  Fate Medal             Reverie Corridor - 0th Strat.
+    not scanned:   #885  Gold Giant             Reverie Corridor - 0th Strat.
+    not scanned:   #886  Sudorudo Ganza         Reverie Corridor - 0th Strat.
+    not scanned:   #888  D Bestial Jet          Reverie Corridor - 0th Strat.
+    not scanned:   #890  Adamantis              Reverie Corridor - 0th Strat.
+    not scanned:   #891  Stained Valimar        Reverie Corridor - 0th Strat.

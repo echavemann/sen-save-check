@@ -1,0 +1,40 @@
+Trails into Reverie
+Save: <saves>/save020.dat
+Modified: <time>   Location: Doll Studio 2   Chapter: Rufus: Act III
+
+== Chests ======================================================
+  chests: 92/209
+  (your best save for chests is save044.dat: 207/209)
+
+  PARTIALLY OPENED maps (3)  <- check these
+    r2400  East Crossbell Highway 1                  1/2    missing: tbox00=Dragon Incense
+    w0410  Underground Freight Line                  3/7    missing: tbox02=Nohval Gem; tbox03=Dragon Incense; tbox04=Freeze IV; tbox05=Skanda Gem
+    w1200  Nord Highlands - South                    1/8    missing: tbox00=Tear All Balm; tbox02=Storm Bell; tbox03=Enchantment; tbox04=Suzaku; tbox05=Fortitude Droplet; tbox06=Petrify IV; tbox07=Helios Bouquet
+
+  NOT STARTED maps (24)
+    d0010  Watchtower - Interior                     0/7
+    d1010  Prison 1                                  0/4
+    d1020  Prison 2                                  0/5
+    d1090  Prison 3                                  0/3
+    d3010  Moon Temple 1                             0/4
+    d3020  Moon Temple 2                             0/4
+    d3030  Moon Temple 3                             0/4
+    d6000  Castle of Mirrors 1                       0/4
+    d6010  Castle of Mirrors 2                       0/3
+    d7030  Retributive Tower 2                       0/14
+    d7050  Retributive Tower 3                       0/14
+    d9000  The Black Workshop - Hidden Sector        0/2
+    d9200  Einhel Keep LV.XX                         0/4
+    r2200  Ursula Road 1                             0/3
+    r2210  Ursula Road 2                             0/4
+    r2220  Ursula Road 3                             0/5
+    r2600  Lake Elm Wetlands 1                       0/4
+    r2610  Lake Elm Wetlands 2                       0/5
+    w0620  Mainz Tunnel                              0/2
+    w0630  Mainz Mountain Path 3                     0/2
+    w0640  Mainz Mountain Path Temple - Outside      0/1
+    w0800  Knox Forest Road 1                        0/3
+    w0810  Knox Forest Road 2                        0/2
+    w0900  West Crossbell Highway                    0/2
+
+  COMPLETE maps: 27  (-v to list them and show contents everywhere)

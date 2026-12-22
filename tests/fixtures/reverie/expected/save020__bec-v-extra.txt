@@ -1,145 +1,75 @@
 warning: Trails into Reverie has no bonding section; ignoring -b
 Trails into Reverie
-Save: <saves>/save000.dat
-Modified: <time>   Location: Orchis Tower - 36F   Chapter: Prologue
+Save: <saves>/save020.dat
+Modified: <time>   Location: Doll Studio 2   Chapter: Rufus: Act III
 
 == Chests ======================================================
-  chests: 0/209
-  (your best save for chests is save001.dat: 1/209)
+  chests: 92/209
+  (your best save for chests is save044.dat: 207/209)
 
-  PARTIALLY OPENED maps (0)  <- check these
+  PARTIALLY OPENED maps (3)  <- check these
+    r2400  East Crossbell Highway 1                  1/2    missing: tbox00=Dragon Incense
+    w0410  Underground Freight Line                  3/7    missing: tbox02=Nohval Gem; tbox03=Dragon Incense; tbox04=Freeze IV; tbox05=Skanda Gem
+    w1200  Nord Highlands - South                    1/8    missing: tbox00=Tear All Balm; tbox02=Storm Bell; tbox03=Enchantment; tbox04=Suzaku; tbox05=Fortitude Droplet; tbox06=Petrify IV; tbox07=Helios Bouquet
 
-  NOT STARTED maps (54)
-    c1060  Orchis Tower - 36F                        0/3    missing: tbox00=random/event; tbox01=random/event; tbox02=random/event
-    c1090  Orchis Tower - 37F                        0/2    missing: tbox00=random/event; tbox01=Force Medal
-    c1100  Orchis Tower - 38F                        0/1    missing: tbox00=Thelas R
+  NOT STARTED maps (24)
     d0010  Watchtower - Interior                     0/7    missing: tbox00=Recuria Balm; tbox01=EP Charge IV; tbox02=Magic Droplet; tbox03=Powerful Divine Water; tbox04=Force Symbol; tbox05=Acala Gem; tbox06=Speed Breaker IV
     d1010  Prison 1                                  0/4    missing: tbox00=True Gladiator Belt; tbox01=EP Charge IV; tbox02=Recuria Balm; tbox03=Force Crown
     d1020  Prison 2                                  0/5    missing: tbox00=Genbu; tbox01=random/event; tbox02=Hyoushou Gem; tbox03=Emergency Puppet; tbox04=Manly Munchies - Prison Food
     d1090  Prison 3                                  0/3    missing: tbox00=Dragon Incense; tbox01=Faint IV; tbox02=Pyre Bell
-    d2010  Military Factory 1                        0/4    missing: tbox00=Selene's Bouquet; tbox01=Spirit Incense; tbox02=Vital Divine Water; tbox03=Waterfall
-    d2020  Military Factory 2                        0/6    missing: tbox00=random/event; tbox01=Revolution; tbox02=Impenetrable Shield; tbox03=Fortuitous Divine Water; tbox04=Spirit Droplet; tbox05=Tearal UR
     d3010  Moon Temple 1                             0/4    missing: tbox00=Tear All Balm; tbox01=random/event; tbox02=Domination; tbox03=Voice Breaker IV
     d3020  Moon Temple 2                             0/4    missing: tbox00=random/event; tbox01=Lunar Gyre; tbox02=Manly Munchies - Vegetarian; tbox03=Crescent Mirror UR
     d3030  Moon Temple 3                             0/4    missing: tbox00=Holy Crown; tbox01=True Gladiator Headband; tbox02=EP Charge IV; tbox03=Brave Soul
-    d4010  Doll Studio 1                             0/4    missing: tbox00=Goldia Rod; tbox01=Brave Soul; tbox02=Zeruel Cannon SR; tbox03=Holy Breath UR
-    d4020  Doll Studio 2                             0/4    missing: tbox00=Tamamo Gem; tbox01=Fortitude Droplet; tbox02=Magical Divine Water; tbox03=True Passion Leggings
     d6000  Castle of Mirrors 1                       0/4    missing: tbox00=Celestial Balm EX; tbox01=Passionate Rouge; tbox02=random/event; tbox03=Goldion Watch
     d6010  Castle of Mirrors 2                       0/3    missing: tbox00=Hades Gem; tbox01=Manly Munchies - Cotton Candy; tbox02=Sacred Mirror
     d7030  Retributive Tower 2                       0/14   missing: tbox00=Steel Bell; tbox01=Vital Divine Water; tbox02=Umbral Gyre; tbox03=Fortuitous Divine Water; tbox04=Dazzling Sapphirl Gem; tbox05=random/event; tbox06=Dazzling Carnelia Gem; tbox07=Seiryuu; tbox08=Dazzling Amberl Gem; tbox09=Spiritual Divine Water; tbox10=Tear All Balm; tbox11=Black Zemurian Ore; tbox12=Celestial Balm EX; tbox13=Dazzling Esmelas Gem
     d7050  Retributive Tower 3                       0/14   missing: tbox00=Solar Gyre; tbox01=Astral Bell; tbox02=random/event; tbox03=Zeram Capsule; tbox04=Dazzling Goldia Gem; tbox05=Dazzling Argem Gem; tbox06=Magical Divine Water; tbox07=Dragon Incense; tbox08=Dazzling Nohval Gem; tbox09=EP Charge IV; tbox10=Powerful Divine Water; tbox11=Zeus Gem; tbox12=Mars Gem; tbox13=Brave Soul
     d9000  The Black Workshop - Hidden Sector        0/2    missing: tbox00=Zeram Powder; tbox01=Brave Seed
     d9200  Einhel Keep LV.XX                         0/4    missing: tbox00=Spirit Incense; tbox01=Brave Soul; tbox02=random/event; tbox03=Zeram Capsule
-    m1200  Geofront B Sector/S-II 1                  0/3    missing: tbox00=Zeram Powder; tbox01=Brave Seed; tbox02=Septium Vein
-    m1210  Geofront B Sector/S-II 2                  0/4    missing: tbox00=Floral Bottle; tbox01=Spirit Incense; tbox02=Silver Thorn UR; tbox03=Blue Pendulum
-    m3230  Heimdallr Underground 1                   0/3    missing: tbox00=Brave Seed; tbox01=Rage; tbox02=Shining UR
-    m3240  Heimdallr Underground 2                   0/1    missing: tbox00=Cross Crusade SR
-    m3300  Heimdallr Waterway                        0/3    missing: tbox00=Impassion UR; tbox01=random/event; tbox02=Nightgleam
-    m3410  Heimdallr Catacombs                       0/1    missing: tbox00=Lone Blade
     r2200  Ursula Road 1                             0/3    missing: tbox00=Amberl Gem; tbox01=Carnelia Gem; tbox02=Vital Divine Water
     r2210  Ursula Road 2                             0/4    missing: tbox00=Powerful Divine Water; tbox01=Sapphirl Gem; tbox02=Esmelas Gem; tbox03=Fortuitous Divine Water
     r2220  Ursula Road 3                             0/5    missing: tbox00=Magical Divine Water; tbox01=Spiritual Divine Water; tbox02=Goldia Gem; tbox03=Manly Munchies - Assorted Hotpot; tbox04=Diabolos Gem
-    r2400  East Crossbell Highway 1                  0/2    missing: tbox00=Dragon Incense; tbox01=Gladiator Belt
-    r2410  East Crossbell Highway 2                  0/4    missing: tbox00=random/event; tbox01=Dragon Vein; tbox02=random/event; tbox03=Nemesis Arrow UR
-    r2420  East Crossbell Highway 3                  0/1    missing: tbox00=random/event
     r2600  Lake Elm Wetlands 1                       0/4    missing: tbox03=Sennin Gem; tbox00=Argem Gem; tbox01=Ocean Bell; tbox02=Spirit Incense
     r2610  Lake Elm Wetlands 2                       0/5    missing: tbox00=Byakko; tbox01=random/event; tbox02=Holy Bell; tbox03=Spirit Incense; tbox04=Megalith Fall UR
-    r9200  Eisengard Range 1                         0/2    missing: tbox00=Zeram Powder; tbox01=Brave Seed
-    r9210  Eisengard Range 2                         0/2    missing: tbox00=Gladiator Headband; tbox01=Curia UR
-    w0000  Old Armorica Road 1                       0/4    missing: tbox00=random/event; tbox01=Scent; tbox02=random/event; tbox03=Recuria Balm
-    w0020  Old Armorica Road 2                       0/3    missing: tbox00=Vitality Droplet; tbox02=Yellow Emblem; tbox03=La Forte UR
-    w0200  Ancient Battlefield                       0/8    missing: tbox00=Power Droplet; tbox01=Ingenuity; tbox02=Heal; tbox03=Zeram Powder; tbox04=Green Emblem; tbox05=Magic Droplet; tbox06=random/event; tbox07=Chrono Break UR
-    w0210  Ancient Battlefield - Underground Path    0/2    missing: tbox00=Earth Bell; tbox01=Calvary Edge SR
-    w0410  Underground Freight Line                  0/7    missing: tbox00=random/event; tbox01=Gravion Hammer SR; tbox06=Zeram Powder; tbox02=Nohval Gem; tbox03=Dragon Incense; tbox04=Freeze IV; tbox05=Skanda Gem
-    w0420  Underground Freight Line - Passage        0/3    missing: tbox00=True Solemn Buckle; tbox01=Holy Symbol; tbox02=Brave Seed
-    w0600  Mainz Mountain Path 1                     0/2    missing: tbox00=random/event; tbox01=True Composure Shawl
-    w0610  Mainz Mountain Path 2                     0/2    missing: tbox00=Confuse IV; tbox01=Power Droplet
     w0620  Mainz Tunnel                              0/2    missing: tbox00=Spirit Droplet; tbox01=Burn IV
     w0630  Mainz Mountain Path 3                     0/2    missing: tbox00=random/event; tbox01=Deep Ocher
     w0640  Mainz Mountain Path Temple - Outside      0/1    missing: tbox00=Rakan Gem
     w0800  Knox Forest Road 1                        0/3    missing: tbox00=Tear All Balm; tbox01=Still Blue; tbox02=Zero Hour Puppet
     w0810  Knox Forest Road 2                        0/2    missing: tbox00=Aeolus Gem; tbox01=random/event
     w0900  West Crossbell Highway                    0/2    missing: tbox00=Sleep IV; tbox01=Zeram Capsule
-    w1000  Ymir Valley 1                             0/3    missing: tbox00=random/event; tbox01=Red Pendulum; tbox02=random/event
-    w1010  Ymir Valley 2                             0/3    missing: tbox00=random/event; tbox01=Ivy Nail UR; tbox02=Coral Ring
-    w1200  Nord Highlands - South                    0/8    missing: tbox00=Tear All Balm; tbox01=Spiritual Divine Water; tbox02=Storm Bell; tbox03=Enchantment; tbox04=Suzaku; tbox05=Fortitude Droplet; tbox06=Petrify IV; tbox07=Helios Bouquet
-    w1210  Nord Highlands - North                    0/9    missing: tbox00=random/event; tbox01=Bluster; tbox02=True Awakening Headband; tbox03=Ixion Volt SR; tbox04=Zeram Powder; tbox05=Silvery Watch; tbox06=Diamond Nova SR; tbox07=Vitality Droplet; tbox08=Recuria UR
 
-  COMPLETE maps (0)
+  COMPLETE maps (27)
+    c1060  Orchis Tower - 36F                        3/3
+    c1090  Orchis Tower - 37F                        2/2
+    c1100  Orchis Tower - 38F                        1/1
+    d2010  Military Factory 1                        4/4
+    d2020  Military Factory 2                        6/6
+    d4010  Doll Studio 1                             4/4
+    d4020  Doll Studio 2                             4/4
+    m1200  Geofront B Sector/S-II 1                  3/3
+    m1210  Geofront B Sector/S-II 2                  4/4
+    m3230  Heimdallr Underground 1                   3/3
+    m3240  Heimdallr Underground 2                   1/1
+    m3300  Heimdallr Waterway                        3/3
+    m3410  Heimdallr Catacombs                       1/1
+    r2410  East Crossbell Highway 2                  4/4
+    r2420  East Crossbell Highway 3                  1/1
+    r9200  Eisengard Range 1                         2/2
+    r9210  Eisengard Range 2                         2/2
+    w0000  Old Armorica Road 1                       4/4
+    w0020  Old Armorica Road 2                       3/3
+    w0200  Ancient Battlefield                       8/8
+    w0210  Ancient Battlefield - Underground Path    2/2
+    w0420  Underground Freight Line - Passage        3/3
+    w0600  Mainz Mountain Path 1                     2/2
+    w0610  Mainz Mountain Path 2                     2/2
+    w1000  Ymir Valley 1                             3/3
+    w1010  Ymir Valley 2                             3/3
+    w1210  Nord Highlands - North                    9/9
 
 == Enemy notebook ==============================================
-  Main notebook: 2/323 met, 2/323 fully scanned
-    never met:     #3    Doven Kaiser           Orchis Tower
-    never met:     #4    Kazakh Doven           Orchis Tower
-    never met:     #5    Asmodyne               Orchis Tower
-    never met:     #8    Snow Feline            Ymir Valley
-    never met:     #9    Mist Flower            Ymir Valley
-    never met:     #10   Icicoon                Ymir Valley
-    never met:     #11   Pestcargot             Ymir Valley
-    never met:     #12   Sasquatch              Ymir Valley
-    never met:     #17   Thunder God Matteus    Eisengard Range
-    never met:     #18   Iron Vise              Eisengard Range
-    never met:     #19   Gregor Spinner         Eisengard Range
-    never met:     #20   Magic Knight Isra-Zamiel Eisengard Range
-    never met:     #23   Petro Drome            Mainz Mountain Path
-    never met:     #24   Dong                   Mainz Mountain Path
-    never met:     #27   Needle Rat             Geofront B Sector/S-II
-    never met:     #28   Torso Mk. III S        Geofront B Sector/S-II
-    never met:     #29   Habanalien G           Geofront B Sector/S-II
-    never met:     #30   Grand Mosquito         Geofront B Sector/S-II
-    never met:     #31   Superior Mosquito      Geofront B Sector/S-II
-    never met:     #32   Gundharva              Geofront B Sector/S-II
-    never met:     #35   EDF Soldier - Sword    Crossbell City
-    never met:     #36   EDF Soldier - Rifle    Crossbell City
-    never met:     #37   EDF Soldier - Sword    Crossbell City
-    never met:     #47   Kijimun                Heimdallr Catacombs
-    never met:     #48   Afterglow Vessel       Heimdallr Catacombs
-    never met:     #49   Shadow Vessel          Heimdallr Catacombs
-    never met:     #50   Adeptus                Heimdallr Catacombs
-    never met:     #51   Sleepfrog              Heimdallr Catacombs
-    never met:     #52   Vampire Bat            Heimdallr Catacombs
-    never met:     #53   Neo Roach              Heimdallr Catacombs
-    never met:     #54   Murder Organ           Heimdallr Catacombs
-    never met:     #55   Omegacean              Heimdallr Catacombs
-    never met:     #56   Double Sickle          Heimdallr Catacombs
-    never met:     #57   Catobeplas             Heimdallr Catacombs
-    never met:     #58   Young Officer - Rifle  Heimdallr Catacombs
-    never met:     #59   Young Officer - Sword  Heimdallr Catacombs
-    never met:     #60   Young Officer - Rifle  Heimdallr Catacombs
-    never met:     #61   Young Officer - Sword  Heimdallr Catacombs
-    never met:     #65   Black Doven            Heimdallr Catacombs
-    never met:     #66   Hell Slugger           Heimdallr Catacombs
-    never met:     #67   Greater Devil          Heimdallr Catacombs
-    never met:     #68   Baleful Raider         Heimdallr Catacombs
-    never met:     #89   Venom Plant            East Crossbell Highway
-    never met:     #90   Tomb Beetle            East Crossbell Highway
-    never met:     #91   Death Scorp            East Crossbell Highway
-    never met:     #92   Danghorn               East Crossbell Highway
-    never met:     #93   Venom Plant King       East Crossbell Highway
-    never met:     #99   Egg-Guard Snake        Old Armorica Road
-    never met:     #100  Mothro                 Old Armorica Road
-    never met:     #101  Fartacus               Old Armorica Road
-    never met:     #102  Blade Fang             Old Armorica Road
-    never met:     #103  Dino Volger            Old Armorica Road
-    never met:     #106  Wormhood               Ancient Battlefield
-    never met:     #107  Feathered Guest        Ancient Battlefield
-    never met:     #108  Salamandragon          Ancient Battlefield
-    never met:     #109  Ragnar                 Ancient Battlefield
-    never met:     #110  Spike Jellyfish        Ancient Battlefield
-    never met:     #111  Gold Giant             Ancient Battlefield
-    never met:     #112  Heiyue Member          Ancient Battlefield
-    never met:     #113  Heiyue Member          Ancient Battlefield
-    never met:     #114  Lau                    Ancient Battlefield
-    never met:     #115  Cao                    Ancient Battlefield
-    never met:     #116  Garcia                 Ancient Battlefield
-    never met:     #119  Neo Fall Eagle         Nord Highlands
-    never met:     #120  Rhinocider             Nord Highlands
-    never met:     #121  Hypnotoad              Nord Highlands
-    never met:     #122  Queen Toad             Nord Highlands
-    never met:     #123  Impossum               Nord Highlands
-    never met:     #124  Thunder Loach          Nord Highlands
-    never met:     #125  Thunder Quaker         Nord Highlands
-    never met:     #126  Guilder Quaker         Nord Highlands
+  Main notebook: 135/323 met, 134/323 fully scanned
+    (your best save for this tab is save044.dat: 323/323 scanned)
     never met:     #127  Grass Hopper           Nord Highlands
     never met:     #128  Hopper Chief           Nord Highlands
     never met:     #129  Volg Tiger             Nord Highlands
@@ -152,36 +82,7 @@ Modified: <time>   Location: Orchis Tower - 36F   Chapter: Prologue
     never met:     #138  Pale Apache X          Watchtower
     never met:     #139  Divine Blade of Wind   Watchtower
     never met:     #146  Colonel Dalton         Courageous II
-    never met:     #155  Helmord                Underground Path
-    never met:     #156  Blood Monad            Underground Path
-    never met:     #157  Runaway Sheep          Underground Path
-    never met:     #158  Genbu Draco            Underground Path
-    never met:     #159  Skullscythe            Underground Path
-    never met:     #160  Oakenshell             Underground Path
-    never met:     #163  D-Bestial              RF Military Factory
-    never met:     #164  Sneak Gunner G-0       RF Military Factory
-    never met:     #165  Sneak Gunner R-0       RF Military Factory
-    never met:     #166  Sneak Gunner M-0       RF Military Factory
-    never met:     #167  Torso Mk. III G        RF Military Factory
-    never met:     #168  Gun Buster Type-A      RF Military Factory
-    never met:     #169  Zephyranthes           RF Military Factory
-    never met:     #170  Gundharva              RF Military Factory
-    never met:     #171  Oz Mirage 'Crimson'    RF Military Factory
-    never met:     #172  Oz Mirage 'Cobalt'     RF Military Factory
     never met:     #173  McBurn the Blazing Demon RF Military Factory
-    never met:     #176  Ogrefly                Mainz Mountain Path
-    never met:     #177  Brockary               Mainz Mountain Path
-    never met:     #178  Crimowl                Mainz Mountain Path
-    never met:     #179  Petrifying Hydra       Mainz Mountain Path
-    never met:     #180  Rainbow Drome          Mainz Mountain Path
-    never met:     #183  Fortune Coin           Rosenberg Studio
-    never met:     #184  PG Alice               Rosenberg Studio
-    never met:     #185  PG Char                Rosenberg Studio
-    never met:     #186  PG Kanan               Rosenberg Studio
-    never met:     #187  Basilisk Starer        Rosenberg Studio
-    never met:     #188  Clay Doll              Rosenberg Studio
-    never met:     #189  Criminal Clown         Rosenberg Studio
-    never met:     #190  Torturer               Rosenberg Studio
     never met:     #191  Lapis?                 Rosenberg Studio
     never met:     #193  Emperor                Rosenberg Studio
     never met:     #196  Ice Drome              Lake Elm Wetlands
@@ -313,39 +214,7 @@ Modified: <time>   Location: Orchis Tower - 36F   Chapter: Prologue
     never met:     #366  Zoa Gilstein           Retributive Tower
     never met:     #367  Zoa Gilstein           Retributive Tower
     never met:     #368  Ishmelga of the End    Retributive Tower
-    never met:     #370  Hammer Troll           Reverie Corridor - 1st Strat.
-    never met:     #371  Cubile                 Reverie Corridor - 1st Strat.
-    never met:     #373  Silver Fang            Reverie Corridor - 1st Strat.
-    never met:     #374  Marble Doll            Reverie Corridor - 1st Strat.
-    never met:     #375  Sol Blein              Reverie Corridor - 1st Strat.
-    never met:     #376  Dark Knight            Reverie Corridor - 1st Strat.
-    never met:     #377  Mega Kraken            Reverie Corridor - 1st Strat.
-    never met:     #378  Gunaigaga              Reverie Corridor - 1st Strat.
-    never met:     #379  Dedigaga               Reverie Corridor - 1st Strat.
-    never met:     #380  Giga Tiamat            Reverie Corridor - 1st Strat.
-    never met:     #381  Cubelion               Reverie Corridor - 1st Strat.
-    never met:     #382  Generot                Reverie Corridor - 2nd Strat.
-    never met:     #383  Octogeist              Reverie Corridor - 2nd Strat.
-    never met:     #384  Living Armor           Reverie Corridor - 2nd Strat.
-    never met:     #385  Bennu Nucleus          Reverie Corridor - 2nd Strat.
-    never met:     #388  Sudorudo               Reverie Corridor - 2nd Strat.
-    never met:     #389  Amon                   Reverie Corridor - 2nd Strat.
-    never met:     #390  Harpy                  Reverie Corridor - 2nd Strat.
-    never met:     #391  Hollow Lloyd           Reverie Corridor - 2nd Strat.
-    never met:     #392  Hollow Elie            Reverie Corridor - 2nd Strat.
-    never met:     #393  Hollow Tio             Reverie Corridor - 2nd Strat.
-    never met:     #394  Hollow Randy           Reverie Corridor - 2nd Strat.
-    never met:     #395  Titania                Reverie Corridor - 2nd Strat.
-    never met:     #396  Vargem                 Reverie Corridor - 2nd Strat.
-    never met:     #397  Crushbone Boar         Reverie Corridor - 2nd Strat.
-    never met:     #398  Gourd Boar             Reverie Corridor - 2nd Strat.
-    never met:     #399  Monides                Reverie Corridor - 2nd Strat.
-    never met:     #400  Alucard Bennu          Reverie Corridor - 2nd Strat.
-    never met:     #401  Cursed Looper          Reverie Corridor - 2nd Strat.
-    never met:     #402  Urkganon               Reverie Corridor - 2nd Strat.
-    never met:     #403  Zan Su                 Reverie Corridor - 2nd Strat.
-    never met:     #404  Zan Su of the Dark     Reverie Corridor - 2nd Strat.
-    never met:     #405  Zan Su Benares         Reverie Corridor - 2nd Strat.
+    not scanned:   #399  Monides                Reverie Corridor - 2nd Strat.
     never met:     #408  Shadow Spirit          Reverie Corridor - 3rd Strat.
     never met:     #409  Spiral Clotho          Reverie Corridor - 3rd Strat.
     never met:     #410  Ruin Spinner           Reverie Corridor - 3rd Strat.
@@ -390,4 +259,6 @@ Modified: <time>   Location: Orchis Tower - 36F   Chapter: Prologue
     never met:     #457  Seah Unsurtr           Reverie Corridor - 4th Strat.
     never met:     #458  Meghidoradon           Reverie Corridor - 4th Strat.
     never met:     #459  Ark Kaitos             Reverie Corridor - 4th Strat.
-  EXTRA tab: 0/202 met, 0/202 fully scanned
+  EXTRA tab: 14/202 met, 13/202 fully scanned
+    (your best save for this tab is save044.dat: 50/202 scanned)
+    not scanned:   #572  Metallic Pom           Dreamland Hills

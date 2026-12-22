@@ -1,0 +1,4 @@
+warning: Trails into Reverie has no bonding section; ignoring -b
+Trails into Reverie
+Save: <saves>/save044.dat
+Modified: <time>   Location: Reverie Corridor - Reverie Garden   Chapter: Coda (Garden)
