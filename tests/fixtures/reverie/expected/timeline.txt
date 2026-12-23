@@ -1,0 +1,3 @@
+file            modified         chapter          clr   chests  enemies  where
+save020.dat     <time> Rufus: Act III         92/209  134/323  Doll Studio 2
+save044.dat     <time> Coda (Garden)         207/209  323/323  Reverie Corridor - Reverie Garden

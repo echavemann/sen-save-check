@@ -12,12 +12,13 @@ from cs1.save_check import GAME as CS1
 from cs2.save_check import GAME as CS2
 from cs3.save_check import GAME as CS3
 from cs4.save_check import GAME as CS4
+from reverie.save_check import GAME as REVERIE
 
-GAMES = {g.key: g for g in (CS1, CS2, CS3, CS4)}
+GAMES = {g.key: g for g in (CS1, CS2, CS3, CS4, REVERIE)}
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("games", nargs="*", metavar="cs1|cs2|cs3|cs4", help="default: all")
+    ap.add_argument("games", nargs="*", metavar="|".join(GAMES), help="default: all")
     ap.add_argument("--game", help="install dir (with a single game)")
     a = ap.parse_args()
     keys = a.games or list(GAMES)

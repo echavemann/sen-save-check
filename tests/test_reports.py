@@ -12,9 +12,10 @@ from cs1.save_check import GAME as CS1
 from cs2.save_check import GAME as CS2
 from cs3.save_check import GAME as CS3
 from cs4.save_check import GAME as CS4
+from reverie.save_check import GAME as REVERIE
 
 FIX = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures")
-GAMES = {g.key: g for g in (CS1, CS2, CS3, CS4)}
+GAMES = {g.key: g for g in (CS1, CS2, CS3, CS4, REVERIE)}
 UPDATE = bool(os.environ.get("UPDATE_GOLDEN"))
 CASES = {"all": [], "c": ["-c"], "e": ["-e"], "b": ["-b"], "bec-v-extra": ["-bec", "-v", "--extra"]}
 
@@ -93,7 +94,8 @@ def test_section_flags(key, argv, want, save_dir):
     g = GAMES[key]
     text = report(g, argv, d)
     shown = re.findall(r"^== (.+?) =+$", text, re.M)
-    links = (["Bonding (Rean)"] if g.bond_base is not None else []) + [g.link_title]
+    links = ((["Bonding (Rean)"] if g.bond_base is not None else []) +
+             ([g.link_title] if g.link_base is not None else []))
     assert shown == [x for w in want for x in (links if w == "links" else [w])]
 
 

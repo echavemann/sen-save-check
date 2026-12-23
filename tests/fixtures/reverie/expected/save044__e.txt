@@ -1,0 +1,8 @@
+Trails into Reverie
+Save: <saves>/save044.dat
+Modified: <time>   Location: Reverie Corridor - Reverie Garden   Chapter: Coda (Garden)
+
+== Enemy notebook ==============================================
+  Main notebook: 323/323 met, 323/323 fully scanned
+  EXTRA tab: 105/202 met, 50/202 fully scanned
+    (use --extra to list)

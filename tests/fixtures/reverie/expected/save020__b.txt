@@ -1,0 +1,4 @@
+warning: Trails into Reverie has no bonding section; ignoring -b
+Trails into Reverie
+Save: <saves>/save020.dat
+Modified: <time>   Location: Doll Studio 2   Chapter: Rufus: Act III

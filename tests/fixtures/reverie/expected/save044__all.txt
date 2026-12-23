@@ -1,0 +1,18 @@
+Trails into Reverie
+Save: <saves>/save044.dat
+Modified: <time>   Location: Reverie Corridor - Reverie Garden   Chapter: Coda (Garden)
+
+== Chests ======================================================
+  chests: 207/209
+
+  PARTIALLY OPENED maps (1)  <- check these
+    d9200  Einhel Keep LV.XX                         2/4    missing: tbox02=random/event; tbox03=Zeram Capsule
+
+  NOT STARTED maps (0)
+
+  COMPLETE maps: 53  (-v to list them and show contents everywhere)
+
+== Enemy notebook ==============================================
+  Main notebook: 323/323 met, 323/323 fully scanned
+  EXTRA tab: 105/202 met, 50/202 fully scanned
+    (use --extra to list)

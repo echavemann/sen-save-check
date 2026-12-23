@@ -1,0 +1,236 @@
+Trails into Reverie
+Save: <saves>/save020.dat
+Modified: <time>   Location: Doll Studio 2   Chapter: Rufus: Act III
+
+== Chests ======================================================
+  chests: 92/209
+  (your best save for chests is save044.dat: 207/209)
+
+  PARTIALLY OPENED maps (3)  <- check these
+    r2400  East Crossbell Highway 1                  1/2    missing: tbox00=Dragon Incense
+    w0410  Underground Freight Line                  3/7    missing: tbox02=Nohval Gem; tbox03=Dragon Incense; tbox04=Freeze IV; tbox05=Skanda Gem
+    w1200  Nord Highlands - South                    1/8    missing: tbox00=Tear All Balm; tbox02=Storm Bell; tbox03=Enchantment; tbox04=Suzaku; tbox05=Fortitude Droplet; tbox06=Petrify IV; tbox07=Helios Bouquet
+
+  NOT STARTED maps (24)
+    d0010  Watchtower - Interior                     0/7
+    d1010  Prison 1                                  0/4
+    d1020  Prison 2                                  0/5
+    d1090  Prison 3                                  0/3
+    d3010  Moon Temple 1                             0/4
+    d3020  Moon Temple 2                             0/4
+    d3030  Moon Temple 3                             0/4
+    d6000  Castle of Mirrors 1                       0/4
+    d6010  Castle of Mirrors 2                       0/3
+    d7030  Retributive Tower 2                       0/14
+    d7050  Retributive Tower 3                       0/14
+    d9000  The Black Workshop - Hidden Sector        0/2
+    d9200  Einhel Keep LV.XX                         0/4
+    r2200  Ursula Road 1                             0/3
+    r2210  Ursula Road 2                             0/4
+    r2220  Ursula Road 3                             0/5
+    r2600  Lake Elm Wetlands 1                       0/4
+    r2610  Lake Elm Wetlands 2                       0/5
+    w0620  Mainz Tunnel                              0/2
+    w0630  Mainz Mountain Path 3                     0/2
+    w0640  Mainz Mountain Path Temple - Outside      0/1
+    w0800  Knox Forest Road 1                        0/3
+    w0810  Knox Forest Road 2                        0/2
+    w0900  West Crossbell Highway                    0/2
+
+  COMPLETE maps: 27  (-v to list them and show contents everywhere)
+
+== Enemy notebook ==============================================
+  Main notebook: 135/323 met, 134/323 fully scanned
+    (your best save for this tab is save044.dat: 323/323 scanned)
+    never met:     #127  Grass Hopper           Nord Highlands
+    never met:     #128  Hopper Chief           Nord Highlands
+    never met:     #129  Volg Tiger             Nord Highlands
+    never met:     #130  Scalyptera             Nord Highlands
+    never met:     #131  Adamantis              Nord Highlands
+    never met:     #134  MKE Maus               Watchtower
+    never met:     #135  Tri-Attacker V2        Watchtower
+    never met:     #136  Tri-Attacker SS        Watchtower
+    never met:     #137  Dovon Ace              Watchtower
+    never met:     #138  Pale Apache X          Watchtower
+    never met:     #139  Divine Blade of Wind   Watchtower
+    never met:     #146  Colonel Dalton         Courageous II
+    never met:     #173  McBurn the Blazing Demon RF Military Factory
+    never met:     #191  Lapis?                 Rosenberg Studio
+    never met:     #193  Emperor                Rosenberg Studio
+    never met:     #196  Ice Drome              Lake Elm Wetlands
+    never met:     #197  Meteor Sparrow         Lake Elm Wetlands
+    never met:     #198  Death Pisces           Lake Elm Wetlands
+    never met:     #199  Stealthskulk Shark     Lake Elm Wetlands
+    never met:     #200  Astral Domina          Lake Elm Wetlands
+    never met:     #206  Black Doven            Mishelam
+    never met:     #207  Gespard Gerrod Σ       Mishelam
+    never met:     #208  Gargoylorus            Mishelam
+    never met:     #209  Mecha Mishy            Mishelam
+    never met:     #212  Oberoach               Castle of Mirrors
+    never met:     #213  Speculo I              Castle of Mirrors
+    never met:     #214  Speculo II             Castle of Mirrors
+    never met:     #215  Mein Gada S            Castle of Mirrors
+    never met:     #216  Dog Mummy              Castle of Mirrors
+    never met:     #217  Grimblade              Castle of Mirrors
+    never met:     #218  Moon Guardian          Castle of Mirrors
+    never met:     #219  Sun Guardian           Castle of Mirrors
+    never met:     #220  Star Guardian          Castle of Mirrors
+    never met:     #221  Weiss Clown            Castle of Mirrors
+    never met:     #222  Zoa Balor              Castle of Mirrors
+    never met:     #223  Masked Swordsman       Castle of Mirrors
+    never met:     #226  Tail Jumper            Mainz Tunnel
+    never met:     #227  Spike Gellar           Mainz Tunnel
+    never met:     #228  Budidge                Mainz Tunnel
+    never met:     #229  Tri-Attacker V2        Mainz Tunnel
+    never met:     #230  Tri-Attacker SS        Mainz Tunnel
+    never met:     #232  Helmord                Mainz Tunnel
+    never met:     #235  Luminous Rat           Mainz Mountain Path
+    never met:     #236  Rockbuster             Mainz Mountain Path
+    never met:     #237  Abyss Worm             Mainz Mountain Path
+    never met:     #241  Gigant Organ           Mainz Mountain Path
+    never met:     #242  Vulcanus Abyss         Mainz Mountain Path
+    never met:     #248  Thunder Doven          Moon Temple
+    never met:     #249  Dovon Ace              Moon Temple
+    never met:     #250  Sneak Gunner G-0       Moon Temple
+    never met:     #251  Sneak Gunner R-0       Moon Temple
+    never met:     #252  Sneak Gunner M-0       Moon Temple
+    never met:     #253  Phalanx Ω              Moon Temple
+    never met:     #254  Kijimunmon             Moon Temple
+    never met:     #255  Abyss Sprite           Moon Temple
+    never met:     #256  Dark Widow             Moon Temple
+    never met:     #257  Babylonian Arms        Moon Temple
+    never met:     #258  Afterglow Vessel       Moon Temple
+    never met:     #259  Shadow Vessel          Moon Temple
+    never met:     #260  Adeptus                Moon Temple
+    never met:     #261  Ol-Gadia               Moon Temple
+    never met:     #262  Baleful Raider         Moon Temple
+    never met:     #263  Al-Lat Lugh            Moon Temple
+    never met:     #264  Ilya the Dusken Dancer Moon Temple
+    never met:     #272  Homing Mold            Knox Forest
+    never met:     #273  Army Chameleon         Knox Forest
+    never met:     #274  Habanalien GG          Knox Forest
+    never met:     #275  Murder Scales          Knox Forest
+    never met:     #276  Tainted Stallion       Knox Forest
+    never met:     #279  Divine Blade of Wind?  Prison
+    never met:     #280  Vampskipper            Prison
+    never met:     #281  Lantern Spider         Prison
+    never met:     #282  Thunder Doven          Prison
+    never met:     #283  Gun Buster Type-B      Prison
+    never met:     #284  Proto Tron             Prison
+    never met:     #285  Regenenkopf Type-II    Prison
+    never met:     #286  Regenenkopf Levi       Prison
+    never met:     #287  Shigure Satellite      Prison
+    never met:     #288  Emperor Dogma          Prison
+    never met:     #289  Emperor Dogma          Prison
+    never met:     #297  Helmord                Crossbell City
+    never met:     #298  D-Bestial              Crossbell City
+    never met:     #299  Asmodyne Menace        Crossbell City
+    never met:     #300  Supreme Leader Rufus   Crossbell City
+    never met:     #301  Ilya the Dusken Dancer Crossbell City
+    never met:     #302  Supreme Leader Rufus   Crossbell City
+    never met:     #305  Saccharine Tomartian   Ursula Rd./Stargazer's Twr.
+    never met:     #306  Nauseating Tomartian   Ursula Rd./Stargazer's Twr.
+    never met:     #307  Goldflier              Ursula Rd./Stargazer's Twr.
+    never met:     #308  Spineedler             Ursula Rd./Stargazer's Twr.
+    never met:     #309  Harpoon Hornet         Ursula Rd./Stargazer's Twr.
+    never met:     #310  Killer Shmark          Ursula Rd./Stargazer's Twr.
+    never met:     #311  Massibrus              Ursula Rd./Stargazer's Twr.
+    never met:     #312  Forest Snail           Ursula Rd./Stargazer's Twr.
+    never met:     #313  Simiamanita            Ursula Rd./Stargazer's Twr.
+    never met:     #314  Bracken Monkey         Ursula Rd./Stargazer's Twr.
+    never met:     #315  Cauliflamonkey         Ursula Rd./Stargazer's Twr.
+    never met:     #316  Granpam Ossa           Ursula Rd./Stargazer's Twr.
+    never met:     #319  Cool Pom               West Crossbell Highway
+    never met:     #320  Rainbow Mosquito       West Crossbell Highway
+    never met:     #321  Scorpion King          West Crossbell Highway
+    never met:     #324  Goliath Lugh           Underground Path
+    never met:     #325  Grunoja                Ursula Rd./Stargazer's Twr.
+    never met:     #326  Ginosha-Zanak          Knox Forest
+    never met:     #327  Galliosaurus           Lake Elm Wetlands
+    never met:     #328  Malicious Unsurtr      Moon Temple
+    never met:     #329  Heidrun                Ancient Battlefield
+    never met:     #332  Zero Warrior           Retributive Tower
+    never met:     #333  Zero Sorcerer          Retributive Tower
+    never met:     #334  Zero Timelord          Retributive Tower
+    never met:     #335  Gun Buster Type-A      Retributive Tower
+    never met:     #336  Gun Buster Type-B      Retributive Tower
+    never met:     #337  Gun Buster Type-C      Retributive Tower
+    never met:     #338  Gundharva              Retributive Tower
+    never met:     #339  Ancient Dogger         Retributive Tower
+    never met:     #340  Harpy                  Retributive Tower
+    never met:     #341  Sneak Gunner G-0       Retributive Tower
+    never met:     #342  Sneak Gunner R-0       Retributive Tower
+    never met:     #343  Sneak Gunner M-0       Retributive Tower
+    never met:     #344  Gespard Gerrod Σ       Retributive Tower
+    never met:     #345  Divine Delf            Retributive Tower
+    never met:     #346  Weiss Clown            Retributive Tower
+    never met:     #347  Yyd Vanas              Retributive Tower
+    never met:     #348  Yyd Vats               Retributive Tower
+    never met:     #349  Magic Knight Sigheim   Retributive Tower
+    never met:     #350  Magic Knight Regulus-Zamiel Retributive Tower
+    never met:     #351  Cubile                 Retributive Tower
+    never met:     #352  El Cubile              Retributive Tower
+    never met:     #353  Tri-Attacker V2        Retributive Tower
+    never met:     #354  Tri-Attacker SS        Retributive Tower
+    never met:     #355  Dovon Ace              Retributive Tower
+    never met:     #356  Pale Apache X          Retributive Tower
+    never met:     #357  Aurgelmir              Retributive Tower
+    never met:     #358  Torturer               Retributive Tower
+    never met:     #359  Plutus Bennu           Retributive Tower
+    never met:     #360  Angry Maggot           Retributive Tower
+    never met:     #361  Magic Knight Dynagram  Retributive Tower
+    never met:     #362  Magic Knight Isra-Zamiel Retributive Tower
+    never met:     #363  Melphegor Nix          Retributive Tower
+    never met:     #364  Cubelion Telos         Retributive Tower
+    never met:     #365  Ishmelga Rean          Retributive Tower
+    never met:     #366  Zoa Gilstein           Retributive Tower
+    never met:     #367  Zoa Gilstein           Retributive Tower
+    never met:     #368  Ishmelga of the End    Retributive Tower
+    not scanned:   #399  Monides                Reverie Corridor - 2nd Strat.
+    never met:     #408  Shadow Spirit          Reverie Corridor - 3rd Strat.
+    never met:     #409  Spiral Clotho          Reverie Corridor - 3rd Strat.
+    never met:     #410  Ruin Spinner           Reverie Corridor - 3rd Strat.
+    never met:     #411  Rostrum                Reverie Corridor - 3rd Strat.
+    never met:     #414  Shield Dwarf           Reverie Corridor - 3rd Strat.
+    never met:     #415  Blurred Shadow         Reverie Corridor - 3rd Strat.
+    never met:     #416  El Cubile              Reverie Corridor - 3rd Strat.
+    never met:     #417  Lucifuge               Reverie Corridor - 3rd Strat.
+    never met:     #418  Hollow Aurier          Reverie Corridor - 3rd Strat.
+    never met:     #419  Hollow Matteus         Reverie Corridor - 3rd Strat.
+    never met:     #420  Rolling Stone          Reverie Corridor - 3rd Strat.
+    never met:     #421  Dracol - Sword         Reverie Corridor - 3rd Strat.
+    never met:     #422  Dracol - Staff         Reverie Corridor - 3rd Strat.
+    never met:     #423  Soul Eater             Reverie Corridor - 3rd Strat.
+    never met:     #424  Mother Billgasso       Reverie Corridor - 3rd Strat.
+    never met:     #425  Billgasso              Reverie Corridor - 3rd Strat.
+    never met:     #426  False Abaddon          Reverie Corridor - 3rd Strat.
+    never met:     #427  Queen Rostrum          Reverie Corridor - 3rd Strat.
+    never met:     #428  Rostrum Pallas         Reverie Corridor - 3rd Strat.
+    never met:     #429  Modreian               Reverie Corridor - 3rd Strat.
+    never met:     #430  Melphegor              Reverie Corridor - 3rd Strat.
+    never met:     #433  Ripper Noa             Reverie Corridor - 4th Strat.
+    never met:     #434  Ancient Dogger         Reverie Corridor - 4th Strat.
+    never met:     #436  Nyarlathotep           Reverie Corridor - 4th Strat.
+    never met:     #439  Turdragon              Reverie Corridor - 4th Strat.
+    never met:     #437  Lilith Domina          Reverie Corridor - 4th Strat.
+    never met:     #438  Sudorudo Giza          Reverie Corridor - 4th Strat.
+    never met:     #440  Curascylla             Reverie Corridor - 4th Strat.
+    never met:     #442  Gormenghast            Reverie Corridor - 4th Strat.
+    never met:     #443  Laomedeia Scylla       Reverie Corridor - 4th Strat.
+    never met:     #444  Oozetilus              Reverie Corridor - 4th Strat.
+    never met:     #445  Hollow Garcia          Reverie Corridor - 4th Strat.
+    never met:     #446  Hollow Rutger          Reverie Corridor - 4th Strat.
+    never met:     #449  Star Cryon             Reverie Corridor - 4th Strat.
+    never met:     #450  Dancing Maiden         Reverie Corridor - 4th Strat.
+    never met:     #451  Crescent Knight        Reverie Corridor - 4th Strat.
+    never met:     #452  Twin Bite              Reverie Corridor - 4th Strat.
+    never met:     #453  Brilliant Arms         Reverie Corridor - 4th Strat.
+    never met:     #454  Zaphkiel               Reverie Corridor - 4th Strat.
+    never met:     #455  Arachne Zigma          Reverie Corridor - 4th Strat.
+    never met:     #456  Regna Bersel           Reverie Corridor - 4th Strat.
+    never met:     #457  Seah Unsurtr           Reverie Corridor - 4th Strat.
+    never met:     #458  Meghidoradon           Reverie Corridor - 4th Strat.
+    never met:     #459  Ark Kaitos             Reverie Corridor - 4th Strat.
+  EXTRA tab: 14/202 met, 13/202 fully scanned
+    (your best save for this tab is save044.dat: 50/202 scanned)
+    (use --extra to list)
